@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the archived dataset/software using the version or concept DOI below."
+type: dataset
+title: "A Strong Solution of 2x2x3 Abalone: Human-Readable Geometric Proof, Lean 4 Certification, and Repetition Histories (Archive)"
+version: "1.3"
+doi: "10.5281/zenodo.25673884"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25673884"
+    description: "Version 1.3 release on Zenodo"
+  - type: doi
+    value: "10.5281/zenodo.24740922"
+    description: "Concept DOI representing all versions on Zenodo"
+url: "https://doi.org/10.5281/zenodo.25673884"
+date-released: "2026-12-27"
+license:
+  - CC-BY-4.0
+  - MIT
+authors:
+  - family-names: Lee
+    given-names: Sangseok
+    affiliation: Independent Researcher
+abstract: "Complete verification archive (v1.3) for the strong solution of 2x2x3 first-ejection Abalone: 40-page manuscript, Lean 4.35.0 formalization (two proofs, 131 source files, kernel replay records, and a checker that compares the v1.3 library with v1.2), Python solvers and rank certificates, 271-state rare-outcome-pair certificate and standalone read-only checker, v3 centre-cost/immobility verifier, Section 7 repetition-history verifier (51 <= M_k <= 1,041) and Theorem 7.3 brute-force validator, strengthened main-text/Appendix D table-to-Lean cross-check script with negative controls, verified English tabular reply ledgers with a strict verifier and negative controls (proofs_v2_en/), and original hash-pinned Korean chapters (proofs_v2/). AI systems performed most of the work under the direction of Sangseok Lee, who takes full responsibility for the content (see Section 8.4 of the manuscript)."
+keywords:
+  - Abalone
+  - strong solution
+  - combinatorial game theory
+  - Lean 4
+  - formal verification
+  - graph-history interaction

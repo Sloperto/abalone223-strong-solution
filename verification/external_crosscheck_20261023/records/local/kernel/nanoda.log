@@ -1,0 +1,7 @@
+
+thread 'main' (67076) has overflowed its stack
+
+real	38m34.550s
+user	0m0.000s
+sys	0m0.062s
+NANODA_EXIT=127

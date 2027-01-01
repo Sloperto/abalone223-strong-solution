@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "root": "/mnt/data/abalone223_oct22_audit/input/abalone223_strong_solution",
+  "checked_entries": {
+    "MANIFEST.sha256": 1217,
+    "proofs/MANIFEST.sha256": 78,
+    "paper/anc/MANIFEST.sha256": 17,
+    "extensions/v3/MANIFEST.sha256": 179,
+    "extensions/v3/source_input/MANIFEST.sha256": 6
+  },
+  "scope": "Listed bytes only; not mathematical validation, completeness of packaging, or trusted provenance",
+  "errors": []
+}

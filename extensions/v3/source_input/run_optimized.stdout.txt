@@ -1,0 +1,9 @@
+{
+  "state_count": 8400,
+  "legal_geometric_edges": 55736,
+  "immobility_predecessor_count": 28,
+  "non_immediate_winning_predecessor_count": 12,
+  "loss_rule_unaffected_maximizer_boundary_count": 0,
+  "loss_rule_boundary_representatives": [],
+  "all_checks_passed": true
+}

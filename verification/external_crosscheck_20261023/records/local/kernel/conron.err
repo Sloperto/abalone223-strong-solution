@@ -1,0 +1,51 @@
+con-ron: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul
+con-ron: parse done: 4317 fold records — the file's 4316, 1 built-in prelude records synthesised; store 1199678 expression, 68 level, 40926 name nodes t=0.642s (parse 0.642s)
+con-ron: install 0/4317 inductive Eq t=0.677s
+con-ron: install 200/4317 def Option.decidableEqNone t=0.691s
+con-ron: install 400/4317 def Nat.recAux t=0.753s
+con-ron: install 600/4317 def BitVec.ofNatLT t=0.892s
+con-ron: install 800/4317 def Int.decLe t=0.906s
+con-ron: install 1000/4317 def Ordering.then.match_1 t=0.914s
+con-ron: install 1200/4317 theorem Nat.mul_succ t=0.932s
+con-ron: install 1400/4317 def _private.Init.Data.Nat.Div.Basic.0.Nat.div_mul_le_self.match_1_1 t=0.938s
+con-ron: install 1600/4317 theorem _private.Init.Omega.Constraint.0.Lean.Omega.Constraint.combine_sat._simp_1_3 t=0.943s
+con-ron: install 1800/4317 inductive HAppend t=0.951s
+con-ron: install 2000/4317 def List.beq t=0.966s
+con-ron: install 2200/4317 theorem Abalone.ImmediateWin.checked_dgh._proof_1_1 t=0.968s
+con-ron: install 2400/4317 def AbstractGame.defaultStrategy t=0.979s
+con-ron: install 2600/4317 theorem LawfulFunctor.id_map t=0.995s
+con-ron: install 2800/4317 def Nat.Internal.Linear.Expr.brecOn.go t=1.002s
+con-ron: install 3000/4317 theorem not_or._simp_1 t=1.012s
+con-ron: install 3200/4317 theorem Int.Internal.Linear.Poly.num.inj t=1.024s
+con-ron: install 3400/4317 def _private.Init.Data.Nat.Compare.0.Nat.compare_eq_ite_lt.match_1_1 t=1.045s
+con-ron: install 3600/4317 theorem Abalone.LevelCheck.le?_map_succ_or._simp_1_4 t=1.051s
+con-ron: install 3800/4317 theorem Abalone.LevelCheck.checked_dfi._proof_1_1 t=1.053s
+con-ron: install 4000/4317 def Abalone.DistanceCheck.inRange t=1.064s
+con-ron: install 4200/4317 theorem Abalone.DistanceCheck.checked_cfj t=1.066s
+con-ron: install done: 4317/4317 declarations installed, 4127 checks pending; store 1254587 expression (1254587 persistent), 229 level, 41207 name nodes t=1.068s (install 0.426s)
+con-ron: check 200/4127 definition Monad.toApplicative t=1.070s
+con-ron: check 400/4127 definition Nat.hasNotBit t=1.074s
+con-ron: check 600/4127 theorem true_or t=1.075s
+con-ron: check 800/4127 definition _private.Init.Data.Int.Order.0.Int.lt_iff_le_and_ne.match_1_1 t=1.079s
+con-ron: check 1000/4127 definition List.foldr._f t=1.082s
+con-ron: check 1200/4127 definition List.noConfusion t=1.088s
+con-ron: check 1400/4127 theorem Int.neg_eq_neg_one_mul t=1.096s
+con-ron: check 1600/4127 theorem or_comm t=1.105s
+con-ron: check 1800/4127 theorem List.mem_flatten t=1.110s
+con-ron: check 2000/4127 theorem Abalone.ImmediateWin.checked_ceg t=66.730s
+con-ron: check 2200/4127 theorem Abalone.CenterWin.region_of_inHG._simp_1_2 t=117.336s
+con-ron: check 2400/4127 theorem exists_eq_left' t=117.483s
+con-ron: check 2600/4127 definition Nat.Internal.Linear.Var t=117.715s
+con-ron: check 2800/4127 theorem Abalone.Rules.RawGeometry.neighbor_h_1 t=118.575s
+con-ron: check 3000/4127 theorem Int.ofNat_le._simp_1 t=118.779s
+con-ron: check 3200/4127 theorem _private.Init.Data.Order.FactoriesExtra.0.Std.isLE_compare._simp_1_1 t=119.826s
+con-ron: check 3400/4127 theorem Abalone.StructuralWin.sound t=119.894s
+con-ron: check 3600/4127 theorem Abalone.LevelCheck.checked_dei t=247.708s
+con-ron: check 3800/4127 theorem Abalone.StrongSolution.allBoards_nodup t=292.713s
+con-ron: check 4000/4127 theorem Abalone.DistanceCheck.checked_cfh t=454.196s
+con-ron: check done: 4127/4127 t=639.310s (check 638.242s)
+con-ron: done: parse 0.642s, install 0.426s, check 638.242s, 8 workers t=639.310s
+
+real	10m39.571s
+user	0m0.000s
+sys	0m0.015s

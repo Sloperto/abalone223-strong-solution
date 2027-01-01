@@ -1,0 +1,26 @@
+con-leche: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul
+con-leche: parse done: 4317 fold records — the file's 4316, 1 built-in prelude records synthesised t=0.7s (parse 0.7s)
+con-leche: install 0/4317 inductive Eq t=0.7s
+con-leche: install 500/4317 inductive Std.LawfulOrderSup t=1.3s
+con-leche: install 1000/4317 def Ordering.then.match_1 t=1.3s
+con-leche: install 1500/4317 theorem Int.add_emod t=1.4s
+con-leche: install 2000/4317 def List.beq t=1.4s
+con-leche: install 2500/4317 def _private.Init.Data.List.Find.0.List.filter.match_1.splitter t=1.5s
+con-leche: install 3000/4317 theorem not_or._simp_1 t=1.5s
+con-leche: install 3500/4317 theorem AbstractGame.WinWithin.winFrom t=1.6s
+con-leche: install 4000/4317 def Abalone.DistanceCheck.inRange t=1.6s
+con-leche: install done: 4317/4317 declarations installed, 4127 checks pending t=1.6s (install 0.8s)
+con-leche: check 500/4127 definition _private.Init.Prelude.0.isValidChar_UInt32.match_1_1 t=1.7s
+con-leche: check 1000/4127 definition List.foldr._f t=1.7s
+con-leche: check 1500/4127 definition panic t=1.7s
+con-leche: check 2000/4127 theorem Abalone.ImmediateWin.checked_ceg t=144.6s
+con-leche: check 2500/4127 theorem Abalone.RuleEquivalence.scan_iff t=247.9s
+con-leche: check 3000/4127 theorem Int.ofNat_le._simp_1 t=249.0s
+con-leche: check 3500/4127 theorem Abalone.LevelCheck.checked_bcf t=341.1s
+con-leche: check 4000/4127 theorem Abalone.DistanceCheck.checked_cfh t=790.4s
+con-leche: check done: 4127/4127 t=1023.9s (check 1022.3s)
+con-leche: done: parse 0.7s, install 0.8s, check 1022.3s, 8 workers t=1023.9s
+
+real	17m5.046s
+user	0m0.062s
+sys	0m0.031s

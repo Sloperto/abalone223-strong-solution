@@ -1,0 +1,772 @@
+{
+ "exit": 0,
+ "stop": null,
+ "threads": "2",
+ "seconds": 2888.3,
+ "min_available_GiB": 11.23,
+ "peak_sum_ws_GB": 7.442,
+ "modules": [
+  {
+   "module": "RTIFoundationGeometry",
+   "ws_GB": 6.072,
+   "commit_GB": 6.483,
+   "seconds": 59.4
+  },
+  {
+   "module": "LowerPrincipal",
+   "ws_GB": 3.548,
+   "commit_GB": 3.98,
+   "seconds": 45.4
+  },
+  {
+   "module": "StartPosition",
+   "ws_GB": 3.403,
+   "commit_GB": 3.825,
+   "seconds": 207.4
+  },
+  {
+   "module": "LowerDodge",
+   "ws_GB": 3.17,
+   "commit_GB": 3.61,
+   "seconds": 275.1
+  },
+  {
+   "module": "XBaseGeometry",
+   "ws_GB": 2.925,
+   "commit_GB": 3.315,
+   "seconds": 45.8
+  },
+  {
+   "module": "StructuralDNS",
+   "ws_GB": 2.775,
+   "commit_GB": 3.216,
+   "seconds": 88.1
+  },
+  {
+   "module": "RSourceFamilies",
+   "ws_GB": 2.395,
+   "commit_GB": 2.949,
+   "seconds": 149.2
+  },
+  {
+   "module": "StructuralEDirect",
+   "ws_GB": 2.275,
+   "commit_GB": 2.718,
+   "seconds": 100.8
+  },
+  {
+   "module": "StructuralChapterFamilies",
+   "ws_GB": 2.084,
+   "commit_GB": 2.627,
+   "seconds": 366.6
+  },
+  {
+   "module": "LevelRepFamilies",
+   "ws_GB": 2.038,
+   "commit_GB": 2.535,
+   "seconds": 393.6
+  },
+  {
+   "module": "RGateCertificate",
+   "ws_GB": 1.982,
+   "commit_GB": 2.418,
+   "seconds": 259.0
+  },
+  {
+   "module": "LowerHuman",
+   "ws_GB": 1.976,
+   "commit_GB": 2.385,
+   "seconds": 35.8
+  },
+  {
+   "module": "StructuralProse",
+   "ws_GB": 1.938,
+   "commit_GB": 2.399,
+   "seconds": 313.1
+  },
+  {
+   "module": "StructuralArgument",
+   "ws_GB": 1.903,
+   "commit_GB": 2.358,
+   "seconds": 47.1
+  },
+  {
+   "module": "DistanceColorRepFamilies",
+   "ws_GB": 1.874,
+   "commit_GB": 2.374,
+   "seconds": 324.7
+  },
+  {
+   "module": "DistanceLowerMap",
+   "ws_GB": 1.769,
+   "commit_GB": 2.182,
+   "seconds": 18.5
+  },
+  {
+   "module": "StructuralDNB",
+   "ws_GB": 1.739,
+   "commit_GB": 2.178,
+   "seconds": 47.5
+  },
+  {
+   "module": "StructuralNamed",
+   "ws_GB": 1.718,
+   "commit_GB": 2.138,
+   "seconds": 28.8
+  },
+  {
+   "module": "XBaseCertificate",
+   "ws_GB": 1.7,
+   "commit_GB": 2.162,
+   "seconds": 198.8
+  },
+  {
+   "module": "StructuralProseRest",
+   "ws_GB": 1.699,
+   "commit_GB": 2.147,
+   "seconds": 87.3
+  },
+  {
+   "module": "StructuralClasses",
+   "ws_GB": 1.574,
+   "commit_GB": 2.003,
+   "seconds": 39.6
+  },
+  {
+   "module": "CenterLowerLines",
+   "ws_GB": 1.562,
+   "commit_GB": 1.988,
+   "seconds": 100.5
+  },
+  {
+   "module": "RBaseCertificate",
+   "ws_GB": 1.399,
+   "commit_GB": 1.795,
+   "seconds": 75.0
+  },
+  {
+   "module": "RStartOuter",
+   "ws_GB": 1.378,
+   "commit_GB": 1.923,
+   "seconds": 60.8
+  },
+  {
+   "module": "REntryCertificate",
+   "ws_GB": 1.367,
+   "commit_GB": 1.767,
+   "seconds": 70.7
+  },
+  {
+   "module": "CenterLowerMap",
+   "ws_GB": 1.363,
+   "commit_GB": 1.769,
+   "seconds": 11.6
+  },
+  {
+   "module": "CenterCertificate",
+   "ws_GB": 1.341,
+   "commit_GB": 1.755,
+   "seconds": 42.9
+  },
+  {
+   "module": "StructuralChapter",
+   "ws_GB": 1.253,
+   "commit_GB": 1.787,
+   "seconds": 225.2
+  },
+  {
+   "module": "RTIGeometry",
+   "ws_GB": 1.249,
+   "commit_GB": 1.644,
+   "seconds": 43.2
+  },
+  {
+   "module": "StrongHuman",
+   "ws_GB": 1.221,
+   "commit_GB": 1.653,
+   "seconds": 75.5
+  },
+  {
+   "module": "UpperSearch",
+   "ws_GB": 1.194,
+   "commit_GB": 1.59,
+   "seconds": 25.8
+  },
+  {
+   "module": "RStartCentral",
+   "ws_GB": 1.189,
+   "commit_GB": 1.724,
+   "seconds": 67.0
+  },
+  {
+   "module": "UpperHuman",
+   "ws_GB": 1.11,
+   "commit_GB": 1.611,
+   "seconds": 106.1
+  },
+  {
+   "module": "StructuralSDefense",
+   "ws_GB": 1.076,
+   "commit_GB": 1.54,
+   "seconds": 65.0
+  },
+  {
+   "module": "EBDefense",
+   "ws_GB": 1.052,
+   "commit_GB": 1.536,
+   "seconds": 59.6
+  },
+  {
+   "module": "StructuralRound",
+   "ws_GB": 1.036,
+   "commit_GB": 1.501,
+   "seconds": 59.2
+  },
+  {
+   "module": "SearchSolution",
+   "ws_GB": 1.034,
+   "commit_GB": 1.461,
+   "seconds": 12.6
+  },
+  {
+   "module": "StrongSolution",
+   "ws_GB": 1.03,
+   "commit_GB": 1.455,
+   "seconds": 176.2
+  },
+  {
+   "module": "RBaseGates",
+   "ws_GB": 1.029,
+   "commit_GB": 1.506,
+   "seconds": 98.2
+  },
+  {
+   "module": "Distance",
+   "ws_GB": 0.964,
+   "commit_GB": 1.411,
+   "seconds": 78.5
+  },
+  {
+   "module": "RSourceMatch",
+   "ws_GB": 0.944,
+   "commit_GB": 1.38,
+   "seconds": 78.0
+  },
+  {
+   "module": "StructuralDistanceMap",
+   "ws_GB": 0.941,
+   "commit_GB": 1.383,
+   "seconds": 25.5
+  },
+  {
+   "module": "CenterLowerPairs",
+   "ws_GB": 0.913,
+   "commit_GB": 1.326,
+   "seconds": 10.8
+  },
+  {
+   "module": "SDefense",
+   "ws_GB": 0.872,
+   "commit_GB": 1.343,
+   "seconds": 51.6
+  },
+  {
+   "module": "MaximumTwelve",
+   "ws_GB": 0.837,
+   "commit_GB": 1.266,
+   "seconds": 7.2
+  },
+  {
+   "module": "RGeometry",
+   "ws_GB": 0.639,
+   "commit_GB": 1.027,
+   "seconds": 12.1
+  },
+  {
+   "module": "StructuralSCurrent",
+   "ws_GB": 0.569,
+   "commit_GB": 0.999,
+   "seconds": 3.6
+  },
+  {
+   "module": "RXGeometry",
+   "ws_GB": 0.545,
+   "commit_GB": 0.93,
+   "seconds": 12.3
+  },
+  {
+   "module": "RXComplete",
+   "ws_GB": 0.544,
+   "commit_GB": 0.949,
+   "seconds": 4.9
+  },
+  {
+   "module": "DistanceLowerLines",
+   "ws_GB": 0.485,
+   "commit_GB": 0.916,
+   "seconds": 1.7
+  },
+  {
+   "module": "BoardImages",
+   "ws_GB": 0.484,
+   "commit_GB": 0.899,
+   "seconds": 3.7
+  },
+  {
+   "module": "SymmetryInvariance",
+   "ws_GB": 0.478,
+   "commit_GB": 0.894,
+   "seconds": 3.4
+  },
+  {
+   "module": "ImmediateCertificate",
+   "ws_GB": 0.473,
+   "commit_GB": 0.871,
+   "seconds": 2.5
+  },
+  {
+   "module": "RawPreservation",
+   "ws_GB": 0.469,
+   "commit_GB": 0.851,
+   "seconds": 2.8
+  },
+  {
+   "module": "RulesExamples",
+   "ws_GB": 0.467,
+   "commit_GB": 0.861,
+   "seconds": 3.8
+  },
+  {
+   "module": "LevelSymmetry",
+   "ws_GB": 0.465,
+   "commit_GB": 0.871,
+   "seconds": 4.1
+  },
+  {
+   "module": "StructuralChapterCheck",
+   "ws_GB": 0.457,
+   "commit_GB": 0.877,
+   "seconds": 28.8
+  },
+  {
+   "module": "RTIHandoff",
+   "ws_GB": 0.456,
+   "commit_GB": 0.861,
+   "seconds": 1.9
+  },
+  {
+   "module": "RMemory",
+   "ws_GB": 0.455,
+   "commit_GB": 0.835,
+   "seconds": 2.5
+  },
+  {
+   "module": "DistanceCheck",
+   "ws_GB": 0.452,
+   "commit_GB": 0.87,
+   "seconds": 2.0
+  },
+  {
+   "module": "LevelCheck",
+   "ws_GB": 0.452,
+   "commit_GB": 0.866,
+   "seconds": 1.9
+  },
+  {
+   "module": "BoardSymmetry",
+   "ws_GB": 0.452,
+   "commit_GB": 0.838,
+   "seconds": 1.9
+  },
+  {
+   "module": "Examples",
+   "ws_GB": 0.452,
+   "commit_GB": 0.831,
+   "seconds": 1.7
+  },
+  {
+   "module": "LevelCorr",
+   "ws_GB": 0.451,
+   "commit_GB": 0.857,
+   "seconds": 2.0
+  },
+  {
+   "module": "HandoffOrderExamples",
+   "ws_GB": 0.449,
+   "commit_GB": 0.833,
+   "seconds": 2.2
+  },
+  {
+   "module": "XBaseNonloss",
+   "ws_GB": 0.447,
+   "commit_GB": 0.836,
+   "seconds": 1.7
+  },
+  {
+   "module": "RBaseGeometry",
+   "ws_GB": 0.446,
+   "commit_GB": 0.841,
+   "seconds": 1.7
+  },
+  {
+   "module": "RGateGeometry",
+   "ws_GB": 0.446,
+   "commit_GB": 0.831,
+   "seconds": 1.9
+  },
+  {
+   "module": "Rules",
+   "ws_GB": 0.446,
+   "commit_GB": 0.822,
+   "seconds": 1.9
+  },
+  {
+   "module": "DistanceProof",
+   "ws_GB": 0.445,
+   "commit_GB": 0.86,
+   "seconds": 1.7
+  },
+  {
+   "module": "CenterWin",
+   "ws_GB": 0.444,
+   "commit_GB": 0.855,
+   "seconds": 1.9
+  },
+  {
+   "module": "RGateHandoff",
+   "ws_GB": 0.443,
+   "commit_GB": 0.84,
+   "seconds": 1.6
+  },
+  {
+   "module": "StructuralClassBridge",
+   "ws_GB": 0.443,
+   "commit_GB": 0.87,
+   "seconds": 1.7
+  },
+  {
+   "module": "RMemoryExamples",
+   "ws_GB": 0.442,
+   "commit_GB": 0.837,
+   "seconds": 4.4
+  },
+  {
+   "module": "MoveSpecExamples",
+   "ws_GB": 0.442,
+   "commit_GB": 0.826,
+   "seconds": 1.9
+  },
+  {
+   "module": "StructuralWin",
+   "ws_GB": 0.442,
+   "commit_GB": 0.849,
+   "seconds": 1.4
+  },
+  {
+   "module": "Invariant",
+   "ws_GB": 0.442,
+   "commit_GB": 0.821,
+   "seconds": 1.7
+  },
+  {
+   "module": "RSource",
+   "ws_GB": 0.441,
+   "commit_GB": 0.823,
+   "seconds": 1.6
+  },
+  {
+   "module": "RWholeHandoff",
+   "ws_GB": 0.441,
+   "commit_GB": 0.848,
+   "seconds": 1.7
+  },
+  {
+   "module": "Core",
+   "ws_GB": 0.441,
+   "commit_GB": 0.818,
+   "seconds": 1.9
+  },
+  {
+   "module": "HandoffOrder",
+   "ws_GB": 0.439,
+   "commit_GB": 0.822,
+   "seconds": 1.6
+  },
+  {
+   "module": "MoveSpecGeometry",
+   "ws_GB": 0.439,
+   "commit_GB": 0.825,
+   "seconds": 1.9
+  },
+  {
+   "module": "Rank",
+   "ws_GB": 0.439,
+   "commit_GB": 0.823,
+   "seconds": 1.9
+  },
+  {
+   "module": "RXHandoff",
+   "ws_GB": 0.438,
+   "commit_GB": 0.833,
+   "seconds": 1.7
+  },
+  {
+   "module": "MoveSpecOperations",
+   "ws_GB": 0.435,
+   "commit_GB": 0.82,
+   "seconds": 1.7
+  },
+  {
+   "module": "ImmediateWin",
+   "ws_GB": 0.434,
+   "commit_GB": 0.847,
+   "seconds": 1.4
+  },
+  {
+   "module": "RBaseNonloss",
+   "ws_GB": 0.434,
+   "commit_GB": 0.836,
+   "seconds": 1.7
+  },
+  {
+   "module": "RBaseAdmission",
+   "ws_GB": 0.434,
+   "commit_GB": 0.828,
+   "seconds": 2.2
+  },
+  {
+   "module": "MoveSpecAction",
+   "ws_GB": 0.433,
+   "commit_GB": 0.83,
+   "seconds": 2.7
+  },
+  {
+   "module": "RuleEquivalence",
+   "ws_GB": 0.433,
+   "commit_GB": 0.822,
+   "seconds": 1.6
+  },
+  {
+   "module": "MemoryExtension",
+   "ws_GB": 0.432,
+   "commit_GB": 0.814,
+   "seconds": 1.4
+  },
+  {
+   "module": "RTICover",
+   "ws_GB": 0.432,
+   "commit_GB": 0.834,
+   "seconds": 1.7
+  },
+  {
+   "module": "RControllerCover",
+   "ws_GB": 0.431,
+   "commit_GB": 0.821,
+   "seconds": 2.7
+  },
+  {
+   "module": "DistanceSymmetry",
+   "ws_GB": 0.431,
+   "commit_GB": 0.853,
+   "seconds": 1.4
+  },
+  {
+   "module": "RawValidity",
+   "ws_GB": 0.431,
+   "commit_GB": 0.819,
+   "seconds": 2.8
+  },
+  {
+   "module": "DistanceColorSymmetry",
+   "ws_GB": 0.431,
+   "commit_GB": 0.852,
+   "seconds": 1.7
+  },
+  {
+   "module": "StrategyConfrontation",
+   "ws_GB": 0.43,
+   "commit_GB": 0.815,
+   "seconds": 1.7
+  },
+  {
+   "module": "Symmetry",
+   "ws_GB": 0.43,
+   "commit_GB": 0.815,
+   "seconds": 1.7
+  },
+  {
+   "module": "DrawClosure",
+   "ws_GB": 0.428,
+   "commit_GB": 0.814,
+   "seconds": 1.6
+  },
+  {
+   "module": "RSourceCheck",
+   "ws_GB": 0.427,
+   "commit_GB": 0.852,
+   "seconds": 1.4
+  },
+  {
+   "module": "REntryGeometry",
+   "ws_GB": 0.427,
+   "commit_GB": 0.828,
+   "seconds": 1.6
+  },
+  {
+   "module": "ColorRelabel",
+   "ws_GB": 0.427,
+   "commit_GB": 0.813,
+   "seconds": 1.7
+  },
+  {
+   "module": "RawGeometry",
+   "ws_GB": 0.426,
+   "commit_GB": 0.818,
+   "seconds": 1.9
+  },
+  {
+   "module": "MoveSpec",
+   "ws_GB": 0.425,
+   "commit_GB": 0.815,
+   "seconds": 1.4
+  },
+  {
+   "module": "RMemoryAdequacy",
+   "ws_GB": 0.423,
+   "commit_GB": 0.816,
+   "seconds": 1.4
+  },
+  {
+   "module": "MemoryTransfer",
+   "ws_GB": 0.423,
+   "commit_GB": 0.813,
+   "seconds": 1.4
+  },
+  {
+   "module": "RGame",
+   "ws_GB": 0.422,
+   "commit_GB": 0.816,
+   "seconds": 1.4
+  },
+  {
+   "module": "ColorSwap",
+   "ws_GB": 0.422,
+   "commit_GB": 0.817,
+   "seconds": 1.4
+  },
+  {
+   "module": "RTIComplete",
+   "ws_GB": 0.421,
+   "commit_GB": 0.83,
+   "seconds": 1.4
+  },
+  {
+   "module": "OneMoveWin",
+   "ws_GB": 0.414,
+   "commit_GB": 0.81,
+   "seconds": 1.6
+  },
+  {
+   "module": "Composition",
+   "ws_GB": 0.414,
+   "commit_GB": 0.81,
+   "seconds": 1.4
+  },
+  {
+   "module": "MemoryExamples",
+   "ws_GB": 0.402,
+   "commit_GB": 0.806,
+   "seconds": 1.7
+  },
+  {
+   "module": "RWholeComplete",
+   "ws_GB": 0.401,
+   "commit_GB": 0.831,
+   "seconds": 1.4
+  },
+  {
+   "module": "DistanceColorRep",
+   "ws_GB": 0.399,
+   "commit_GB": 0.839,
+   "seconds": 1.1
+  },
+  {
+   "module": "MemoryLift",
+   "ws_GB": 0.394,
+   "commit_GB": 0.801,
+   "seconds": 1.4
+  },
+  {
+   "module": "WinTail",
+   "ws_GB": 0.39,
+   "commit_GB": 0.799,
+   "seconds": 1.4
+  },
+  {
+   "module": "RTIFoundation",
+   "ws_GB": 0.389,
+   "commit_GB": 0.823,
+   "seconds": 1.1
+  },
+  {
+   "module": "HandoffOrderTransfer",
+   "ws_GB": 0.385,
+   "commit_GB": 0.797,
+   "seconds": 1.4
+  },
+  {
+   "module": "LevelRep",
+   "ws_GB": 0.383,
+   "commit_GB": 0.835,
+   "seconds": 1.1
+  },
+  {
+   "module": "AbstractGame",
+   "ws_GB": 0.37,
+   "commit_GB": 0.797,
+   "seconds": 1.4
+  },
+  {
+   "module": "RGateComplete",
+   "ws_GB": 0.368,
+   "commit_GB": 0.805,
+   "seconds": 1.4
+  },
+  {
+   "module": "RColorNonloss",
+   "ws_GB": 0.319,
+   "commit_GB": 0.808,
+   "seconds": 1.4
+  },
+  {
+   "module": "StructuralChapterTable",
+   "ws_GB": 0.285,
+   "commit_GB": 0.482,
+   "seconds": 56.8
+  },
+  {
+   "module": "LevelTable",
+   "ws_GB": 0.279,
+   "commit_GB": 0.468,
+   "seconds": 1.6
+  },
+  {
+   "module": "DistanceTable",
+   "ws_GB": 0.279,
+   "commit_GB": 0.468,
+   "seconds": 1.6
+  },
+  {
+   "module": "RSourceTable",
+   "ws_GB": 0.275,
+   "commit_GB": 0.464,
+   "seconds": 0.8
+  },
+  {
+   "module": "Abalone",
+   "ws_GB": 0.248,
+   "commit_GB": 0.885,
+   "seconds": 1.1
+  }
+ ]
+}

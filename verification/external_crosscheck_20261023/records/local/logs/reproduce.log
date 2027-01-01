@@ -1,0 +1,12 @@
+core-23 exit 0
+s-normal exit 0
+s-O exit 0
+s-OO exit 0
+dl-normal exit 0
+dl-O exit 0
+dl-OO exit 0
+qr-normal exit 0
+qr-O exit 0
+qr-OO exit 0
+PASS: 32 commands / 105+9+15 expected rejections / 11 prior reports reused / no source-tree copies
+EXIT=0

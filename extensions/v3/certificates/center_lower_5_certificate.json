@@ -1,0 +1,126 @@
+{
+  "format": "abalone223-black-delay-v1",
+  "root": "bef/aci;B@3",
+  "rows": [
+    {
+      "id": "bef/aci;B@3",
+      "state": "bef/aci;B",
+      "horizon": 3,
+      "kind": "responses",
+      "responses": [
+        {
+          "black_move": "e→d",
+          "after_black": "bdf/aci;G",
+          "gray_move": "a→e",
+          "after_gray": "bdf/cei;B",
+          "kind": "reference",
+          "reference": "bdf/cei;B@1"
+        },
+        {
+          "black_move": "e→h",
+          "after_black": "bfh/aci;G",
+          "gray_move": "a→d",
+          "after_gray": "bfh/cdi;B",
+          "kind": "reference",
+          "reference": "bfh/cdi;B@1"
+        },
+        {
+          "black_move": "be→eh",
+          "after_black": "efh/aci;G",
+          "gray_move": "i→j",
+          "after_gray": "efh/acj;B",
+          "kind": "reference",
+          "reference": "efh/acj;B@1"
+        },
+        {
+          "black_move": "f→g",
+          "after_black": "beg/aci;G",
+          "gray_move": "a→d",
+          "after_gray": "beg/cdi;B",
+          "kind": "reference",
+          "reference": "beg/cdi;B@1"
+        },
+        {
+          "black_move": "f→j",
+          "after_black": "bej/aci;G",
+          "gray_move": "a→d",
+          "after_gray": "bej/cdi;B",
+          "kind": "reference",
+          "reference": "bej/cdi;B@1"
+        },
+        {
+          "black_move": "bf→fj",
+          "after_black": "efj/aci;G",
+          "gray_move": "i→h",
+          "after_gray": "efj/ach;B",
+          "kind": "reference",
+          "reference": "efj/ach;B@1"
+        },
+        {
+          "black_move": "ef→de",
+          "after_black": "bde/aci;G",
+          "gray_move": "c→f",
+          "after_gray": "bde/afi;B",
+          "kind": "reference",
+          "reference": "bde/afi;B@1"
+        },
+        {
+          "black_move": "ef→fg",
+          "after_black": "bfg/aci;G",
+          "gray_move": "a→d",
+          "after_gray": "bfg/cdi;B",
+          "kind": "reference",
+          "reference": "bfg/cdi;B@1"
+        }
+      ]
+    },
+    {
+      "id": "bde/afi;B@1",
+      "state": "bde/afi;B",
+      "horizon": 1,
+      "kind": "no_immediate_ejection"
+    },
+    {
+      "id": "bdf/cei;B@1",
+      "state": "bdf/cei;B",
+      "horizon": 1,
+      "kind": "no_immediate_ejection"
+    },
+    {
+      "id": "beg/cdi;B@1",
+      "state": "beg/cdi;B",
+      "horizon": 1,
+      "kind": "no_immediate_ejection"
+    },
+    {
+      "id": "bej/cdi;B@1",
+      "state": "bej/cdi;B",
+      "horizon": 1,
+      "kind": "no_immediate_ejection"
+    },
+    {
+      "id": "bfg/cdi;B@1",
+      "state": "bfg/cdi;B",
+      "horizon": 1,
+      "kind": "no_immediate_ejection"
+    },
+    {
+      "id": "bfh/cdi;B@1",
+      "state": "bfh/cdi;B",
+      "horizon": 1,
+      "kind": "no_immediate_ejection"
+    },
+    {
+      "id": "efh/acj;B@1",
+      "state": "efh/acj;B",
+      "horizon": 1,
+      "kind": "no_immediate_ejection"
+    },
+    {
+      "id": "efj/ach;B@1",
+      "state": "efj/ach;B",
+      "horizon": 1,
+      "kind": "no_immediate_ejection"
+    }
+  ]
+}

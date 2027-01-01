@@ -1,0 +1,560 @@
+{
+  "status": "PASS",
+  "target": "core",
+  "leanchecker": "leanprover--lean4---v4.35.0",
+  "standalone_threads": 1,
+  "batch_threads": 2,
+  "batch_size": 4,
+  "accounted": 53,
+  "replayed": 53,
+  "umbrellas_checked_in_source": [],
+  "digests": {
+    "lean": "96d1f8dafb0ca91556bc46afe60b70308d7fe6ea9e9337d3a1c3f63ddcba6bdb",
+    "olean": "a316f450d0cb6118643e3049f327edf43c68bd0233484a9a68e20897054267f8"
+  },
+  "modules": {
+    "Abalone.CenterCertificate": {
+      "lean": "c40036e1dfda18f63182b32d66027118660d45825553d2993f368c4af5682401",
+      "olean": "d4544e12fd829345d0548f5f5b796e9dd58c378739e6e9a84c154ce215c41cae"
+    },
+    "Abalone.CenterWin": {
+      "lean": "c8192a5db5180b115eb16777a6aa69f6df8b88b075ecbda52d1291534e4696c9",
+      "olean": "fe9f636ebb8697ff68a947ef899b08185e8818137c3d246afe5ad5dfe2b57e05"
+    },
+    "Abalone.ColorSwap": {
+      "lean": "d926f3d8a1b54c4d96055bf28cf19d9df7c29417b0c2dadbf811d6b0c357f8cd",
+      "olean": "2f62efc40a8569ff23e255e8b1ea4b9d70edf345df54f63443f92d728eddc311"
+    },
+    "Abalone.EBDefense": {
+      "lean": "b077a285b73bd6dc759f3cadc2226db74fae665239081be61f1abd1c877d1008",
+      "olean": "f947a992e4ff9c52974b11e45970a37596182e4cfc7724103dd3572e943fd41a"
+    },
+    "Abalone.ImmediateCertificate": {
+      "lean": "791a70fcee0c9fa4d8e9d11e33d3c3c89c42c34734b7960443ec9b5622be294e",
+      "olean": "a0a4fe0485f00f8c3308e2d072facb7791c491574b097be87cc9176d59aa8077"
+    },
+    "Abalone.ImmediateWin": {
+      "lean": "27bbc8eccf6811e13363a6964ac57b49aa96414baee7f2b435ea986f30ac11d0",
+      "olean": "682c46d61704130bb9366a4fc9643afcfa5fad88115e93437cf13d668ee18cd1"
+    },
+    "Abalone.LowerHuman": {
+      "lean": "240f4a8d6e82f556f095a1436ff57533c102409b08d9afdd3ae3e99764574889",
+      "olean": "8bb442054a43b394296e1cdb3485922d3b1265cda62822eab21d4fcf89a0cf49"
+    },
+    "Abalone.MoveSpec": {
+      "lean": "c61a53fe8df29dd2e81fa1a5066ef150b899f6919880387c3fb026b5ddf0b00f",
+      "olean": "ee14b56ccdd710f1cfc538377d6830fabe52ea51d724f97e65964d7bec530fd3"
+    },
+    "Abalone.MoveSpecAction": {
+      "lean": "2aa728a280f56a3eb1ba2df0d717cfee3de1115a69fb32b1da587e0ee11fb8a0",
+      "olean": "fc6eb8f0ee375377c388578bde03586353cd578ecefff1396c68b6afbbbfec6c"
+    },
+    "Abalone.MoveSpecGeometry": {
+      "lean": "8c97fd30522938fd439575dd0aa670862860be0def67814f878706db1b556e4f",
+      "olean": "ee122d69255bbdeff231d04cdc4d578656e00c3f66e9f0702071ba8dc5155c9f"
+    },
+    "Abalone.MoveSpecOperations": {
+      "lean": "85f6dbeb2a5390b2530f2b2225e31bf950b4343e5f3c7ed502e46102837e3467",
+      "olean": "d6bfba775c9e2a82e38f1cd509575299464101d3a562a76556b02c0aef35b89e"
+    },
+    "Abalone.RBaseAdmission": {
+      "lean": "afd915c3e4f1b7200a33049a5fd0da31b2813aa5df90d4d0d9c9d7daad6343c8",
+      "olean": "0b785754115602f5876d603ba0598f22fc48b8c03fe235eb8c8b84c3ebdf926d"
+    },
+    "Abalone.RBaseCertificate": {
+      "lean": "c2048a4d2642c62b1f1bb02807cd2fb480188b22827be2aead0ca694164456b1",
+      "olean": "c8153b0fde15b7c2c0ce8b54cc966d65534b21d943604ef2c42e5daa9d7e5f2d"
+    },
+    "Abalone.RBaseGates": {
+      "lean": "df1bed209713bede888701ddd2edd9120589c49c0968204a61526068c7d6302f",
+      "olean": "ed744d4ade2ef4c305570495ed883ed9bed1fc42ed6398c2ccf958775fd3bf67"
+    },
+    "Abalone.RBaseGeometry": {
+      "lean": "3223e3027cb75c764622a1cbdd17bd689ac57ccc8ce25a66a163346db19e35b7",
+      "olean": "79b2a36f097a17f4f99b66cbffb204b2fe7cc0fe9b696b005de97283e56740fe"
+    },
+    "Abalone.RBaseNonloss": {
+      "lean": "6e98d763bc481ad1d0fea0d1baf4cdf28059d37340e26a1a05bb7a0773773af3",
+      "olean": "8f0a99cdfffd6fe7b8c8b4709eb94e728367cc95e8e5fc2ae19583b6d7c7479a"
+    },
+    "Abalone.RColorNonloss": {
+      "lean": "97b48871f5382aa72e9a2158ac8ecab5a33cc4580a2b44f54b773b607a2bab90",
+      "olean": "d3f4f6a74e922f3f6391d55768f48ddee80e20b3eb6c312620b29020faf74b18"
+    },
+    "Abalone.RControllerCover": {
+      "lean": "d21085549e8b96a0d95e5927910e94ff6f68100736182a35073bb17aacd9b89d",
+      "olean": "038dd4a1a4e2a31097a057077237a144b9da7f41f10ad0fbd41c8cc0e36b3b3f"
+    },
+    "Abalone.REntryCertificate": {
+      "lean": "ca72b6956057100f9dabeaeb0c77c30b6464557ac6802b7fedcfb240cb503fb3",
+      "olean": "5e6bc1d16fb19e97ad6abbc9d153d105e5a5b6083c125a103ee1f51246bf8b7d"
+    },
+    "Abalone.REntryGeometry": {
+      "lean": "2e01e2c2755bad02b6b3d4e8f2d33c2459325d0a5309c65fe4249d9e2e520e6e",
+      "olean": "bf3267bb8affc9981ad196ca2c1bad1f89abd32d22da78b87aa71791fc5974bd"
+    },
+    "Abalone.RGame": {
+      "lean": "fca85b73c6a9330f9d9093c17cbc503114c37684bc7b35d63fbdf982a79a1b7f",
+      "olean": "3969fe49efdcf9802602ad34d4c7cde878fa6099e7142d0cdce848f6d83cb9e6"
+    },
+    "Abalone.RGateCertificate": {
+      "lean": "2376cf0f068852fc906dec73a3a95f1008c691b53a82072225087eb5d9a8fd62",
+      "olean": "362e81c7e2ae79d81d686c530a9c68ce39bb45bf49e1b815fd3de8e0ff6d7d91"
+    },
+    "Abalone.RGateComplete": {
+      "lean": "e8e80bd4a41fc2dc9d36789e3aede0b88adc46a0d3f030e6c7bc8edf79f6a1c9",
+      "olean": "bf93ddba940e8f5fd77ade792c4d3873f4aecbf6a53d8e5c28ca12503cc52578"
+    },
+    "Abalone.RGateGeometry": {
+      "lean": "126bb74be7bc3777a2a7c90dd13921a1678eff7b29dffc43b1992a6c14f4ff3a",
+      "olean": "b432d87665d28549e90dc6c44f7bddbed0cae2df8b8e335fe4ca00bfc6d868d6"
+    },
+    "Abalone.RGateHandoff": {
+      "lean": "046e39c1a85665badde36ed20de4007a7bb5575b80c34cd8f49f71a7676afaf8",
+      "olean": "3eb07220b83f4b4d504c072cac32ba3ff5caebb65b26127453552650f9451025"
+    },
+    "Abalone.RGeometry": {
+      "lean": "590a6247061458d6d7f677f1da7ce6c5e6cf8ec0216240f3d4aa047db8f2d5a3",
+      "olean": "dd0e78c5a12a40cd5b584bd4f45da9463cc422194d568fc173fddedf0bf2066f"
+    },
+    "Abalone.RMemory": {
+      "lean": "4ecb4c6b259b6ebc8ae8a4aee323a5cb69a982859ea605cba414a5b08412d2df",
+      "olean": "67264d7bc6bb64cacc7e5957f30f7a2ac2e365350aee5272ee67ac6f79ba5438"
+    },
+    "Abalone.RSource": {
+      "lean": "353961a4a08ce0b9fba7da85ea071f89abd40a65b7912a5a40749b3198c37874",
+      "olean": "610327f689e006a21c1a0416fce198231e28c9a163d56c6fcc8c9fc235f5e506"
+    },
+    "Abalone.RWholeComplete": {
+      "lean": "992c8b72bf0fa14c01628141308380b97444ab78da313dc0b1bf6aa47fe81974",
+      "olean": "369c538bf62a229e09e4effef01505134c9cea71481d0673d091d43d6fa902d6"
+    },
+    "Abalone.RWholeHandoff": {
+      "lean": "60b8444c85555a53b02a9247fa8826c1e4519e99c240705dbdf26cfe96cff037",
+      "olean": "330b645925985c32fc110626fab59f5eec51fb0e991f1fdd5091039cdc1f7db8"
+    },
+    "Abalone.RawGeometry": {
+      "lean": "1b314a2ba27f8d1c77e0db75844e724f5c28a919b45b43b518ac35e79d432f72",
+      "olean": "4e92ec2270aee1473aa8493daaa72bf5290151df343110298ff1a870aab6fabb"
+    },
+    "Abalone.RawPreservation": {
+      "lean": "621e7986bda701937b2683ab59df8bf0e7bedc5de002b1d0f8113ef51c7e18e2",
+      "olean": "4a7bd2a53cb8fcc1a69acd5f1da5d45c30e2e78ad24c50fc14f719aa9bdd3589"
+    },
+    "Abalone.RawValidity": {
+      "lean": "0c7d63bc198f4d03975319499ce6f71416a4b253808880602fb6119f5d3c1636",
+      "olean": "1a678daeefcbb2700308582462ace42f5dbefdd234fff2c3fe21d346ec2a03bd"
+    },
+    "Abalone.RuleEquivalence": {
+      "lean": "8bd2749191fae0e17797b8207548d38d60ff41869fb61c1a726ce1a016f4c579",
+      "olean": "409f7284e4c8f82392407a03e420eb6cf03057883acb4727b77ca8c5e12504f5"
+    },
+    "Abalone.Rules": {
+      "lean": "e66c3876b76fda381f07ea36c5e1c6d7b24264a3c135c67e1360ea576c95c413",
+      "olean": "4e7dfba9358eaef4941dd7a82545ce668fc535283131cb78ea0d3c55a1f307bc"
+    },
+    "Abalone.SDefense": {
+      "lean": "3fce256b005d900535ad3fe196cfb6b23e3821a5b3398eb7ff59b9670d64d5f4",
+      "olean": "a1cc6930e8bd2beba9a7543f401880a5ab500c48b77787194907e30ab595919f"
+    },
+    "Abalone.StrongHuman": {
+      "lean": "9eb03a734c1222564e7ccb936c14926cf6e79f1cf7a6af0dddc6c564975772b4",
+      "olean": "4bc2c61bbe8edd9aace55a6440fd2f9997dad2954c856be7e21a436f25ab3687"
+    },
+    "Abalone.UpperHuman": {
+      "lean": "bd124339e7e91a7913b30ddb0df9aad560fd8e5090b6ec740a5091d39bed98db",
+      "olean": "c787c4a2c207139a77ea1b909f702d0bc9553a9c6d860a2f1672cf7104b3b952"
+    },
+    "Abalone.XBaseGeometry": {
+      "lean": "bc1013b4ccd1e68cb7a9162616f2052e6c400b35c1eb67a09e4ca9a13e863044",
+      "olean": "9a810cfedd28dc05573d64afec8fef160d0162151b8de10de4441c3e037a5057"
+    },
+    "AbstractGame.ColorRelabel": {
+      "lean": "97393d3e24dc8f68f77bae7d04203e08f51eaa2d80938c350832f4e8d666b373",
+      "olean": "6913d0f446f8821fb4b8bd11771f17e10f5a943fd5499be131d2df1d9ce437ca"
+    },
+    "AbstractGame.Composition": {
+      "lean": "0bfc15490a0e3867c655be3c40aae542e1b88f9bc11279d4b6a1791d32daba44",
+      "olean": "3814fc9645eca12385fcfa79e0689182208f6177a792931329583c5680913722"
+    },
+    "AbstractGame.Core": {
+      "lean": "edd77ac2d769cd166f5d6d6b56b4d09f7014ba7570d69a3fa7fee13172ff3075",
+      "olean": "aac67c87ae85eaf8944df6ff576f22519b3835ae68d4a63e026a2ce2a18715f3"
+    },
+    "AbstractGame.DrawClosure": {
+      "lean": "afc20d9e84325550023d1145431fdc1ed87fb895244429b0663d6d628446ad51",
+      "olean": "ce12f9d7a75d7eb0e25675f44ece342474e70b1b4fc7e8ff82078665fa6f15c7"
+    },
+    "AbstractGame.HandoffOrder": {
+      "lean": "2f634d408f103d77b5610702093c130532c342ef04b267063e272fc0e2d56c1b",
+      "olean": "dd3ef04a290c3bcbb9cbd3c27431e99ab1360139f9b7717ac38bfa55e2b4b323"
+    },
+    "AbstractGame.HandoffOrderTransfer": {
+      "lean": "4fd9f63687ff24827998fc49e5c291dc25c8cf626d4ccc8270ceda9313e81b95",
+      "olean": "ab105977e4c06b965dae108069e0850c5c3518e832069e85529d24d632cac53e"
+    },
+    "AbstractGame.Invariant": {
+      "lean": "fd565acc782c010092d9cbf590f1c9e7acd9ffcf669c633f3c3e23627fa85358",
+      "olean": "206e87c5ac7755243bc865e0f346b4054094ed17ad499dde339c7278b4f31b03"
+    },
+    "AbstractGame.MemoryExtension": {
+      "lean": "3dde29d8d3e52f63e7bfe1d4d81f993c8d24923461a4a4f9e25b0720f9ba06f0",
+      "olean": "c5b4ed232ce016c53d13d08c60a46e5fff1f61bfb42a531710a4bd2c0cc8497f"
+    },
+    "AbstractGame.MemoryLift": {
+      "lean": "39e2c3aa012fe0e389f8513db1548dfecfdadcb604b036e8d64fa5551a1193ed",
+      "olean": "2a74c35dccf4ba21ecc844ef4651358b49cbb62e08652ec3ef2a5a509bd7d742"
+    },
+    "AbstractGame.MemoryTransfer": {
+      "lean": "cdf9c437de8392c3aec432c6ca669a45ee13530affc658988944829c07eee0b0",
+      "olean": "79d22296fd4d446a42d96115838abfa31b753ca897a12da6333db32de00d8993"
+    },
+    "AbstractGame.OneMoveWin": {
+      "lean": "5a6876f277e00fb2c72ea3a06ead3b881b082cb728d4674575b9f7836b40f50e",
+      "olean": "1d5a536eaab7064f879ea4e9f46e6e837a2fc914fc6420e2efc2a7cd0c81b37c"
+    },
+    "AbstractGame.Rank": {
+      "lean": "48cea1931800ad964c810588681d63fbd391e467715b15974eef5a79aa39ea53",
+      "olean": "3158a2ec560219f0b8fbcb490b44e2f8a654f9525fdd10fce17542205e0dd3c2"
+    },
+    "AbstractGame.StrategyConfrontation": {
+      "lean": "dec1d238cc4f655fc5c1d803f30e8977ff14b5a1ad3bf64437769249554978e6",
+      "olean": "159677078609e4dec27c2915a962cee8c6642761d36e5ba6b64b4cb01719d54a"
+    },
+    "AbstractGame.WinTail": {
+      "lean": "57e97eb0da07bbef3f38f344bf3be7f9dd92b097ffdc7785980f6530ba7264ca",
+      "olean": "bca68a304ec1be4636d2cf5c5e80b64593019c19ce6bb0c3621e470a94a02583"
+    }
+  },
+  "total_wall_seconds": 979.29,
+  "runs": [
+    {
+      "label": "Abalone.StrongHuman",
+      "kind": "standalone",
+      "threads": 1,
+      "modules": [
+        "Abalone.StrongHuman"
+      ],
+      "wall_seconds": 53.132,
+      "peak_ram_bytes": 916930560,
+      "peak_commit_bytes": 1370746880,
+      "exit": 0
+    },
+    {
+      "label": "Abalone.REntryCertificate",
+      "kind": "standalone",
+      "threads": 1,
+      "modules": [
+        "Abalone.REntryCertificate"
+      ],
+      "wall_seconds": 48.557,
+      "peak_ram_bytes": 1107386368,
+      "peak_commit_bytes": 1538887680,
+      "exit": 0
+    },
+    {
+      "label": "Abalone.RBaseCertificate",
+      "kind": "standalone",
+      "threads": 1,
+      "modules": [
+        "Abalone.RBaseCertificate"
+      ],
+      "wall_seconds": 50.407,
+      "peak_ram_bytes": 1166569472,
+      "peak_commit_bytes": 1601003520,
+      "exit": 0
+    },
+    {
+      "label": "Abalone.XBaseGeometry",
+      "kind": "standalone",
+      "threads": 1,
+      "modules": [
+        "Abalone.XBaseGeometry"
+      ],
+      "wall_seconds": 40.647,
+      "peak_ram_bytes": 2747277312,
+      "peak_commit_bytes": 3183075328,
+      "exit": 0
+    },
+    {
+      "label": "Abalone.EBDefense",
+      "kind": "standalone",
+      "threads": 1,
+      "modules": [
+        "Abalone.EBDefense"
+      ],
+      "wall_seconds": 51.563,
+      "peak_ram_bytes": 751419392,
+      "peak_commit_bytes": 1200906240,
+      "exit": 0
+    },
+    {
+      "label": "Abalone.RBaseGates",
+      "kind": "standalone",
+      "threads": 1,
+      "modules": [
+        "Abalone.RBaseGates"
+      ],
+      "wall_seconds": 86.056,
+      "peak_ram_bytes": 775458816,
+      "peak_commit_bytes": 1221697536,
+      "exit": 0
+    },
+    {
+      "label": "Abalone.UpperHuman",
+      "kind": "standalone",
+      "threads": 1,
+      "modules": [
+        "Abalone.UpperHuman"
+      ],
+      "wall_seconds": 97.349,
+      "peak_ram_bytes": 816156672,
+      "peak_commit_bytes": 1276137472,
+      "exit": 0
+    },
+    {
+      "label": "Abalone.RGeometry",
+      "kind": "standalone",
+      "threads": 1,
+      "modules": [
+        "Abalone.RGeometry"
+      ],
+      "wall_seconds": 5.875,
+      "peak_ram_bytes": 473300992,
+      "peak_commit_bytes": 907804672,
+      "exit": 0
+    },
+    {
+      "label": "Abalone.LowerHuman",
+      "kind": "standalone",
+      "threads": 1,
+      "modules": [
+        "Abalone.LowerHuman"
+      ],
+      "wall_seconds": 32.648,
+      "peak_ram_bytes": 1838202880,
+      "peak_commit_bytes": 2294784000,
+      "exit": 0
+    },
+    {
+      "label": "Abalone.SDefense",
+      "kind": "standalone",
+      "threads": 1,
+      "modules": [
+        "Abalone.SDefense"
+      ],
+      "wall_seconds": 50.219,
+      "peak_ram_bytes": 594923520,
+      "peak_commit_bytes": 1045499904,
+      "exit": 0
+    },
+    {
+      "label": "Abalone.RMemory",
+      "kind": "standalone",
+      "threads": 1,
+      "modules": [
+        "Abalone.RMemory"
+      ],
+      "wall_seconds": 4.794,
+      "peak_ram_bytes": 366198784,
+      "peak_commit_bytes": 792281088,
+      "exit": 0
+    },
+    {
+      "label": "Abalone.RawPreservation",
+      "kind": "standalone",
+      "threads": 1,
+      "modules": [
+        "Abalone.RawPreservation"
+      ],
+      "wall_seconds": 4.75,
+      "peak_ram_bytes": 376336384,
+      "peak_commit_bytes": 807165952,
+      "exit": 0
+    },
+    {
+      "label": "Abalone.ImmediateCertificate",
+      "kind": "standalone",
+      "threads": 1,
+      "modules": [
+        "Abalone.ImmediateCertificate"
+      ],
+      "wall_seconds": 4.726,
+      "peak_ram_bytes": 395124736,
+      "peak_commit_bytes": 832610304,
+      "exit": 0
+    },
+    {
+      "label": "Abalone.CenterCertificate",
+      "kind": "standalone",
+      "threads": 1,
+      "modules": [
+        "Abalone.CenterCertificate"
+      ],
+      "wall_seconds": 45.314,
+      "peak_ram_bytes": 1249804288,
+      "peak_commit_bytes": 1694629888,
+      "exit": 0
+    },
+    {
+      "label": "Abalone.RGateCertificate",
+      "kind": "standalone",
+      "threads": 1,
+      "modules": [
+        "Abalone.RGateCertificate"
+      ],
+      "wall_seconds": 245.349,
+      "peak_ram_bytes": 1885089792,
+      "peak_commit_bytes": 2322309120,
+      "exit": 0
+    },
+    {
+      "label": "light-batch-01 (4 mods: Abalone.CenterWin..Abalone.MoveSpec)",
+      "kind": "batch",
+      "threads": 2,
+      "modules": [
+        "Abalone.CenterWin",
+        "Abalone.ColorSwap",
+        "Abalone.ImmediateWin",
+        "Abalone.MoveSpec"
+      ],
+      "wall_seconds": 16.993,
+      "peak_ram_bytes": 952418304,
+      "peak_commit_bytes": 1399570432,
+      "exit": 0
+    },
+    {
+      "label": "light-batch-02 (4 mods: Abalone.MoveSpecAction..Abalone.RBaseAdmission)",
+      "kind": "batch",
+      "threads": 2,
+      "modules": [
+        "Abalone.MoveSpecAction",
+        "Abalone.MoveSpecGeometry",
+        "Abalone.MoveSpecOperations",
+        "Abalone.RBaseAdmission"
+      ],
+      "wall_seconds": 16.796,
+      "peak_ram_bytes": 952827904,
+      "peak_commit_bytes": 1387524096,
+      "exit": 0
+    },
+    {
+      "label": "light-batch-03 (4 mods: Abalone.RBaseGeometry..Abalone.RControllerCover)",
+      "kind": "batch",
+      "threads": 2,
+      "modules": [
+        "Abalone.RBaseGeometry",
+        "Abalone.RBaseNonloss",
+        "Abalone.RColorNonloss",
+        "Abalone.RControllerCover"
+      ],
+      "wall_seconds": 16.618,
+      "peak_ram_bytes": 946913280,
+      "peak_commit_bytes": 1378672640,
+      "exit": 0
+    },
+    {
+      "label": "light-batch-04 (4 mods: Abalone.REntryGeometry..Abalone.RGateGeometry)",
+      "kind": "batch",
+      "threads": 2,
+      "modules": [
+        "Abalone.REntryGeometry",
+        "Abalone.RGame",
+        "Abalone.RGateComplete",
+        "Abalone.RGateGeometry"
+      ],
+      "wall_seconds": 16.725,
+      "peak_ram_bytes": 950497280,
+      "peak_commit_bytes": 1383796736,
+      "exit": 0
+    },
+    {
+      "label": "light-batch-05 (4 mods: Abalone.RGateHandoff..Abalone.RWholeHandoff)",
+      "kind": "batch",
+      "threads": 2,
+      "modules": [
+        "Abalone.RGateHandoff",
+        "Abalone.RSource",
+        "Abalone.RWholeComplete",
+        "Abalone.RWholeHandoff"
+      ],
+      "wall_seconds": 17.165,
+      "peak_ram_bytes": 951033856,
+      "peak_commit_bytes": 1395884032,
+      "exit": 0
+    },
+    {
+      "label": "light-batch-06 (4 mods: Abalone.RawGeometry..Abalone.Rules)",
+      "kind": "batch",
+      "threads": 2,
+      "modules": [
+        "Abalone.RawGeometry",
+        "Abalone.RawValidity",
+        "Abalone.RuleEquivalence",
+        "Abalone.Rules"
+      ],
+      "wall_seconds": 16.905,
+      "peak_ram_bytes": 946368512,
+      "peak_commit_bytes": 1375526912,
+      "exit": 0
+    },
+    {
+      "label": "light-batch-07 (4 mods: AbstractGame.ColorRelabel..AbstractGame.DrawClosure)",
+      "kind": "batch",
+      "threads": 2,
+      "modules": [
+        "AbstractGame.ColorRelabel",
+        "AbstractGame.Composition",
+        "AbstractGame.Core",
+        "AbstractGame.DrawClosure"
+      ],
+      "wall_seconds": 16.917,
+      "peak_ram_bytes": 944300032,
+      "peak_commit_bytes": 1366745088,
+      "exit": 0
+    },
+    {
+      "label": "light-batch-08 (4 mods: AbstractGame.HandoffOrder..AbstractGame.MemoryExtension)",
+      "kind": "batch",
+      "threads": 2,
+      "modules": [
+        "AbstractGame.HandoffOrder",
+        "AbstractGame.HandoffOrderTransfer",
+        "AbstractGame.Invariant",
+        "AbstractGame.MemoryExtension"
+      ],
+      "wall_seconds": 15.874,
+      "peak_ram_bytes": 940077056,
+      "peak_commit_bytes": 1366028288,
+      "exit": 0
+    },
+    {
+      "label": "light-batch-09 (4 mods: AbstractGame.MemoryLift..AbstractGame.Rank)",
+      "kind": "batch",
+      "threads": 2,
+      "modules": [
+        "AbstractGame.MemoryLift",
+        "AbstractGame.MemoryTransfer",
+        "AbstractGame.OneMoveWin",
+        "AbstractGame.Rank"
+      ],
+      "wall_seconds": 15.797,
+      "peak_ram_bytes": 934092800,
+      "peak_commit_bytes": 1360703488,
+      "exit": 0
+    },
+    {
+      "label": "light-batch-10 (2 mods: AbstractGame.StrategyConfrontation..AbstractGame.WinTail)",
+      "kind": "batch",
+      "threads": 2,
+      "modules": [
+        "AbstractGame.StrategyConfrontation",
+        "AbstractGame.WinTail"
+      ],
+      "wall_seconds": 8.099,
+      "peak_ram_bytes": 951013376,
+      "peak_commit_bytes": 1376743424,
+      "exit": 0
+    }
+  ]
+}

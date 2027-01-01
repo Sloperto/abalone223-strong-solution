@@ -1,0 +1,138 @@
+{
+  "status": "PASS",
+  "source": "/mnt/data/abalone223_oct22_audit/input/abalone223_strong_solution/proofs",
+  "semantically_checked_tables": [
+    "distance_proof/COVERAGE.md",
+    "distance_proof/DISTANCE_02.md",
+    "distance_proof/DISTANCE_03.md",
+    "distance_proof/DISTANCE_04.md",
+    "distance_proof/DISTANCE_05.md",
+    "distance_proof/DISTANCE_06.md",
+    "distance_proof/DISTANCE_07.md",
+    "distance_proof/DISTANCE_08.md",
+    "distance_proof/DISTANCE_09.md",
+    "distance_proof/DISTANCE_10.md",
+    "distance_proof/DISTANCE_11.md",
+    "distance_proof/DISTANCE_12.md"
+  ],
+  "other_documents_hashed_not_parsed": [
+    "ANCHOR_REGION.md",
+    "CENTER_REDUCTION.md",
+    "COMMON_STRATEGY_PRINCIPLES.md",
+    "COMPLETE_SOLUTION.md",
+    "COMPRESSED_SOLUTION.md",
+    "DEFENDER_CORE.md",
+    "DEFENDER_REGION.md",
+    "DEFENDER_SHAPES.md",
+    "DEFENDER_SHAPE_CLASSIFICATION.md",
+    "DEFENDER_SHUTTLE.md",
+    "DEFENDER_TACTICS.md",
+    "DISTANCE_BOUND.md",
+    "DISTANCE_LOWER.md",
+    "DN_B_PREDECESSORS.md",
+    "DN_SPLIT_PREDECESSORS.md",
+    "DRAW_CLOSURE.md",
+    "DZ_LOCAL_STRUCTURE.md",
+    "DZ_NO_LOSS_GEOMETRY.md",
+    "EMPTY_CENTER_DIRECT_GEOMETRY.md",
+    "EMPTY_CENTER_ONE_STEP.md",
+    "EMPTY_CENTER_SOLUTION.md",
+    "EXACT_DISTANCE.md",
+    "GEOMETRIC_SOLUTION_APPENDIX.md",
+    "GEOMETRIC_SOLUTION_MAIN.md",
+    "GEOMETRIC_SOLUTION_V1_1.md",
+    "LEMMA_RT_GEOMETRY.md",
+    "LEMMA_R_INVARIANT.md",
+    "LOCAL_CERTIFICATES.md",
+    "NONOWNER_SOLUTION.md",
+    "NO_MOVE_COMPRESSED.md",
+    "NO_MOVE_RULES.md",
+    "PROOFS.md",
+    "PROOF_FOUNDATIONS.md",
+    "README.ko.md",
+    "README.md",
+    "RULE_P_ORDER.md",
+    "R_BRACE_AND_SHUTTLE.md",
+    "R_COMMON_PRINCIPLES.md",
+    "R_EMPTY_CENTER_ENTRY.md",
+    "R_ENTRY_COLLISIONS.md",
+    "R_GATE_COMMON_PRINCIPLES.md",
+    "R_GEOMETRIC_CLOSURE.md",
+    "R_GEOMETRIC_ENTRY.md",
+    "R_GEOMETRIC_PROOF.md",
+    "R_INTEGRATION.md",
+    "R_OUTER_DIRECT_ENTRY.md",
+    "R_OUTER_HANDOFF.md",
+    "R_SHAPE_OBLIGATIONS.md",
+    "R_SOURCE_CENTRAL.md",
+    "R_SOURCE_EMPTY.md",
+    "R_SPLIT_PROGRESS.md",
+    "SPLIT_DRAW_FINITE_REDUCTION.md",
+    "SPLIT_DRAW_REGION.md",
+    "SPLIT_TACTICS.md",
+    "SPLIT_TACTICS_COMPRESSED.md",
+    "STAY_RULE.md",
+    "STRUCTURAL_DISTANCE_BOUND.md",
+    "STRUCTURAL_WL_AND_DN.md",
+    "S_CURRENT_PLAYER_DEFENSE.md",
+    "THREAT_ANSWERS.md",
+    "THREAT_BOUNDARY.md",
+    "THREAT_DEEP_CENTER.md",
+    "THREAT_DEEP_ESCAPE.md",
+    "THREAT_GEOMETRY.md",
+    "r_invariant/GEOMETRIC_RESIDUAL.md",
+    "r_invariant/RETURN_CERTIFICATE.md"
+  ],
+  "prose_semantically_checked": false,
+  "checker_dependencies": [
+    "Python standard library",
+    "root solve.Board move generator"
+  ],
+  "imports_existing_proof_auditors": false,
+  "certificate_checked_before_reading_tablebase": true,
+  "coverage_representatives": 1080,
+  "active_states": 8400,
+  "explicit_action_rows": 3225,
+  "all_edges_including_pass": 55740,
+  "draw_states_checked": 1820,
+  "immobile_states": 4,
+  "terminal_states": 2448,
+  "exact_distance_comparisons": 8400,
+  "wdl_comparisons": {
+    "pass": 8400,
+    "loss": 8400,
+    "draw": 8400
+  },
+  "class_counts": {
+    "A": {
+      "L": 520,
+      "W": 600
+    },
+    "B": {
+      "W": 2160,
+      "D": 72,
+      "L": 8
+    },
+    "E": {
+      "W": 736,
+      "D": 336,
+      "L": 48
+    },
+    "N": {
+      "D": 792,
+      "L": 908,
+      "W": 540
+    },
+    "S": {
+      "W": 844,
+      "D": 620,
+      "L": 216
+    }
+  },
+  "maximum_distance": 12,
+  "limitations": "Checks structured coverage/distance tables using solve.Board, then compares the tablebase. Other Markdown files are hashed, not parsed; natural-language arguments and separate tactical tables are not semantically checked. Hashes identify the current input, not agreement with a trusted manifest. Not external peer review or proof-assistant certification."
+}
+
+real	0m1.816s
+user	0m2.145s
+sys	0m0.109s

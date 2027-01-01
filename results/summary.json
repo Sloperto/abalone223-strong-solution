@@ -1,0 +1,1221 @@
+{
+  "active_vertices": 8400,
+  "c0": {
+    "black": "cgj",
+    "dtm": null,
+    "gray": "adh",
+    "id": 7092,
+    "strategy_action": {
+      "destination": "f",
+      "direction": [
+        0,
+        -1
+      ],
+      "ejection": false,
+      "group": "j",
+      "kind": "single",
+      "pushed": ""
+    },
+    "strategy_successor": 2251,
+    "turn": "Black",
+    "value": "D"
+  },
+  "c0_opening_moves": [
+    {
+      "black": "cfg",
+      "dtm": null,
+      "gray": "adh",
+      "id": 2251,
+      "opening_action": {
+        "destination": "f",
+        "direction": [
+          0,
+          -1
+        ],
+        "ejection": false,
+        "group": "j",
+        "kind": "single",
+        "pushed": ""
+      },
+      "strategy_action": {
+        "destination": "e",
+        "direction": [
+          1,
+          -1
+        ],
+        "ejection": false,
+        "group": "h",
+        "kind": "single",
+        "pushed": ""
+      },
+      "strategy_successor": 2244,
+      "turn": "Gray",
+      "value": "D"
+    },
+    {
+      "black": "cfi",
+      "dtm": 7,
+      "gray": "adh",
+      "id": 4783,
+      "opening_action": {
+        "destination": "fi",
+        "direction": [
+          -1,
+          0
+        ],
+        "ejection": false,
+        "group": "gj",
+        "kind": "broadside",
+        "pushed": ""
+      },
+      "strategy_action": {
+        "destination": "e",
+        "direction": [
+          1,
+          -1
+        ],
+        "ejection": false,
+        "group": "h",
+        "kind": "single",
+        "pushed": ""
+      },
+      "strategy_successor": 4764,
+      "turn": "Gray",
+      "value": "W"
+    },
+    {
+      "black": "cgi",
+      "dtm": 7,
+      "gray": "adh",
+      "id": 5133,
+      "opening_action": {
+        "destination": "i",
+        "direction": [
+          -1,
+          0
+        ],
+        "ejection": false,
+        "group": "j",
+        "kind": "single",
+        "pushed": ""
+      },
+      "strategy_action": {
+        "destination": "e",
+        "direction": [
+          1,
+          0
+        ],
+        "ejection": false,
+        "group": "d",
+        "kind": "single",
+        "pushed": ""
+      },
+      "strategy_successor": 5136,
+      "turn": "Gray",
+      "value": "W"
+    },
+    {
+      "black": "bfj",
+      "dtm": 7,
+      "gray": "adh",
+      "id": 6673,
+      "opening_action": {
+        "destination": "bf",
+        "direction": [
+          -1,
+          0
+        ],
+        "ejection": false,
+        "group": "cg",
+        "kind": "broadside",
+        "pushed": ""
+      },
+      "strategy_action": {
+        "destination": "e",
+        "direction": [
+          0,
+          1
+        ],
+        "ejection": false,
+        "group": "a",
+        "kind": "single",
+        "pushed": ""
+      },
+      "strategy_successor": 6680,
+      "turn": "Gray",
+      "value": "W"
+    },
+    {
+      "black": "cfj",
+      "dtm": 7,
+      "gray": "adh",
+      "id": 6743,
+      "opening_action": {
+        "destination": "f",
+        "direction": [
+          -1,
+          0
+        ],
+        "ejection": false,
+        "group": "g",
+        "kind": "single",
+        "pushed": ""
+      },
+      "strategy_action": {
+        "destination": "e",
+        "direction": [
+          1,
+          0
+        ],
+        "ejection": false,
+        "group": "d",
+        "kind": "single",
+        "pushed": ""
+      },
+      "strategy_successor": 6746,
+      "turn": "Gray",
+      "value": "W"
+    },
+    {
+      "black": "bgj",
+      "dtm": 7,
+      "gray": "adh",
+      "id": 7023,
+      "opening_action": {
+        "destination": "b",
+        "direction": [
+          -1,
+          0
+        ],
+        "ejection": false,
+        "group": "c",
+        "kind": "single",
+        "pushed": ""
+      },
+      "strategy_action": {
+        "destination": "e",
+        "direction": [
+          1,
+          0
+        ],
+        "ejection": false,
+        "group": "d",
+        "kind": "single",
+        "pushed": ""
+      },
+      "strategy_successor": 7026,
+      "turn": "Gray",
+      "value": "W"
+    },
+    {
+      "black": "fgj",
+      "dtm": null,
+      "gray": "adh",
+      "id": 7307,
+      "opening_action": {
+        "destination": "f",
+        "direction": [
+          -1,
+          1
+        ],
+        "ejection": false,
+        "group": "c",
+        "kind": "single",
+        "pushed": ""
+      },
+      "strategy_action": {
+        "destination": "e",
+        "direction": [
+          1,
+          -1
+        ],
+        "ejection": false,
+        "group": "h",
+        "kind": "single",
+        "pushed": ""
+      },
+      "strategy_successor": 7294,
+      "turn": "Gray",
+      "value": "D"
+    }
+  ],
+  "c0_reachable_any_legal_active": 8396,
+  "c0_reachable_any_legal_terminal": 2448,
+  "c0_reachable_draw_preserving_spatial_constellations": 13,
+  "c0_reachable_draw_preserving_states": 31,
+  "c0_reachable_with_forced_pass_active": 8400,
+  "c0_reachable_with_forced_pass_terminal": 2448,
+  "cell_order": "abcdefghij",
+  "center_lemma_validation": {
+    "black_center_constellations": 280,
+    "exceptions": [],
+    "pair_counts": {
+      "WL": 260,
+      "WW": 20
+    }
+  },
+  "compute_seconds": 0.710879,
+  "coordinates": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      -1,
+      1
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      -1,
+      2
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      1,
+      2
+    ]
+  ],
+  "draw_scc_count": 1268,
+  "draw_scc_sizes": {
+    "1": 1256,
+    "4": 8,
+    "28": 2,
+    "238": 2
+  },
+  "ejection_edges": 3000,
+  "forced_pass_active_scc_count": 1,
+  "forced_pass_active_scc_sizes": {
+    "8400": 1
+  },
+  "forced_pass_edges": 4,
+  "full_active_scc_count": 9,
+  "full_active_scc_outcome_counts": [
+    {
+      "D": 1820,
+      "L": 1696,
+      "W": 4876
+    },
+    {
+      "L": 1
+    },
+    {
+      "W": 1
+    }
+  ],
+  "full_active_scc_sizes": {
+    "1": 8,
+    "8392": 1
+  },
+  "internal_legal_edges": 52736,
+  "legal_edges": 55736,
+  "legal_outdegree_max": 14,
+  "legal_outdegree_min": 0,
+  "max_losing_example": {
+    "black": "abd",
+    "dtm": 12,
+    "gray": "chj",
+    "id": 123,
+    "strategy_action": {
+      "destination": "f",
+      "direction": [
+        -1,
+        1
+      ],
+      "ejection": false,
+      "group": "c",
+      "kind": "single",
+      "pushed": ""
+    },
+    "strategy_successor": 126,
+    "turn": "Gray",
+    "value": "L"
+  },
+  "max_winning_example": {
+    "black": "abd",
+    "dtm": 11,
+    "gray": "fhj",
+    "id": 126,
+    "strategy_action": {
+      "destination": "e",
+      "direction": [
+        -1,
+        1
+      ],
+      "ejection": false,
+      "group": "b",
+      "kind": "single",
+      "pushed": ""
+    },
+    "strategy_successor": 547,
+    "turn": "Black",
+    "value": "W"
+  },
+  "paper_223_fixtures": {
+    "C0": {
+      "black": "cgj",
+      "dtm": [
+        null,
+        null
+      ],
+      "gray": "adh",
+      "ids": [
+        7092,
+        7093
+      ],
+      "values": "DD"
+    },
+    "C1": {
+      "black": "cfg",
+      "dtm": [
+        3,
+        null
+      ],
+      "gray": "adh",
+      "ids": [
+        2250,
+        2251
+      ],
+      "values": "WD"
+    },
+    "C2": {
+      "black": "cfg",
+      "dtm": [
+        null,
+        null
+      ],
+      "gray": "ade",
+      "ids": [
+        2244,
+        2245
+      ],
+      "values": "DD"
+    },
+    "C3": {
+      "black": "cfg",
+      "dtm": [
+        null,
+        null
+      ],
+      "gray": "deh",
+      "ids": [
+        2258,
+        2259
+      ],
+      "values": "DD"
+    },
+    "C4": {
+      "black": "bfg",
+      "dtm": [
+        3,
+        null
+      ],
+      "gray": "ade",
+      "ids": [
+        2174,
+        2175
+      ],
+      "values": "WD"
+    },
+    "C5": {
+      "black": "bcg",
+      "dtm": [
+        1,
+        null
+      ],
+      "gray": "ade",
+      "ids": [
+        1540,
+        1541
+      ],
+      "values": "WD"
+    },
+    "C6": {
+      "black": "bfg",
+      "dtm": [
+        null,
+        null
+      ],
+      "gray": "dei",
+      "ids": [
+        2200,
+        2201
+      ],
+      "values": "DD"
+    },
+    "C7": {
+      "black": "bcg",
+      "dtm": [
+        null,
+        3
+      ],
+      "gray": "dei",
+      "ids": [
+        1564,
+        1565
+      ],
+      "values": "DW"
+    },
+    "C8": {
+      "black": "cfg",
+      "dtm": [
+        1,
+        null
+      ],
+      "gray": "dei",
+      "ids": [
+        2270,
+        2271
+      ],
+      "values": "WD"
+    }
+  },
+  "policies": {
+    "draw": {
+      "burnside_color_swap_fixed": [
+        0,
+        32,
+        8,
+        80
+      ],
+      "burnside_fixed": [
+        4200,
+        24,
+        96,
+        0
+      ],
+      "certificate_check": {
+        "edges_checked": 55736,
+        "rank_and_bellman_checks": "PASS",
+        "vertices_checked": 10848
+      },
+      "changed_vs_loss": [
+        {
+          "black": "adh",
+          "from": "L",
+          "gray": "bei",
+          "id": 2682,
+          "to": "D",
+          "turn": 0
+        },
+        {
+          "black": "bei",
+          "from": "L",
+          "gray": "adh",
+          "id": 4433,
+          "to": "D",
+          "turn": 1
+        },
+        {
+          "black": "bfi",
+          "from": "L",
+          "gray": "cgj",
+          "id": 4745,
+          "to": "D",
+          "turn": 1
+        },
+        {
+          "black": "cgj",
+          "from": "L",
+          "gray": "bfi",
+          "id": 7124,
+          "to": "D",
+          "turn": 0
+        }
+      ],
+      "counts": {
+        "D": 1824,
+        "L": 1696,
+        "W": 4880
+      },
+      "counts_by_turn": {
+        "0": {
+          "D": 912,
+          "L": 848,
+          "W": 2440
+        },
+        "1": {
+          "D": 912,
+          "L": 848,
+          "W": 2440
+        }
+      },
+      "dtm_histogram": {
+        "1": 2532,
+        "2": 564,
+        "3": 1148,
+        "4": 636,
+        "5": 780,
+        "6": 292,
+        "7": 280,
+        "8": 108,
+        "9": 96,
+        "10": 72,
+        "11": 44,
+        "12": 24
+      },
+      "geometric_and_color_swap_orbits": 555,
+      "geometric_group_order": 4,
+      "geometric_orbit_paired_values": {
+        "DD": 49,
+        "DL": 1,
+        "DW": 186,
+        "LD": 1,
+        "LL": 1,
+        "LW": 217,
+        "WD": 186,
+        "WL": 217,
+        "WW": 222
+      },
+      "geometric_orbits": 1080,
+      "immobile": [
+        {
+          "black": "adh",
+          "dtm": null,
+          "gray": "bei",
+          "id": 2682,
+          "turn": "Black",
+          "value": "D"
+        },
+        {
+          "black": "bei",
+          "dtm": null,
+          "gray": "adh",
+          "id": 4433,
+          "turn": "Gray",
+          "value": "D"
+        },
+        {
+          "black": "bfi",
+          "dtm": null,
+          "gray": "cgj",
+          "id": 4745,
+          "turn": "Gray",
+          "value": "D"
+        },
+        {
+          "black": "cgj",
+          "dtm": null,
+          "gray": "bfi",
+          "id": 7124,
+          "turn": "Black",
+          "value": "D"
+        }
+      ],
+      "max_dtm": 12,
+      "paired_turn_values": {
+        "DD": 176,
+        "DL": 4,
+        "DW": 732,
+        "LD": 4,
+        "LL": 2,
+        "LW": 842,
+        "WD": 732,
+        "WL": 842,
+        "WW": 866
+      },
+      "permutations": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        [
+          2,
+          1,
+          0,
+          6,
+          5,
+          4,
+          3,
+          9,
+          8,
+          7
+        ],
+        [
+          7,
+          8,
+          9,
+          3,
+          4,
+          5,
+          6,
+          0,
+          1,
+          2
+        ],
+        [
+          9,
+          8,
+          7,
+          6,
+          5,
+          4,
+          3,
+          2,
+          1,
+          0
+        ]
+      ]
+    },
+    "loss": {
+      "burnside_color_swap_fixed": [
+        0,
+        32,
+        8,
+        80
+      ],
+      "burnside_fixed": [
+        4200,
+        24,
+        96,
+        0
+      ],
+      "certificate_check": {
+        "edges_checked": 55736,
+        "rank_and_bellman_checks": "PASS",
+        "vertices_checked": 10848
+      },
+      "counts": {
+        "D": 1820,
+        "L": 1700,
+        "W": 4880
+      },
+      "counts_by_turn": {
+        "0": {
+          "D": 910,
+          "L": 850,
+          "W": 2440
+        },
+        "1": {
+          "D": 910,
+          "L": 850,
+          "W": 2440
+        }
+      },
+      "dtm_histogram": {
+        "0": 4,
+        "1": 2544,
+        "2": 564,
+        "3": 1136,
+        "4": 636,
+        "5": 780,
+        "6": 292,
+        "7": 280,
+        "8": 108,
+        "9": 96,
+        "10": 72,
+        "11": 44,
+        "12": 24
+      },
+      "geometric_and_color_swap_orbits": 555,
+      "geometric_group_order": 4,
+      "geometric_orbit_paired_values": {
+        "DD": 49,
+        "DL": 1,
+        "DW": 185,
+        "LD": 1,
+        "LL": 1,
+        "LW": 218,
+        "WD": 185,
+        "WL": 218,
+        "WW": 222
+      },
+      "geometric_orbits": 1080,
+      "immobile": [
+        {
+          "black": "adh",
+          "dtm": 0,
+          "gray": "bei",
+          "id": 2682,
+          "turn": "Black",
+          "value": "L"
+        },
+        {
+          "black": "bei",
+          "dtm": 0,
+          "gray": "adh",
+          "id": 4433,
+          "turn": "Gray",
+          "value": "L"
+        },
+        {
+          "black": "bfi",
+          "dtm": 0,
+          "gray": "cgj",
+          "id": 4745,
+          "turn": "Gray",
+          "value": "L"
+        },
+        {
+          "black": "cgj",
+          "dtm": 0,
+          "gray": "bfi",
+          "id": 7124,
+          "turn": "Black",
+          "value": "L"
+        }
+      ],
+      "max_dtm": 12,
+      "paired_turn_values": {
+        "DD": 176,
+        "DL": 4,
+        "DW": 730,
+        "LD": 4,
+        "LL": 2,
+        "LW": 844,
+        "WD": 730,
+        "WL": 844,
+        "WW": 866
+      },
+      "permutations": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        [
+          2,
+          1,
+          0,
+          6,
+          5,
+          4,
+          3,
+          9,
+          8,
+          7
+        ],
+        [
+          7,
+          8,
+          9,
+          3,
+          4,
+          5,
+          6,
+          0,
+          1,
+          2
+        ],
+        [
+          9,
+          8,
+          7,
+          6,
+          5,
+          4,
+          3,
+          2,
+          1,
+          0
+        ]
+      ]
+    },
+    "pass": {
+      "burnside_color_swap_fixed": [
+        0,
+        32,
+        8,
+        80
+      ],
+      "burnside_fixed": [
+        4200,
+        24,
+        96,
+        0
+      ],
+      "certificate_check": {
+        "edges_checked": 55740,
+        "rank_and_bellman_checks": "PASS",
+        "vertices_checked": 10848
+      },
+      "changed_vs_loss": [],
+      "counts": {
+        "D": 1820,
+        "L": 1700,
+        "W": 4880
+      },
+      "counts_by_turn": {
+        "0": {
+          "D": 910,
+          "L": 850,
+          "W": 2440
+        },
+        "1": {
+          "D": 910,
+          "L": 850,
+          "W": 2440
+        }
+      },
+      "dtm_histogram": {
+        "1": 2532,
+        "2": 568,
+        "3": 1148,
+        "4": 636,
+        "5": 780,
+        "6": 292,
+        "7": 280,
+        "8": 108,
+        "9": 96,
+        "10": 72,
+        "11": 44,
+        "12": 24
+      },
+      "geometric_and_color_swap_orbits": 555,
+      "geometric_group_order": 4,
+      "geometric_orbit_paired_values": {
+        "DD": 49,
+        "DL": 1,
+        "DW": 185,
+        "LD": 1,
+        "LL": 1,
+        "LW": 218,
+        "WD": 185,
+        "WL": 218,
+        "WW": 222
+      },
+      "geometric_orbits": 1080,
+      "immobile": [
+        {
+          "black": "adh",
+          "dtm": 2,
+          "gray": "bei",
+          "id": 2682,
+          "strategy_action": {
+            "kind": "forced_pass"
+          },
+          "strategy_successor": 2683,
+          "turn": "Black",
+          "value": "L"
+        },
+        {
+          "black": "bei",
+          "dtm": 2,
+          "gray": "adh",
+          "id": 4433,
+          "strategy_action": {
+            "kind": "forced_pass"
+          },
+          "strategy_successor": 4432,
+          "turn": "Gray",
+          "value": "L"
+        },
+        {
+          "black": "bfi",
+          "dtm": 2,
+          "gray": "cgj",
+          "id": 4745,
+          "strategy_action": {
+            "kind": "forced_pass"
+          },
+          "strategy_successor": 4744,
+          "turn": "Gray",
+          "value": "L"
+        },
+        {
+          "black": "cgj",
+          "dtm": 2,
+          "gray": "bfi",
+          "id": 7124,
+          "strategy_action": {
+            "kind": "forced_pass"
+          },
+          "strategy_successor": 7125,
+          "turn": "Black",
+          "value": "L"
+        }
+      ],
+      "max_dtm": 12,
+      "paired_turn_values": {
+        "DD": 176,
+        "DL": 4,
+        "DW": 730,
+        "LD": 4,
+        "LL": 2,
+        "LW": 844,
+        "WD": 730,
+        "WL": 844,
+        "WW": 866
+      },
+      "permutations": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        [
+          2,
+          1,
+          0,
+          6,
+          5,
+          4,
+          3,
+          9,
+          8,
+          7
+        ],
+        [
+          7,
+          8,
+          9,
+          3,
+          4,
+          5,
+          6,
+          0,
+          1,
+          2
+        ],
+        [
+          9,
+          8,
+          7,
+          6,
+          5,
+          4,
+          3,
+          2,
+          1,
+          0
+        ]
+      ]
+    }
+  },
+  "principal_no_move_policy": "forced pass (loss and draw alternatives also solved)",
+  "rules_source": "https://arxiv.org/abs/2308.03208",
+  "state_encoding": "[black_bitmask, gray_bitmask, turn]; turn 0=Black,1=Gray",
+  "terminal_vertices": 2448,
+  "total_vertices": 10848,
+  "validation_222": {
+    "active_vertices": 420,
+    "burnside_color_swap_fixed": [
+      0,
+      4,
+      12,
+      0,
+      0,
+      12,
+      4,
+      0,
+      0,
+      4,
+      12,
+      12
+    ],
+    "burnside_fixed": [
+      210,
+      14,
+      6,
+      0,
+      0,
+      6,
+      14,
+      0,
+      0,
+      14,
+      6,
+      6
+    ],
+    "certificate_check": {
+      "edges_checked": 1704,
+      "rank_and_bellman_checks": "PASS",
+      "vertices_checked": 468
+    },
+    "counts": {
+      "D": 252,
+      "L": 24,
+      "W": 144
+    },
+    "edges": 1704,
+    "fixture_outcomes": {
+      "B0": "WW",
+      "B1": "DD",
+      "B10": "DD",
+      "B11": "WL",
+      "B12": "WD",
+      "B13": "DD",
+      "B2": "DD",
+      "B3": "DD",
+      "B4": "WW",
+      "B5": "WD",
+      "B6": "DD",
+      "B7": "WD",
+      "B8": "WD",
+      "B9": "DD"
+    },
+    "geometric_and_color_swap_orbits": 14,
+    "geometric_group_order": 12,
+    "geometric_orbit_paired_values": {
+      "DD": 11,
+      "DW": 4,
+      "LW": 1,
+      "WD": 4,
+      "WL": 1,
+      "WW": 2
+    },
+    "geometric_orbits": 23,
+    "paired_turn_values": {
+      "DD": 84,
+      "DW": 42,
+      "LW": 12,
+      "WD": 42,
+      "WL": 12,
+      "WW": 18
+    },
+    "permutations": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      [
+        0,
+        2,
+        1,
+        3,
+        5,
+        4,
+        6
+      ],
+      [
+        1,
+        0,
+        4,
+        3,
+        2,
+        6,
+        5
+      ],
+      [
+        1,
+        4,
+        0,
+        3,
+        6,
+        2,
+        5
+      ],
+      [
+        2,
+        0,
+        5,
+        3,
+        1,
+        6,
+        4
+      ],
+      [
+        2,
+        5,
+        0,
+        3,
+        6,
+        1,
+        4
+      ],
+      [
+        4,
+        1,
+        6,
+        3,
+        0,
+        5,
+        2
+      ],
+      [
+        4,
+        6,
+        1,
+        3,
+        5,
+        0,
+        2
+      ],
+      [
+        5,
+        2,
+        6,
+        3,
+        0,
+        4,
+        1
+      ],
+      [
+        5,
+        6,
+        2,
+        3,
+        4,
+        0,
+        1
+      ],
+      [
+        6,
+        4,
+        5,
+        3,
+        1,
+        2,
+        0
+      ],
+      [
+        6,
+        5,
+        4,
+        3,
+        2,
+        1,
+        0
+      ]
+    ],
+    "terminal_vertices": 48
+  }
+}

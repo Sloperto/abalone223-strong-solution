@@ -1,0 +1,3 @@
+PASS: wrote RSourceTable.lean; 1784 sources (1772 R0, 12 C)
+PASS: R-source table regenerates byte-identically (1784 = 1772 R0 + 12 C)
+elapsed=2.46 sec

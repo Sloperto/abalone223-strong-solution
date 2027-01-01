@@ -1,0 +1,1830 @@
+{
+  "description": "Finite ejection strategies, plus a four-state draw invariant.",
+  "loss_roots": [
+    "aeh/cfj/B",
+    "afg/bde/B"
+  ],
+  "draw_cycle": [
+    "afg/bde/G",
+    "afg/deh/B",
+    "aij/deh/G",
+    "aij/bde/B"
+  ],
+  "draw_exits": [
+    "abc/deh/G",
+    "abg/deh/G",
+    "acf/deh/G",
+    "acg/deh/G",
+    "afg/bdh/B",
+    "afg/bdi/B",
+    "afg/beh/B",
+    "afg/bhi/B",
+    "afg/cde/B",
+    "afi/bde/G",
+    "afj/bde/G",
+    "afj/deh/G",
+    "agi/bde/G",
+    "agi/deh/G",
+    "agj/deh/G",
+    "ahi/bde/G",
+    "ahj/bde/G",
+    "aij/bdh/B",
+    "aij/dfh/B",
+    "aij/efh/B",
+    "bfg/deh/G"
+  ],
+  "nodes": {
+    "ab/fgh/B": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "ab/fhi/B": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "abc/deh/G": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "ac/bde/B"
+      ]
+    },
+    "abe/cfj/G": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "ae/bcf/B"
+      ]
+    },
+    "abf/dei/G": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "bf/ade/B"
+      ]
+    },
+    "abg/deh/G": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "ag/bde/B"
+      ]
+    },
+    "abg/efh/G": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "ab/fgh/B"
+      ]
+    },
+    "abh/cfj/G": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "ah/bcf/B"
+      ]
+    },
+    "abh/efi/G": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "bh/aef/B"
+      ]
+    },
+    "abh/fij/G": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "ab/fhi/B"
+      ]
+    },
+    "abi/efh/G": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "ai/bef/B"
+      ]
+    },
+    "abj/dei/G": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "bj/ade/B"
+      ]
+    },
+    "abj/efi/G": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "bj/aef/B"
+      ]
+    },
+    "ac/bde/B": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "ac/efh/B": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "ac/efj/B": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "ac/fgi/B": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "acf/bde/G": {
+      "value": "W",
+      "rank": 3,
+      "children": [
+        "acg/bef/B"
+      ]
+    },
+    "acf/deh/G": {
+      "value": "W",
+      "rank": 5,
+      "children": [
+        "acg/efh/B"
+      ]
+    },
+    "acg/bde/G": {
+      "value": "W",
+      "rank": 3,
+      "children": [
+        "acg/bef/B"
+      ]
+    },
+    "acg/bef/B": {
+      "value": "L",
+      "rank": 2,
+      "children": [
+        "cdg/bef/G",
+        "acj/bef/G"
+      ]
+    },
+    "acg/deh/G": {
+      "value": "W",
+      "rank": 5,
+      "children": [
+        "acg/efh/B"
+      ]
+    },
+    "acg/dei/G": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "cg/ade/B"
+      ]
+    },
+    "acg/efh/B": {
+      "value": "L",
+      "rank": 4,
+      "children": [
+        "abg/efh/G",
+        "bcg/efh/G",
+        "cdg/efh/G",
+        "acj/efh/G"
+      ]
+    },
+    "acg/efi/G": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "ac/fgi/B"
+      ]
+    },
+    "ach/bef/G": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "ac/efh/B"
+      ]
+    },
+    "aci/bef/B": {
+      "value": "L",
+      "rank": 2,
+      "children": [
+        "ach/bef/G",
+        "cdi/bef/G",
+        "agi/bef/G",
+        "acj/bef/G"
+      ]
+    },
+    "aci/bef/G": {
+      "value": "W",
+      "rank": 5,
+      "children": [
+        "aci/efh/B"
+      ]
+    },
+    "aci/efh/B": {
+      "value": "L",
+      "rank": 4,
+      "children": [
+        "abi/efh/G",
+        "bci/efh/G",
+        "cdi/efh/G",
+        "agi/efh/G",
+        "acj/efh/G"
+      ]
+    },
+    "aci/efh/G": {
+      "value": "W",
+      "rank": 3,
+      "children": [
+        "aci/bef/B"
+      ]
+    },
+    "acj/bef/G": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "ac/efj/B"
+      ]
+    },
+    "acj/dei/G": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "cj/ade/B"
+      ]
+    },
+    "acj/efh/G": {
+      "value": "W",
+      "rank": 3,
+      "children": [
+        "acj/efi/B"
+      ]
+    },
+    "acj/efi/B": {
+      "value": "L",
+      "rank": 2,
+      "children": [
+        "acg/efi/G",
+        "abj/efi/G",
+        "bcj/efi/G",
+        "cdj/efi/G",
+        "agj/efi/G"
+      ]
+    },
+    "ad/bfi/B": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "ad/fhi/B": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "ade/bcf/B": {
+      "value": "L",
+      "rank": 2,
+      "children": [
+        "aef/bcg/G",
+        "adh/bcf/G",
+        "aeh/bcf/G",
+        "adi/bcf/G",
+        "dei/bcf/G",
+        "ahi/bcf/G"
+      ]
+    },
+    "ade/bh/G": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "ade/bi/G": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "ade/bj/G": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "ade/cfj/G": {
+      "value": "W",
+      "rank": 3,
+      "children": [
+        "ade/bcf/B"
+      ]
+    },
+    "ade/ch/G": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "ade/ci/G": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "adh/bcf/G": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "dh/abf/B"
+      ]
+    },
+    "adh/cei/B": {
+      "value": "L",
+      "rank": 4,
+      "children": [
+        "bdh/cei/G"
+      ]
+    },
+    "adh/cfj/G": {
+      "value": "W",
+      "rank": 5,
+      "children": [
+        "adh/cei/B"
+      ]
+    },
+    "adh/efi/G": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "ah/dei/B"
+      ]
+    },
+    "adh/fij/G": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "ad/fhi/B"
+      ]
+    },
+    "adi/bcf/G": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "ad/bfi/B"
+      ]
+    },
+    "ae/bcf/B": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "ae/fhi/B": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "ae/fij/B": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "aef/bcg/G": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "ef/abg/B"
+      ]
+    },
+    "aef/bdh/B": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "ade/bh/G"
+      ]
+    },
+    "aef/bdh/G": {
+      "value": "L",
+      "rank": 2,
+      "children": [
+        "aef/cdh/B",
+        "aef/bdi/B"
+      ]
+    },
+    "aef/bdi/B": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "ade/bi/G"
+      ]
+    },
+    "aef/bdi/G": {
+      "value": "L",
+      "rank": 2,
+      "children": [
+        "aef/bdh/B",
+        "aef/cdi/B",
+        "aef/bhi/B",
+        "aef/bdj/B"
+      ]
+    },
+    "aef/bdj/B": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "ade/bj/G"
+      ]
+    },
+    "aef/bhi/B": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "efi/bh/G"
+      ]
+    },
+    "aef/bhi/G": {
+      "value": "L",
+      "rank": 4,
+      "children": [
+        "aef/bdi/B",
+        "aef/chi/B",
+        "aef/bhj/B",
+        "aef/bij/B"
+      ]
+    },
+    "aef/bhj/B": {
+      "value": "W",
+      "rank": 3,
+      "children": [
+        "efi/bhj/G"
+      ]
+    },
+    "aef/bij/B": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "efi/bj/G"
+      ]
+    },
+    "aef/bj/G": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "aef/cdh/B": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "ade/ch/G"
+      ]
+    },
+    "aef/cdi/B": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "ade/ci/G"
+      ]
+    },
+    "aef/cg/G": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "aef/chi/B": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "efi/ch/G"
+      ]
+    },
+    "aef/gj/G": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "aef/hj/G": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "aeh/bcf/G": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "eh/abf/B"
+      ]
+    },
+    "aeh/cfj/B": {
+      "value": "L",
+      "rank": 6,
+      "children": [
+        "abe/cfj/G",
+        "ade/cfj/G",
+        "abh/cfj/G",
+        "adh/cfj/G",
+        "beh/cfj/G",
+        "deh/cfj/G",
+        "aei/cfj/G",
+        "ahi/cfj/G",
+        "ehi/cfj/G"
+      ]
+    },
+    "aeh/fij/G": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "ae/fhi/B"
+      ]
+    },
+    "aei/cfj/G": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "ae/fij/B"
+      ]
+    },
+    "af/eij/B": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "afg/bde/B": {
+      "value": "L",
+      "rank": 8,
+      "children": [
+        "acf/bde/G",
+        "acg/bde/G",
+        "agi/bde/G",
+        "afj/bde/G",
+        "agj/bde/G",
+        "aij/bde/G"
+      ]
+    },
+    "afg/bdh/B": {
+      "value": "W",
+      "rank": 3,
+      "children": [
+        "aef/bdh/G"
+      ]
+    },
+    "afg/bdi/B": {
+      "value": "W",
+      "rank": 3,
+      "children": [
+        "aef/bdi/G"
+      ]
+    },
+    "afg/beh/B": {
+      "value": "W",
+      "rank": 3,
+      "children": [
+        "aef/bdh/G"
+      ]
+    },
+    "afg/bhi/B": {
+      "value": "W",
+      "rank": 5,
+      "children": [
+        "aef/bhi/G"
+      ]
+    },
+    "afg/cde/B": {
+      "value": "W",
+      "rank": 9,
+      "children": [
+        "bfg/cde/G"
+      ]
+    },
+    "afg/dei/G": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "fg/ade/B"
+      ]
+    },
+    "afi/bde/G": {
+      "value": "W",
+      "rank": 7,
+      "children": [
+        "agi/bef/B"
+      ]
+    },
+    "afj/bde/G": {
+      "value": "W",
+      "rank": 3,
+      "children": [
+        "agj/bef/B"
+      ]
+    },
+    "afj/deh/G": {
+      "value": "W",
+      "rank": 5,
+      "children": [
+        "afj/dei/B"
+      ]
+    },
+    "afj/dei/B": {
+      "value": "L",
+      "rank": 4,
+      "children": [
+        "abf/dei/G",
+        "acg/dei/G",
+        "afg/dei/G",
+        "abj/dei/G",
+        "acj/dei/G",
+        "bfj/dei/G",
+        "agj/dei/G"
+      ]
+    },
+    "afj/ehi/G": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "af/eij/B"
+      ]
+    },
+    "ag/bde/B": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "ag/efh/B": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "ag/efj/B": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "agh/bef/G": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "ag/efh/B"
+      ]
+    },
+    "agi/bde/G": {
+      "value": "W",
+      "rank": 7,
+      "children": [
+        "agi/bef/B"
+      ]
+    },
+    "agi/bef/B": {
+      "value": "L",
+      "rank": 6,
+      "children": [
+        "agh/bef/G",
+        "aci/bef/G",
+        "dgi/bef/G",
+        "agj/bef/G",
+        "aij/bef/G"
+      ]
+    },
+    "agi/bef/G": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "ai/bfg/B"
+      ]
+    },
+    "agi/deh/G": {
+      "value": "W",
+      "rank": 5,
+      "children": [
+        "agi/efh/B"
+      ]
+    },
+    "agi/efh/B": {
+      "value": "L",
+      "rank": 4,
+      "children": [
+        "aci/efh/G",
+        "bgi/efh/G",
+        "dgi/efh/G",
+        "agj/efh/G",
+        "aij/efh/G"
+      ]
+    },
+    "agi/efh/G": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "ai/fgh/B"
+      ]
+    },
+    "agj/bde/G": {
+      "value": "W",
+      "rank": 3,
+      "children": [
+        "agj/bef/B"
+      ]
+    },
+    "agj/bef/B": {
+      "value": "L",
+      "rank": 2,
+      "children": [
+        "agi/bef/G",
+        "acj/bef/G",
+        "dgj/bef/G"
+      ]
+    },
+    "agj/bef/G": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "ag/efj/B"
+      ]
+    },
+    "agj/deh/G": {
+      "value": "W",
+      "rank": 5,
+      "children": [
+        "agj/efh/B"
+      ]
+    },
+    "agj/dei/G": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "gj/ade/B"
+      ]
+    },
+    "agj/efh/B": {
+      "value": "L",
+      "rank": 4,
+      "children": [
+        "agi/efh/G",
+        "acj/efh/G",
+        "bgj/efh/G",
+        "dgj/efh/G"
+      ]
+    },
+    "agj/efh/G": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "aj/fgh/B"
+      ]
+    },
+    "agj/efi/G": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "aj/fgi/B"
+      ]
+    },
+    "ah/bcf/B": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "ah/bfi/B": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "ah/dei/B": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "ah/efj/B": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "ah/fij/B": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "ahi/bcf/G": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "ah/bfi/B"
+      ]
+    },
+    "ahi/bd/G": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "ahi/bde/G": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "ai/deh/B"
+      ]
+    },
+    "ahi/bef/G": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "ai/efh/B"
+      ]
+    },
+    "ahi/cfj/G": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "ah/fij/B"
+      ]
+    },
+    "ahi/df/G": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "ahi/ef/G": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "ahj/bde/G": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "aj/deh/B"
+      ]
+    },
+    "ahj/bef/G": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "ah/efj/B"
+      ]
+    },
+    "ai/bef/B": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "ai/bfg/B": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "ai/deh/B": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "ai/efh/B": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "ai/efj/B": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "ai/fgh/B": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "aij/bde/G": {
+      "value": "W",
+      "rank": 3,
+      "children": [
+        "aij/bef/B"
+      ]
+    },
+    "aij/bdh/B": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "ahi/bd/G"
+      ]
+    },
+    "aij/bef/B": {
+      "value": "L",
+      "rank": 2,
+      "children": [
+        "agi/bef/G",
+        "ahi/bef/G",
+        "ahj/bef/G",
+        "dij/bef/G"
+      ]
+    },
+    "aij/bef/G": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "ai/efj/B"
+      ]
+    },
+    "aij/dfh/B": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "ahi/df/G"
+      ]
+    },
+    "aij/efh/B": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "ahi/ef/G"
+      ]
+    },
+    "aij/efh/G": {
+      "value": "W",
+      "rank": 3,
+      "children": [
+        "aij/bef/B"
+      ]
+    },
+    "aj/deh/B": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "aj/fgh/B": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "aj/fgi/B": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "bc/eij/B": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "bc/fgh/B": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "bcg/efh/G": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "bc/fgh/B"
+      ]
+    },
+    "bcg/ehi/G": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "cg/bei/B"
+      ]
+    },
+    "bci/efh/G": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "ci/bef/B"
+      ]
+    },
+    "bcj/efi/G": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "bj/cef/B"
+      ]
+    },
+    "bcj/ehi/G": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "bc/eij/B"
+      ]
+    },
+    "bd/fhi/B": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "bde/ag/G": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "bde/ch/G": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "bde/ci/G": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "bde/cj/G": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "bde/fij/G": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "de/bfi/B"
+      ]
+    },
+    "bde/gh/G": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "bde/gi/G": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "bdh/cei/G": {
+      "value": "W",
+      "rank": 3,
+      "children": [
+        "bdh/efi/B"
+      ]
+    },
+    "bdh/efi/B": {
+      "value": "L",
+      "rank": 2,
+      "children": [
+        "abh/efi/G",
+        "adh/efi/G",
+        "cdh/efi/G"
+      ]
+    },
+    "bdh/fij/G": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "bd/fhi/B"
+      ]
+    },
+    "bef/acd/G": {
+      "value": "L",
+      "rank": 2,
+      "children": [
+        "bef/adg/B",
+        "bef/ach/B"
+      ]
+    },
+    "bef/ach/B": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "efh/ac/G"
+      ]
+    },
+    "bef/aci/B": {
+      "value": "W",
+      "rank": 5,
+      "children": [
+        "efh/aci/G"
+      ]
+    },
+    "bef/adg/B": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "bde/ag/G"
+      ]
+    },
+    "bef/ai/G": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "bef/cdh/B": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "bde/ch/G"
+      ]
+    },
+    "bef/cdh/G": {
+      "value": "L",
+      "rank": 2,
+      "children": [
+        "bef/ach/B",
+        "bef/dgh/B",
+        "bef/cdi/B"
+      ]
+    },
+    "bef/cdi/B": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "bde/ci/G"
+      ]
+    },
+    "bef/cdi/G": {
+      "value": "L",
+      "rank": 6,
+      "children": [
+        "bef/cdh/B",
+        "bef/aci/B",
+        "bef/dgi/B",
+        "bef/chi/B",
+        "bef/cdj/B"
+      ]
+    },
+    "bef/cdj/B": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "bde/cj/G"
+      ]
+    },
+    "bef/chi/B": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "efh/ci/G"
+      ]
+    },
+    "bef/chi/G": {
+      "value": "L",
+      "rank": 2,
+      "children": [
+        "bef/cdi/B",
+        "bef/ghi/B",
+        "bef/chj/B",
+        "bef/cij/B"
+      ]
+    },
+    "bef/chj/B": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "efh/cj/G"
+      ]
+    },
+    "bef/ci/G": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "bef/cij/B": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "efj/ci/G"
+      ]
+    },
+    "bef/dgh/B": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "bde/gh/G"
+      ]
+    },
+    "bef/dgi/B": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "bde/gi/G"
+      ]
+    },
+    "bef/ghi/B": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "bfg/hi/G"
+      ]
+    },
+    "beh/cfj/G": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "eh/bcf/B"
+      ]
+    },
+    "bf/ade/B": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "bfg/acd/B": {
+      "value": "W",
+      "rank": 3,
+      "children": [
+        "bef/acd/G"
+      ]
+    },
+    "bfg/ace/B": {
+      "value": "W",
+      "rank": 3,
+      "children": [
+        "bef/acd/G"
+      ]
+    },
+    "bfg/cde/G": {
+      "value": "L",
+      "rank": 8,
+      "children": [
+        "bfg/acd/B",
+        "bfg/ace/B",
+        "bfg/cdh/B",
+        "bfg/ceh/B",
+        "bfg/cdi/B",
+        "bfg/chi/B"
+      ]
+    },
+    "bfg/cdh/B": {
+      "value": "W",
+      "rank": 3,
+      "children": [
+        "bef/cdh/G"
+      ]
+    },
+    "bfg/cdi/B": {
+      "value": "W",
+      "rank": 7,
+      "children": [
+        "bef/cdi/G"
+      ]
+    },
+    "bfg/ceh/B": {
+      "value": "W",
+      "rank": 3,
+      "children": [
+        "bef/cdh/G"
+      ]
+    },
+    "bfg/chi/B": {
+      "value": "W",
+      "rank": 3,
+      "children": [
+        "bef/chi/G"
+      ]
+    },
+    "bfg/deh/G": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "fg/bde/B"
+      ]
+    },
+    "bfg/ehi/G": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "fg/bei/B"
+      ]
+    },
+    "bfg/hi/G": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "bfj/dei/G": {
+      "value": "W",
+      "rank": 3,
+      "children": [
+        "bfj/ehi/B"
+      ]
+    },
+    "bfj/ehi/B": {
+      "value": "L",
+      "rank": 2,
+      "children": [
+        "bcg/ehi/G",
+        "bfg/ehi/G",
+        "bcj/ehi/G",
+        "afj/ehi/G",
+        "cfj/ehi/G",
+        "bgj/ehi/G",
+        "cgj/ehi/G"
+      ]
+    },
+    "bg/eij/B": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "bgi/efh/G": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "bi/fgh/B"
+      ]
+    },
+    "bgj/efh/G": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "bj/fgh/B"
+      ]
+    },
+    "bgj/ehi/G": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "bg/eij/B"
+      ]
+    },
+    "bh/aef/B": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "bi/fgh/B": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "bj/ade/B": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "bj/aef/B": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "bj/cef/B": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "bj/fgh/B": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "cd/bfg/B": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "cd/fgh/B": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "cdg/bef/G": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "cd/bfg/B"
+      ]
+    },
+    "cdg/efh/G": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "cd/fgh/B"
+      ]
+    },
+    "cdh/efi/G": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "ch/dei/B"
+      ]
+    },
+    "cdi/bef/G": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "ci/bde/B"
+      ]
+    },
+    "cdi/efh/G": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "ci/deh/B"
+      ]
+    },
+    "cdj/efi/G": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "cj/dei/B"
+      ]
+    },
+    "cef/bj/G": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "cef/dj/G": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "cef/hj/G": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "cf/eij/B": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "cfj/ehi/G": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "cf/eij/B"
+      ]
+    },
+    "cg/ade/B": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "cg/bei/B": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "cg/eij/B": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "cgj/ehi/G": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "cg/eij/B"
+      ]
+    },
+    "ch/dei/B": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "ci/bde/B": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "ci/bef/B": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "ci/deh/B": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "cj/ade/B": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "cj/dei/B": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "de/bfi/B": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "deh/cfj/G": {
+      "value": "W",
+      "rank": 3,
+      "children": [
+        "deh/fij/B"
+      ]
+    },
+    "deh/ci/G": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "deh/fij/B": {
+      "value": "L",
+      "rank": 2,
+      "children": [
+        "bde/fij/G",
+        "abh/fij/G",
+        "adh/fij/G",
+        "bdh/fij/G",
+        "aeh/fij/G",
+        "efh/gij/G"
+      ]
+    },
+    "dei/bcf/G": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "de/bfi/B"
+      ]
+    },
+    "dei/bj/G": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "dg/efj/B": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "dgi/bef/G": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "di/bfg/B"
+      ]
+    },
+    "dgi/efh/G": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "di/fgh/B"
+      ]
+    },
+    "dgj/bef/G": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "dg/efj/B"
+      ]
+    },
+    "dgj/efh/G": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "dj/fgh/B"
+      ]
+    },
+    "dh/abf/B": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "di/bfg/B": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "di/efj/B": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "di/fgh/B": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "dij/bef/G": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "di/efj/B"
+      ]
+    },
+    "dj/fgh/B": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "ef/abg/B": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "ef/ghi/B": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "efh/abi/B": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "bef/ai/G"
+      ]
+    },
+    "efh/ac/G": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "efh/aci/G": {
+      "value": "L",
+      "rank": 4,
+      "children": [
+        "efh/abi/B",
+        "efh/bci/B",
+        "efh/cdi/B",
+        "efh/agi/B",
+        "efh/acj/B"
+      ]
+    },
+    "efh/acj/B": {
+      "value": "W",
+      "rank": 3,
+      "children": [
+        "efi/acj/G"
+      ]
+    },
+    "efh/agi/B": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "fgh/ai/G"
+      ]
+    },
+    "efh/bci/B": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "bef/ci/G"
+      ]
+    },
+    "efh/cdi/B": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "deh/ci/G"
+      ]
+    },
+    "efh/ci/G": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "efh/cj/G": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "efh/gij/G": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "ef/ghi/B"
+      ]
+    },
+    "efi/abj/B": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "aef/bj/G"
+      ]
+    },
+    "efi/acg/B": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "aef/cg/G"
+      ]
+    },
+    "efi/acj/G": {
+      "value": "L",
+      "rank": 2,
+      "children": [
+        "efi/acg/B",
+        "efi/abj/B",
+        "efi/bcj/B",
+        "efi/cdj/B",
+        "efi/agj/B"
+      ]
+    },
+    "efi/agj/B": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "aef/gj/G"
+      ]
+    },
+    "efi/ahj/B": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "aef/hj/G"
+      ]
+    },
+    "efi/bcj/B": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "cef/bj/G"
+      ]
+    },
+    "efi/bdj/B": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "dei/bj/G"
+      ]
+    },
+    "efi/bgh/B": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "fgi/bh/G"
+      ]
+    },
+    "efi/bh/G": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "efi/bhj/G": {
+      "value": "L",
+      "rank": 2,
+      "children": [
+        "efi/bgh/B",
+        "efi/bdj/B",
+        "efi/ahj/B",
+        "efi/chj/B"
+      ]
+    },
+    "efi/bj/G": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "efi/cdj/B": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "cef/dj/G"
+      ]
+    },
+    "efi/ch/G": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "efi/chj/B": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "cef/hj/G"
+      ]
+    },
+    "efj/ci/G": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "eh/abf/B": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "eh/bcf/B": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "eh/fij/B": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "ehi/cfj/G": {
+      "value": "W",
+      "rank": 1,
+      "children": [
+        "eh/fij/B"
+      ]
+    },
+    "fg/ade/B": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "fg/bde/B": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "fg/bei/B": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "fgh/ai/G": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "fgi/bh/G": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    },
+    "gj/ade/B": {
+      "value": "L",
+      "rank": 0,
+      "children": []
+    }
+  }
+}

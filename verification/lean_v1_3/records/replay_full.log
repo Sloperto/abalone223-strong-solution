@@ -1,0 +1,72 @@
+=== run_leanchecker.py | target=full | standalone_threads=1 | batch_threads=2 | batch_size=4 | dry_run=False ===
+Discovered built .oleans: 127 (root import closure=127, extra built=[])
+Target coverage: 127 modules (126 replayed via leanchecker across 65 runs: 49 standalone + 16 batches; 1 pure-import umbrella(s) statically verified 0-decl: ['Abalone'])
+SHA-256 digests of 127 covered modules: .lean=5b8771002a4bbb901360c7b1458c5fb0f11e07a706fafccb80f54c4abc3ec295 .olean=92d9f21e177677b866cdd41960a1b17336b42397616c39bc180bb002a2d7ac76
+Using leanchecker: d:\TOOLS\elan\toolchains\leanprover--lean4---v4.35.0\bin\leanchecker.EXE
+  [01/65] batch      thr=2 mods=19 wall= 20.621s peak_ram=0.739 GB (0.689 GiB) peak_commit=1.216 GB (1.132 GiB) exit=0 | AbstractGame (all 19 modules)
+  [02/65] standalone thr=1 mods= 1 wall= 13.567s peak_ram=0.939 GB (0.874 GiB) peak_commit=1.377 GB (1.282 GiB) exit=0 | Abalone.UpperSearch
+  [03/65] standalone thr=1 mods= 1 wall= 57.556s peak_ram=0.917 GB (0.854 GiB) peak_commit=1.371 GB (1.277 GiB) exit=0 | Abalone.StrongHuman
+  [04/65] standalone thr=1 mods= 1 wall= 49.156s peak_ram=1.108 GB (1.032 GiB) peak_commit=1.539 GB (1.433 GiB) exit=0 | Abalone.REntryCertificate
+  [05/65] standalone thr=1 mods= 1 wall= 53.904s peak_ram=1.166 GB (1.086 GiB) peak_commit=1.601 GB (1.491 GiB) exit=0 | Abalone.RBaseCertificate
+  [06/65] standalone thr=1 mods= 1 wall=336.294s peak_ram=1.695 GB (1.578 GiB) peak_commit=2.157 GB (2.009 GiB) exit=0 | Abalone.StructuralProse
+  [07/65] standalone thr=1 mods= 1 wall= 41.660s peak_ram=2.747 GB (2.559 GiB) peak_commit=3.183 GB (2.965 GiB) exit=0 | Abalone.XBaseGeometry
+  [08/65] standalone thr=1 mods= 1 wall= 52.193s peak_ram=0.752 GB (0.700 GiB) peak_commit=1.201 GB (1.118 GiB) exit=0 | Abalone.EBDefense
+  [09/65] standalone thr=1 mods= 1 wall= 66.293s peak_ram=0.899 GB (0.837 GiB) peak_commit=1.375 GB (1.281 GiB) exit=0 | Abalone.StructuralSDefense
+  [10/65] standalone thr=1 mods= 1 wall= 47.990s peak_ram=1.665 GB (1.551 GiB) peak_commit=2.120 GB (1.974 GiB) exit=0 | Abalone.StructuralArgument
+  [11/65] standalone thr=1 mods= 1 wall= 87.925s peak_ram=0.759 GB (0.707 GiB) peak_commit=1.209 GB (1.126 GiB) exit=0 | Abalone.RBaseGates
+  [12/65] standalone thr=1 mods= 1 wall= 96.636s peak_ram=0.817 GB (0.760 GiB) peak_commit=1.276 GB (1.189 GiB) exit=0 | Abalone.UpperHuman
+  [13/65] standalone thr=1 mods= 1 wall=229.081s peak_ram=1.079 GB (1.005 GiB) peak_commit=1.531 GB (1.425 GiB) exit=0 | Abalone.StructuralChapter
+  [14/65] standalone thr=1 mods= 1 wall= 53.897s peak_ram=1.206 GB (1.123 GiB) peak_commit=1.657 GB (1.543 GiB) exit=0 | Abalone.RStartOuter
+  [15/65] standalone thr=1 mods= 1 wall= 61.317s peak_ram=1.023 GB (0.953 GiB) peak_commit=1.472 GB (1.371 GiB) exit=0 | Abalone.RStartCentral
+  [16/65] standalone thr=1 mods= 1 wall= 22.967s peak_ram=0.803 GB (0.748 GiB) peak_commit=1.254 GB (1.168 GiB) exit=0 | Abalone.StructuralDistanceMap
+  [17/65] standalone thr=1 mods= 1 wall=  5.801s peak_ram=0.474 GB (0.441 GiB) peak_commit=0.908 GB (0.846 GiB) exit=0 | Abalone.RGeometry
+  [18/65] standalone thr=1 mods= 1 wall= 32.861s peak_ram=1.838 GB (1.712 GiB) peak_commit=2.294 GB (2.137 GiB) exit=0 | Abalone.LowerHuman
+  [19/65] standalone thr=1 mods= 1 wall= 50.515s peak_ram=0.595 GB (0.554 GiB) peak_commit=1.045 GB (0.974 GiB) exit=0 | Abalone.SDefense
+  [20/65] standalone thr=1 mods= 1 wall=102.330s peak_ram=2.113 GB (1.968 GiB) peak_commit=2.573 GB (2.397 GiB) exit=0 | Abalone.StructuralEDirect
+  [21/65] standalone thr=1 mods= 1 wall= 14.324s peak_ram=0.911 GB (0.848 GiB) peak_commit=1.376 GB (1.282 GiB) exit=0 | Abalone.SearchSolution
+  [22/65] standalone thr=1 mods= 1 wall= 85.779s peak_ram=1.561 GB (1.454 GiB) peak_commit=2.039 GB (1.899 GiB) exit=0 | Abalone.StructuralProseRest
+  [23/65] standalone thr=1 mods= 1 wall= 59.533s peak_ram=0.895 GB (0.834 GiB) peak_commit=1.359 GB (1.265 GiB) exit=0 | Abalone.StructuralRound
+  [24/65] standalone thr=1 mods= 1 wall=167.832s peak_ram=0.878 GB (0.818 GiB) peak_commit=1.331 GB (1.239 GiB) exit=0 | Abalone.StrongSolution
+  [25/65] standalone thr=1 mods= 1 wall=  4.823s peak_ram=0.366 GB (0.341 GiB) peak_commit=0.792 GB (0.738 GiB) exit=0 | Abalone.RMemory
+  [26/65] standalone thr=1 mods= 1 wall= 42.575s peak_ram=1.445 GB (1.346 GiB) peak_commit=1.903 GB (1.772 GiB) exit=0 | Abalone.StructuralClasses
+  [27/65] standalone thr=1 mods= 1 wall= 19.059s peak_ram=1.683 GB (1.567 GiB) peak_commit=2.135 GB (1.989 GiB) exit=0 | Abalone.DistanceLowerMap
+  [28/65] standalone thr=1 mods= 1 wall= 48.880s peak_ram=1.611 GB (1.500 GiB) peak_commit=2.069 GB (1.927 GiB) exit=0 | Abalone.StructuralDNB
+  [29/65] standalone thr=1 mods= 1 wall= 92.818s peak_ram=2.652 GB (2.470 GiB) peak_commit=3.115 GB (2.901 GiB) exit=0 | Abalone.StructuralDNS
+  [30/65] standalone thr=1 mods= 1 wall=155.320s peak_ram=2.273 GB (2.117 GiB) peak_commit=2.726 GB (2.539 GiB) exit=0 | Abalone.RSourceFamilies
+  [31/65] standalone thr=1 mods= 1 wall=  4.619s peak_ram=0.376 GB (0.351 GiB) peak_commit=0.807 GB (0.752 GiB) exit=0 | Abalone.RawPreservation
+  [32/65] standalone thr=1 mods= 1 wall=  4.756s peak_ram=0.395 GB (0.368 GiB) peak_commit=0.833 GB (0.775 GiB) exit=0 | Abalone.ImmediateCertificate
+  [33/65] standalone thr=1 mods= 1 wall=280.573s peak_ram=3.054 GB (2.844 GiB) peak_commit=3.511 GB (3.270 GiB) exit=0 | Abalone.LowerDodge
+  [34/65] standalone thr=1 mods= 1 wall= 96.776s peak_ram=1.467 GB (1.367 GiB) peak_commit=1.916 GB (1.785 GiB) exit=0 | Abalone.CenterLowerLines
+  [35/65] standalone thr=1 mods= 1 wall=  6.352s peak_ram=0.486 GB (0.453 GiB) peak_commit=0.944 GB (0.879 GiB) exit=0 | Abalone.StructuralSCurrent
+  [36/65] standalone thr=1 mods= 1 wall= 50.354s peak_ram=3.470 GB (3.232 GiB) peak_commit=3.932 GB (3.662 GiB) exit=0 | Abalone.LowerPrincipal
+  [37/65] standalone thr=1 mods= 1 wall=373.324s peak_ram=1.828 GB (1.702 GiB) peak_commit=2.286 GB (2.129 GiB) exit=0 | Abalone.LevelRepFamilies
+  [38/65] standalone thr=1 mods= 1 wall=339.657s peak_ram=1.654 GB (1.541 GiB) peak_commit=2.115 GB (1.970 GiB) exit=0 | Abalone.DistanceColorRepFamilies
+  [39/65] standalone thr=1 mods= 1 wall=364.898s peak_ram=1.873 GB (1.744 GiB) peak_commit=2.333 GB (2.173 GiB) exit=0 | Abalone.StructuralChapterFamilies
+  [40/65] standalone thr=1 mods= 1 wall= 44.076s peak_ram=1.175 GB (1.094 GiB) peak_commit=1.612 GB (1.501 GiB) exit=0 | Abalone.RTIGeometry
+  [41/65] standalone thr=1 mods= 1 wall= 45.188s peak_ram=1.250 GB (1.164 GiB) peak_commit=1.695 GB (1.578 GiB) exit=0 | Abalone.CenterCertificate
+  [42/65] standalone thr=1 mods= 1 wall= 84.011s peak_ram=0.871 GB (0.812 GiB) peak_commit=1.326 GB (1.235 GiB) exit=0 | Abalone.Distance
+  [43/65] standalone thr=1 mods= 1 wall= 78.312s peak_ram=0.859 GB (0.800 GiB) peak_commit=1.312 GB (1.222 GiB) exit=0 | Abalone.RSourceMatch
+  [44/65] standalone thr=1 mods= 1 wall= 30.820s peak_ram=1.634 GB (1.521 GiB) peak_commit=2.082 GB (1.939 GiB) exit=0 | Abalone.StructuralNamed
+  [45/65] standalone thr=1 mods= 1 wall=  5.218s peak_ram=0.424 GB (0.395 GiB) peak_commit=0.887 GB (0.826 GiB) exit=0 | Abalone.DistanceLowerLines
+  [46/65] standalone thr=1 mods= 1 wall= 60.236s peak_ram=6.004 GB (5.592 GiB) peak_commit=6.453 GB (6.009 GiB) exit=0 | Abalone.RTIFoundationGeometry
+  [47/65] standalone thr=1 mods= 1 wall= 11.099s peak_ram=0.768 GB (0.715 GiB) peak_commit=1.229 GB (1.145 GiB) exit=0 | Abalone.MaximumTwelve
+  [48/65] standalone thr=1 mods= 1 wall=245.149s peak_ram=1.885 GB (1.756 GiB) peak_commit=2.322 GB (2.163 GiB) exit=0 | Abalone.RGateCertificate
+  [49/65] standalone thr=1 mods= 1 wall= 98.449s peak_ram=3.341 GB (3.111 GiB) peak_commit=3.796 GB (3.535 GiB) exit=0 | Abalone.StartPosition
+  [50/65] standalone thr=1 mods= 1 wall=190.603s peak_ram=1.605 GB (1.495 GiB) peak_commit=2.042 GB (1.902 GiB) exit=0 | Abalone.XBaseCertificate
+  [51/65] batch      thr=2 mods= 4 wall= 27.331s peak_ram=2.450 GB (2.282 GiB) peak_commit=2.907 GB (2.707 GiB) exit=0 | light-batch-01 (4 mods: Abalone.BoardImages..Abalone.CenterLowerPairs)
+  [52/65] batch      thr=2 mods= 4 wall= 17.105s peak_ram=0.960 GB (0.894 GiB) peak_commit=1.411 GB (1.314 GiB) exit=0 | light-batch-02 (4 mods: Abalone.CenterWin..Abalone.DistanceColorRep)
+  [53/65] batch      thr=2 mods= 4 wall= 16.846s peak_ram=0.771 GB (0.718 GiB) peak_commit=1.274 GB (1.186 GiB) exit=0 | light-batch-03 (4 mods: Abalone.DistanceColorSymmetry..Abalone.DistanceTable)
+  [54/65] batch      thr=2 mods= 4 wall= 17.284s peak_ram=0.977 GB (0.910 GiB) peak_commit=1.427 GB (1.329 GiB) exit=0 | light-batch-04 (4 mods: Abalone.ImmediateWin..Abalone.LevelRep)
+  [55/65] batch      thr=2 mods= 4 wall= 16.929s peak_ram=0.961 GB (0.895 GiB) peak_commit=1.394 GB (1.298 GiB) exit=0 | light-batch-05 (4 mods: Abalone.LevelSymmetry..Abalone.MoveSpecAction)
+  [56/65] batch      thr=2 mods= 4 wall= 17.415s peak_ram=0.953 GB (0.887 GiB) peak_commit=1.387 GB (1.292 GiB) exit=0 | light-batch-06 (4 mods: Abalone.MoveSpecExamples..Abalone.RBaseAdmission)
+  [57/65] batch      thr=2 mods= 4 wall= 16.217s peak_ram=0.954 GB (0.889 GiB) peak_commit=1.386 GB (1.291 GiB) exit=0 | light-batch-07 (4 mods: Abalone.RBaseGeometry..Abalone.RControllerCover)
+  [58/65] batch      thr=2 mods= 4 wall= 15.752s peak_ram=0.947 GB (0.882 GiB) peak_commit=1.381 GB (1.286 GiB) exit=0 | light-batch-08 (4 mods: Abalone.REntryGeometry..Abalone.RGateGeometry)
+  [59/65] batch      thr=2 mods= 4 wall= 16.712s peak_ram=0.948 GB (0.882 GiB) peak_commit=1.526 GB (1.422 GiB) exit=0 | light-batch-09 (4 mods: Abalone.RGateHandoff..Abalone.RSource)
+  [60/65] batch      thr=2 mods= 4 wall= 17.271s peak_ram=0.962 GB (0.896 GiB) peak_commit=1.399 GB (1.303 GiB) exit=0 | light-batch-10 (4 mods: Abalone.RSourceCheck..Abalone.RTICover)
+  [61/65] batch      thr=2 mods= 4 wall= 17.205s peak_ram=0.972 GB (0.905 GiB) peak_commit=1.416 GB (1.319 GiB) exit=0 | light-batch-11 (4 mods: Abalone.RTIFoundation..Abalone.RWholeHandoff)
+  [62/65] batch      thr=2 mods= 4 wall= 20.008s peak_ram=1.286 GB (1.197 GiB) peak_commit=1.745 GB (1.625 GiB) exit=0 | light-batch-12 (4 mods: Abalone.RXComplete..Abalone.RawGeometry)
+  [63/65] batch      thr=2 mods= 4 wall= 16.483s peak_ram=1.137 GB (1.059 GiB) peak_commit=1.573 GB (1.465 GiB) exit=0 | light-batch-13 (4 mods: Abalone.RawValidity..Abalone.RulesExamples)
+  [64/65] batch      thr=2 mods= 4 wall= 17.334s peak_ram=0.965 GB (0.898 GiB) peak_commit=1.429 GB (1.331 GiB) exit=0 | light-batch-14 (4 mods: Abalone.StructuralChapterCheck..Abalone.StructuralWin)
+  [65/65] batch      thr=2 mods= 2 wall=  8.845s peak_ram=0.949 GB (0.884 GiB) peak_commit=1.384 GB (1.289 GiB) exit=0 | light-batch-15 (2 mods: Abalone.SymmetryInvariance..Abalone.XBaseNonloss)
+PASS [full]: replayed=126/126 (total accounted=127/127, 0 omissions) | total_wall=4846.753s | max_peak_ram=6.004 GB (5.592 GiB) (in Abalone.RTIFoundationGeometry) | max_peak_commit=6.453 GB (6.009 GiB) (in Abalone.RTIFoundationGeometry)
+exit=0

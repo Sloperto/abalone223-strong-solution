@@ -1,0 +1,907 @@
+{
+  "c0_draw_lasso": {
+    "cycle_start": 10,
+    "repeated_id": 5334,
+    "states": [
+      {
+        "black": "cgj",
+        "dtm": null,
+        "gray": "adh",
+        "id": 7092,
+        "strategy_action": {
+          "destination": "f",
+          "direction": [
+            0,
+            -1
+          ],
+          "ejection": false,
+          "group": "j",
+          "kind": "single",
+          "pushed": ""
+        },
+        "strategy_successor": 2251,
+        "turn": "Black",
+        "value": "D"
+      },
+      {
+        "black": "cfg",
+        "dtm": null,
+        "gray": "adh",
+        "id": 2251,
+        "strategy_action": {
+          "destination": "e",
+          "direction": [
+            1,
+            -1
+          ],
+          "ejection": false,
+          "group": "h",
+          "kind": "single",
+          "pushed": ""
+        },
+        "strategy_successor": 2244,
+        "turn": "Gray",
+        "value": "D"
+      },
+      {
+        "black": "cfg",
+        "dtm": null,
+        "gray": "ade",
+        "id": 2244,
+        "strategy_action": {
+          "destination": "b",
+          "direction": [
+            0,
+            -1
+          ],
+          "ejection": false,
+          "group": "f",
+          "kind": "single",
+          "pushed": ""
+        },
+        "strategy_successor": 1541,
+        "turn": "Black",
+        "value": "D"
+      },
+      {
+        "black": "bcg",
+        "dtm": null,
+        "gray": "ade",
+        "id": 1541,
+        "strategy_action": {
+          "destination": "ei",
+          "direction": [
+            0,
+            1
+          ],
+          "ejection": false,
+          "group": "ae",
+          "kind": "inline",
+          "pushed": ""
+        },
+        "strategy_successor": 1564,
+        "turn": "Gray",
+        "value": "D"
+      },
+      {
+        "black": "bcg",
+        "dtm": null,
+        "gray": "dei",
+        "id": 1564,
+        "strategy_action": {
+          "destination": "f",
+          "direction": [
+            -1,
+            1
+          ],
+          "ejection": false,
+          "group": "c",
+          "kind": "single",
+          "pushed": ""
+        },
+        "strategy_successor": 2201,
+        "turn": "Black",
+        "value": "D"
+      },
+      {
+        "black": "bfg",
+        "dtm": null,
+        "gray": "dei",
+        "id": 2201,
+        "strategy_action": {
+          "destination": "h",
+          "direction": [
+            -1,
+            0
+          ],
+          "ejection": false,
+          "group": "i",
+          "kind": "single",
+          "pushed": ""
+        },
+        "strategy_successor": 2188,
+        "turn": "Gray",
+        "value": "D"
+      },
+      {
+        "black": "bfg",
+        "dtm": null,
+        "gray": "deh",
+        "id": 2188,
+        "strategy_action": {
+          "destination": "c",
+          "direction": [
+            1,
+            0
+          ],
+          "ejection": false,
+          "group": "b",
+          "kind": "single",
+          "pushed": ""
+        },
+        "strategy_successor": 2259,
+        "turn": "Black",
+        "value": "D"
+      },
+      {
+        "black": "cfg",
+        "dtm": null,
+        "gray": "deh",
+        "id": 2259,
+        "strategy_action": {
+          "destination": "be",
+          "direction": [
+            1,
+            -1
+          ],
+          "ejection": false,
+          "group": "eh",
+          "kind": "inline",
+          "pushed": ""
+        },
+        "strategy_successor": 2246,
+        "turn": "Gray",
+        "value": "D"
+      },
+      {
+        "black": "cfg",
+        "dtm": null,
+        "gray": "bde",
+        "id": 2246,
+        "strategy_action": {
+          "destination": "fi",
+          "direction": [
+            -1,
+            1
+          ],
+          "ejection": false,
+          "group": "cf",
+          "kind": "inline",
+          "pushed": ""
+        },
+        "strategy_successor": 5337,
+        "turn": "Black",
+        "value": "D"
+      },
+      {
+        "black": "fgi",
+        "dtm": null,
+        "gray": "bde",
+        "id": 5337,
+        "strategy_action": {
+          "destination": "a",
+          "direction": [
+            -1,
+            0
+          ],
+          "ejection": false,
+          "group": "b",
+          "kind": "single",
+          "pushed": ""
+        },
+        "strategy_successor": 5334,
+        "turn": "Gray",
+        "value": "D"
+      },
+      {
+        "black": "fgi",
+        "dtm": null,
+        "gray": "ade",
+        "id": 5334,
+        "strategy_action": {
+          "destination": "cf",
+          "direction": [
+            1,
+            -1
+          ],
+          "ejection": false,
+          "group": "fi",
+          "kind": "inline",
+          "pushed": ""
+        },
+        "strategy_successor": 2245,
+        "turn": "Black",
+        "value": "D"
+      },
+      {
+        "black": "cfg",
+        "dtm": null,
+        "gray": "ade",
+        "id": 2245,
+        "strategy_action": {
+          "destination": "b",
+          "direction": [
+            1,
+            -1
+          ],
+          "ejection": false,
+          "group": "e",
+          "kind": "single",
+          "pushed": ""
+        },
+        "strategy_successor": 2240,
+        "turn": "Gray",
+        "value": "D"
+      },
+      {
+        "black": "cfg",
+        "dtm": null,
+        "gray": "abd",
+        "id": 2240,
+        "strategy_action": {
+          "destination": "fi",
+          "direction": [
+            -1,
+            1
+          ],
+          "ejection": false,
+          "group": "cf",
+          "kind": "inline",
+          "pushed": ""
+        },
+        "strategy_successor": 5323,
+        "turn": "Black",
+        "value": "D"
+      },
+      {
+        "black": "fgi",
+        "dtm": null,
+        "gray": "abd",
+        "id": 5323,
+        "strategy_action": {
+          "destination": "e",
+          "direction": [
+            -1,
+            1
+          ],
+          "ejection": false,
+          "group": "b",
+          "kind": "single",
+          "pushed": ""
+        },
+        "strategy_successor": 5334,
+        "turn": "Gray",
+        "value": "D"
+      }
+    ]
+  },
+  "max_forced_loss": {
+    "cycle_start": null,
+    "states": [
+      {
+        "black": "abd",
+        "dtm": 12,
+        "gray": "chj",
+        "id": 123,
+        "strategy_action": {
+          "destination": "f",
+          "direction": [
+            -1,
+            1
+          ],
+          "ejection": false,
+          "group": "c",
+          "kind": "single",
+          "pushed": ""
+        },
+        "strategy_successor": 126,
+        "turn": "Gray",
+        "value": "L"
+      },
+      {
+        "black": "abd",
+        "dtm": 11,
+        "gray": "fhj",
+        "id": 126,
+        "strategy_action": {
+          "destination": "e",
+          "direction": [
+            -1,
+            1
+          ],
+          "ejection": false,
+          "group": "b",
+          "kind": "single",
+          "pushed": ""
+        },
+        "strategy_successor": 547,
+        "turn": "Black",
+        "value": "W"
+      },
+      {
+        "black": "ade",
+        "dtm": 10,
+        "gray": "fhj",
+        "id": 547,
+        "strategy_action": {
+          "destination": "g",
+          "direction": [
+            1,
+            -1
+          ],
+          "ejection": false,
+          "group": "j",
+          "kind": "single",
+          "pushed": ""
+        },
+        "strategy_successor": 508,
+        "turn": "Gray",
+        "value": "L"
+      },
+      {
+        "black": "ade",
+        "dtm": 9,
+        "gray": "fgh",
+        "id": 508,
+        "strategy_action": {
+          "destination": "ei",
+          "direction": [
+            0,
+            1
+          ],
+          "ejection": false,
+          "group": "ae",
+          "kind": "inline",
+          "pushed": ""
+        },
+        "strategy_successor": 4589,
+        "turn": "Black",
+        "value": "W"
+      },
+      {
+        "black": "dei",
+        "dtm": 8,
+        "gray": "fgh",
+        "id": 4589,
+        "strategy_action": {
+          "destination": "b",
+          "direction": [
+            0,
+            -1
+          ],
+          "ejection": false,
+          "group": "f",
+          "kind": "single",
+          "pushed": ""
+        },
+        "strategy_successor": 4584,
+        "turn": "Gray",
+        "value": "L"
+      },
+      {
+        "black": "dei",
+        "dtm": 7,
+        "gray": "bgh",
+        "id": 4584,
+        "strategy_action": {
+          "destination": "ef",
+          "direction": [
+            1,
+            0
+          ],
+          "ejection": false,
+          "group": "de",
+          "kind": "inline",
+          "pushed": ""
+        },
+        "strategy_successor": 4935,
+        "turn": "Black",
+        "value": "W"
+      },
+      {
+        "black": "efi",
+        "dtm": 6,
+        "gray": "bgh",
+        "id": 4935,
+        "strategy_action": {
+          "destination": "j",
+          "direction": [
+            -1,
+            1
+          ],
+          "ejection": false,
+          "group": "g",
+          "kind": "single",
+          "pushed": ""
+        },
+        "strategy_successor": 4962,
+        "turn": "Gray",
+        "value": "L"
+      },
+      {
+        "black": "efi",
+        "dtm": 5,
+        "gray": "bhj",
+        "id": 4962,
+        "strategy_action": {
+          "destination": "ae",
+          "direction": [
+            0,
+            -1
+          ],
+          "ejection": false,
+          "group": "ei",
+          "kind": "inline",
+          "pushed": ""
+        },
+        "strategy_successor": 1173,
+        "turn": "Black",
+        "value": "W"
+      },
+      {
+        "black": "aef",
+        "dtm": 4,
+        "gray": "bhj",
+        "id": 1173,
+        "strategy_action": {
+          "destination": "c",
+          "direction": [
+            1,
+            0
+          ],
+          "ejection": false,
+          "group": "b",
+          "kind": "single",
+          "pushed": ""
+        },
+        "strategy_successor": 1174,
+        "turn": "Gray",
+        "value": "L"
+      },
+      {
+        "black": "aef",
+        "dtm": 3,
+        "gray": "chj",
+        "id": 1174,
+        "strategy_action": {
+          "destination": "b",
+          "direction": [
+            0,
+            -1
+          ],
+          "ejection": false,
+          "group": "f",
+          "kind": "single",
+          "pushed": ""
+        },
+        "strategy_successor": 333,
+        "turn": "Black",
+        "value": "W"
+      },
+      {
+        "black": "abe",
+        "dtm": 2,
+        "gray": "chj",
+        "id": 333,
+        "strategy_action": {
+          "destination": "f",
+          "direction": [
+            0,
+            -1
+          ],
+          "ejection": false,
+          "group": "j",
+          "kind": "single",
+          "pushed": ""
+        },
+        "strategy_successor": 290,
+        "turn": "Gray",
+        "value": "L"
+      },
+      {
+        "black": "abe",
+        "dtm": 1,
+        "gray": "cfh",
+        "id": 290,
+        "strategy_action": {
+          "destination": "bc",
+          "direction": [
+            1,
+            0
+          ],
+          "ejection": true,
+          "group": "ab",
+          "kind": "push",
+          "pushed": "c"
+        },
+        "strategy_successor": 8721,
+        "turn": "Black",
+        "value": "W"
+      },
+      {
+        "black": "bce",
+        "dtm": 0,
+        "gray": "fh",
+        "id": 8721,
+        "turn": "Gray",
+        "value": "L"
+      }
+    ]
+  },
+  "max_forced_win": {
+    "cycle_start": null,
+    "states": [
+      {
+        "black": "abd",
+        "dtm": 11,
+        "gray": "fhj",
+        "id": 126,
+        "strategy_action": {
+          "destination": "e",
+          "direction": [
+            -1,
+            1
+          ],
+          "ejection": false,
+          "group": "b",
+          "kind": "single",
+          "pushed": ""
+        },
+        "strategy_successor": 547,
+        "turn": "Black",
+        "value": "W"
+      },
+      {
+        "black": "ade",
+        "dtm": 10,
+        "gray": "fhj",
+        "id": 547,
+        "strategy_action": {
+          "destination": "g",
+          "direction": [
+            1,
+            -1
+          ],
+          "ejection": false,
+          "group": "j",
+          "kind": "single",
+          "pushed": ""
+        },
+        "strategy_successor": 508,
+        "turn": "Gray",
+        "value": "L"
+      },
+      {
+        "black": "ade",
+        "dtm": 9,
+        "gray": "fgh",
+        "id": 508,
+        "strategy_action": {
+          "destination": "ei",
+          "direction": [
+            0,
+            1
+          ],
+          "ejection": false,
+          "group": "ae",
+          "kind": "inline",
+          "pushed": ""
+        },
+        "strategy_successor": 4589,
+        "turn": "Black",
+        "value": "W"
+      },
+      {
+        "black": "dei",
+        "dtm": 8,
+        "gray": "fgh",
+        "id": 4589,
+        "strategy_action": {
+          "destination": "b",
+          "direction": [
+            0,
+            -1
+          ],
+          "ejection": false,
+          "group": "f",
+          "kind": "single",
+          "pushed": ""
+        },
+        "strategy_successor": 4584,
+        "turn": "Gray",
+        "value": "L"
+      },
+      {
+        "black": "dei",
+        "dtm": 7,
+        "gray": "bgh",
+        "id": 4584,
+        "strategy_action": {
+          "destination": "ef",
+          "direction": [
+            1,
+            0
+          ],
+          "ejection": false,
+          "group": "de",
+          "kind": "inline",
+          "pushed": ""
+        },
+        "strategy_successor": 4935,
+        "turn": "Black",
+        "value": "W"
+      },
+      {
+        "black": "efi",
+        "dtm": 6,
+        "gray": "bgh",
+        "id": 4935,
+        "strategy_action": {
+          "destination": "j",
+          "direction": [
+            -1,
+            1
+          ],
+          "ejection": false,
+          "group": "g",
+          "kind": "single",
+          "pushed": ""
+        },
+        "strategy_successor": 4962,
+        "turn": "Gray",
+        "value": "L"
+      },
+      {
+        "black": "efi",
+        "dtm": 5,
+        "gray": "bhj",
+        "id": 4962,
+        "strategy_action": {
+          "destination": "ae",
+          "direction": [
+            0,
+            -1
+          ],
+          "ejection": false,
+          "group": "ei",
+          "kind": "inline",
+          "pushed": ""
+        },
+        "strategy_successor": 1173,
+        "turn": "Black",
+        "value": "W"
+      },
+      {
+        "black": "aef",
+        "dtm": 4,
+        "gray": "bhj",
+        "id": 1173,
+        "strategy_action": {
+          "destination": "c",
+          "direction": [
+            1,
+            0
+          ],
+          "ejection": false,
+          "group": "b",
+          "kind": "single",
+          "pushed": ""
+        },
+        "strategy_successor": 1174,
+        "turn": "Gray",
+        "value": "L"
+      },
+      {
+        "black": "aef",
+        "dtm": 3,
+        "gray": "chj",
+        "id": 1174,
+        "strategy_action": {
+          "destination": "b",
+          "direction": [
+            0,
+            -1
+          ],
+          "ejection": false,
+          "group": "f",
+          "kind": "single",
+          "pushed": ""
+        },
+        "strategy_successor": 333,
+        "turn": "Black",
+        "value": "W"
+      },
+      {
+        "black": "abe",
+        "dtm": 2,
+        "gray": "chj",
+        "id": 333,
+        "strategy_action": {
+          "destination": "f",
+          "direction": [
+            0,
+            -1
+          ],
+          "ejection": false,
+          "group": "j",
+          "kind": "single",
+          "pushed": ""
+        },
+        "strategy_successor": 290,
+        "turn": "Gray",
+        "value": "L"
+      },
+      {
+        "black": "abe",
+        "dtm": 1,
+        "gray": "cfh",
+        "id": 290,
+        "strategy_action": {
+          "destination": "bc",
+          "direction": [
+            1,
+            0
+          ],
+          "ejection": true,
+          "group": "ab",
+          "kind": "push",
+          "pushed": "c"
+        },
+        "strategy_successor": 8721,
+        "turn": "Black",
+        "value": "W"
+      },
+      {
+        "black": "bce",
+        "dtm": 0,
+        "gray": "fh",
+        "id": 8721,
+        "turn": "Gray",
+        "value": "L"
+      }
+    ]
+  },
+  "zugzwang": {
+    "cycle_start": null,
+    "states": [
+      {
+        "black": "aeh",
+        "dtm": 6,
+        "gray": "cfj",
+        "id": 2918,
+        "strategy_action": {
+          "destination": "d",
+          "direction": [
+            -1,
+            0
+          ],
+          "ejection": false,
+          "group": "e",
+          "kind": "single",
+          "pushed": ""
+        },
+        "strategy_successor": 2709,
+        "turn": "Black",
+        "value": "L"
+      },
+      {
+        "black": "adh",
+        "dtm": 5,
+        "gray": "cfj",
+        "id": 2709,
+        "strategy_action": {
+          "destination": "ei",
+          "direction": [
+            -1,
+            0
+          ],
+          "ejection": false,
+          "group": "fj",
+          "kind": "broadside",
+          "pushed": ""
+        },
+        "strategy_successor": 2684,
+        "turn": "Gray",
+        "value": "W"
+      },
+      {
+        "black": "adh",
+        "dtm": 4,
+        "gray": "cei",
+        "id": 2684,
+        "strategy_action": {
+          "destination": "b",
+          "direction": [
+            1,
+            0
+          ],
+          "ejection": false,
+          "group": "a",
+          "kind": "single",
+          "pushed": ""
+        },
+        "strategy_successor": 2755,
+        "turn": "Black",
+        "value": "L"
+      },
+      {
+        "black": "bdh",
+        "dtm": 3,
+        "gray": "cei",
+        "id": 2755,
+        "strategy_action": {
+          "destination": "f",
+          "direction": [
+            -1,
+            1
+          ],
+          "ejection": false,
+          "group": "c",
+          "kind": "single",
+          "pushed": ""
+        },
+        "strategy_successor": 2760,
+        "turn": "Gray",
+        "value": "W"
+      },
+      {
+        "black": "bdh",
+        "dtm": 2,
+        "gray": "efi",
+        "id": 2760,
+        "strategy_action": {
+          "destination": "a",
+          "direction": [
+            1,
+            -1
+          ],
+          "ejection": false,
+          "group": "d",
+          "kind": "single",
+          "pushed": ""
+        },
+        "strategy_successor": 2481,
+        "turn": "Black",
+        "value": "L"
+      },
+      {
+        "black": "abh",
+        "dtm": 1,
+        "gray": "efi",
+        "id": 2481,
+        "strategy_action": {
+          "destination": "ae",
+          "direction": [
+            0,
+            -1
+          ],
+          "ejection": true,
+          "group": "ei",
+          "kind": "push",
+          "pushed": "a"
+        },
+        "strategy_successor": 9476,
+        "turn": "Gray",
+        "value": "W"
+      },
+      {
+        "black": "bh",
+        "dtm": 0,
+        "gray": "aef",
+        "id": 9476,
+        "turn": "Black",
+        "value": "L"
+      }
+    ]
+  }
+}

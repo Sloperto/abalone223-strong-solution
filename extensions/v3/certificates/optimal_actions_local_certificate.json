@@ -1,0 +1,2073 @@
+{
+  "format": "abalone223-optimal-actions-local-v1",
+  "immobile_states": [
+    {
+      "state": "adh/bei;B",
+      "after_pass": "adh/bei;G",
+      "ejection": "be→eh",
+      "terminal": "ad/ehi;B"
+    },
+    {
+      "state": "bei/adh;G",
+      "after_pass": "bei/adh;B",
+      "ejection": "be→eh",
+      "terminal": "ehi/ad;G"
+    },
+    {
+      "state": "bfi/cgj;G",
+      "after_pass": "bfi/cgj;B",
+      "ejection": "bf→fj",
+      "terminal": "fij/cg;G"
+    },
+    {
+      "state": "cgj/bfi;B",
+      "after_pass": "cgj/bfi;G",
+      "ejection": "bf→fj",
+      "terminal": "cg/fij;B"
+    }
+  ],
+  "P_I": [
+    {
+      "state": "adh/bfi;G",
+      "pass_optimal": [
+        "b→e",
+        "f→e",
+        "i→e"
+      ],
+      "loss_optimal": [
+        "f→e"
+      ],
+      "draw_optimal": [
+        "b→e",
+        "i→e"
+      ],
+      "all_first_moves": [
+        {
+          "move": "b→c",
+          "after": "adh/cfi;B",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "a→b",
+            "after": "bdh/cfi;G",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "b→e",
+          "after": "adh/efi;B",
+          "kind": "three_ply_bypass",
+          "all_responses": [
+            {
+              "reply": "a→b",
+              "after": "bdh/efi;G",
+              "ejection": "ef→de",
+              "terminal": "bh/dei;B"
+            }
+          ]
+        },
+        {
+          "move": "f→c",
+          "after": "adh/bci;B",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "a→e",
+            "after": "deh/bci;G",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "f→e",
+          "after": "adh/bei;B",
+          "kind": "I_entry"
+        },
+        {
+          "move": "f→g",
+          "after": "adh/bgi;B",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "a→e",
+            "after": "deh/bgi;G",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "f→j",
+          "after": "adh/bij;B",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "h→e",
+            "after": "ade/bij;G",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "bf→cg",
+          "after": "adh/cgi;B",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "a→b",
+            "after": "bdh/cgi;G",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "bf→fj",
+          "after": "adh/fij;B",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "h→e",
+            "after": "ade/fij;G",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "i→e",
+          "after": "adh/bef;B",
+          "kind": "three_ply_bypass",
+          "all_responses": [
+            {
+              "reply": "h→i",
+              "after": "adi/bef;G",
+              "ejection": "ef→de",
+              "terminal": "ai/bde;B"
+            }
+          ]
+        },
+        {
+          "move": "i→j",
+          "after": "adh/bfj;B",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "a→e",
+            "after": "deh/bfj;G",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "fi→cf",
+          "after": "adh/bcf;B",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "a→e",
+            "after": "deh/bcf;G",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "fi→gj",
+          "after": "adh/bgj;B",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "a→e",
+            "after": "deh/bgj;G",
+            "opponent_ejection": false
+          }
+        }
+      ]
+    },
+    {
+      "state": "adh/bfj;G",
+      "pass_optimal": [
+        "bf→ei",
+        "b→e",
+        "fj→ei"
+      ],
+      "loss_optimal": [
+        "fj→ei"
+      ],
+      "draw_optimal": [
+        "bf→ei",
+        "b→e"
+      ],
+      "all_first_moves": [
+        {
+          "move": "b→c",
+          "after": "adh/cfj;B",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "a→e",
+            "after": "deh/cfj;G",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "b→e",
+          "after": "adh/efj;B",
+          "kind": "three_ply_bypass",
+          "all_responses": [
+            {
+              "reply": "a→b",
+              "after": "bdh/efj;G",
+              "ejection": "ef→de",
+              "terminal": "bh/dej;B"
+            },
+            {
+              "reply": "h→i",
+              "after": "adi/efj;G",
+              "ejection": "ef→de",
+              "terminal": "ai/dej;B"
+            }
+          ]
+        },
+        {
+          "move": "f→c",
+          "after": "adh/bcj;B",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "a→e",
+            "after": "deh/bcj;G",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "f→e",
+          "after": "adh/bej;B",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "h→i",
+            "after": "adi/bej;G",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "f→g",
+          "after": "adh/bgj;B",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "a→e",
+            "after": "deh/bgj;G",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "f→i",
+          "after": "adh/bij;B",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "h→e",
+            "after": "ade/bij;G",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "bf→cg",
+          "after": "adh/cgj;B",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "a→b",
+            "after": "bdh/cgj;G",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "bf→ei",
+          "after": "adh/eij;B",
+          "kind": "three_ply_bypass",
+          "all_responses": [
+            {
+              "reply": "a→b",
+              "after": "bdh/eij;G",
+              "ejection": "ij→hi",
+              "terminal": "bd/ehi;B"
+            }
+          ]
+        },
+        {
+          "move": "j→g",
+          "after": "adh/bfg;B",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "a→e",
+            "after": "deh/bfg;G",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "j→i",
+          "after": "adh/bfi;B",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "a→e",
+            "after": "deh/bfi;G",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "fj→cg",
+          "after": "adh/bcg;B",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "a→e",
+            "after": "deh/bcg;G",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "fj→ei",
+          "after": "adh/bei;B",
+          "kind": "I_entry"
+        }
+      ]
+    },
+    {
+      "state": "adh/cfi;G",
+      "pass_optimal": [
+        "cf→be",
+        "fi→be",
+        "i→e"
+      ],
+      "loss_optimal": [
+        "cf→be"
+      ],
+      "draw_optimal": [
+        "fi→be",
+        "i→e"
+      ],
+      "all_first_moves": [
+        {
+          "move": "c→b",
+          "after": "adh/bfi;B",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "a→e",
+            "after": "deh/bfi;G",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "c→g",
+          "after": "adh/fgi;B",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "a→b",
+            "after": "bdh/fgi;G",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "f→b",
+          "after": "adh/bci;B",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "a→e",
+            "after": "deh/bci;G",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "f→e",
+          "after": "adh/cei;B",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "a→b",
+            "after": "bdh/cei;G",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "f→g",
+          "after": "adh/cgi;B",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "a→b",
+            "after": "bdh/cgi;G",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "f→j",
+          "after": "adh/cij;B",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "h→e",
+            "after": "ade/cij;G",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "cf→be",
+          "after": "adh/bei;B",
+          "kind": "I_entry"
+        },
+        {
+          "move": "cf→gj",
+          "after": "adh/gij;B",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "h→e",
+            "after": "ade/gij;G",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "i→e",
+          "after": "adh/cef;B",
+          "kind": "three_ply_bypass",
+          "all_responses": [
+            {
+              "reply": "a→b",
+              "after": "bdh/cef;G",
+              "ejection": "ef→de",
+              "terminal": "bh/cde;B"
+            },
+            {
+              "reply": "h→i",
+              "after": "adi/cef;G",
+              "ejection": "cf→fi",
+              "terminal": "ad/efi;B"
+            }
+          ]
+        },
+        {
+          "move": "i→j",
+          "after": "adh/cfj;B",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "a→e",
+            "after": "deh/cfj;G",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "fi→be",
+          "after": "adh/bce;B",
+          "kind": "three_ply_bypass",
+          "all_responses": [
+            {
+              "reply": "h→i",
+              "after": "adi/bce;G",
+              "ejection": "bc→ab",
+              "terminal": "di/abe;B"
+            }
+          ]
+        },
+        {
+          "move": "fi→gj",
+          "after": "adh/cgj;B",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "a→b",
+            "after": "bdh/cgj;G",
+            "opponent_ejection": false
+          }
+        }
+      ]
+    },
+    {
+      "state": "aei/cgj;B",
+      "pass_optimal": [
+        "ae→bf",
+        "ei→bf",
+        "i→f"
+      ],
+      "loss_optimal": [
+        "ae→bf"
+      ],
+      "draw_optimal": [
+        "ei→bf",
+        "i→f"
+      ],
+      "all_first_moves": [
+        {
+          "move": "a→b",
+          "after": "bei/cgj;G",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "c→f",
+            "after": "bei/fgj;B",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "a→d",
+          "after": "dei/cgj;G",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "c→b",
+            "after": "dei/bgj;B",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "e→b",
+          "after": "abi/cgj;G",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "c→f",
+            "after": "abi/fgj;B",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "e→d",
+          "after": "adi/cgj;G",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "c→b",
+            "after": "adi/bgj;B",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "e→f",
+          "after": "afi/cgj;G",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "c→b",
+            "after": "afi/bgj;B",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "e→h",
+          "after": "ahi/cgj;G",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "j→f",
+            "after": "ahi/cfg;B",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "ae→bf",
+          "after": "bfi/cgj;G",
+          "kind": "I_entry"
+        },
+        {
+          "move": "ae→dh",
+          "after": "dhi/cgj;G",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "j→f",
+            "after": "dhi/cfg;B",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "i→f",
+          "after": "aef/cgj;G",
+          "kind": "three_ply_bypass",
+          "all_responses": [
+            {
+              "reply": "c→b",
+              "after": "aef/bgj;B",
+              "ejection": "ef→fg",
+              "terminal": "afg/bj;G"
+            },
+            {
+              "reply": "j→i",
+              "after": "aef/cgi;B",
+              "ejection": "ae→ei",
+              "terminal": "efi/cg;G"
+            }
+          ]
+        },
+        {
+          "move": "i→h",
+          "after": "aeh/cgj;G",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "c→f",
+            "after": "aeh/fgj;B",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "ei→bf",
+          "after": "abf/cgj;G",
+          "kind": "three_ply_bypass",
+          "all_responses": [
+            {
+              "reply": "j→i",
+              "after": "abf/cgi;B",
+              "ejection": "ab→bc",
+              "terminal": "bcf/gi;G"
+            }
+          ]
+        },
+        {
+          "move": "ei→dh",
+          "after": "adh/cgj;G",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "c→b",
+            "after": "adh/bgj;B",
+            "opponent_ejection": false
+          }
+        }
+      ]
+    },
+    {
+      "state": "beh/cgj;B",
+      "pass_optimal": [
+        "be→fi",
+        "b→f",
+        "eh→fi"
+      ],
+      "loss_optimal": [
+        "eh→fi"
+      ],
+      "draw_optimal": [
+        "be→fi",
+        "b→f"
+      ],
+      "all_first_moves": [
+        {
+          "move": "b→a",
+          "after": "aeh/cgj;G",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "c→f",
+            "after": "aeh/fgj;B",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "b→f",
+          "after": "efh/cgj;G",
+          "kind": "three_ply_bypass",
+          "all_responses": [
+            {
+              "reply": "c→b",
+              "after": "efh/bgj;B",
+              "ejection": "ef→fg",
+              "terminal": "fgh/bj;G"
+            },
+            {
+              "reply": "j→i",
+              "after": "efh/cgi;B",
+              "ejection": "ef→fg",
+              "terminal": "fgh/ci;G"
+            }
+          ]
+        },
+        {
+          "move": "e→a",
+          "after": "abh/cgj;G",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "c→f",
+            "after": "abh/fgj;B",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "e→d",
+          "after": "bdh/cgj;G",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "c→f",
+            "after": "bdh/fgj;B",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "e→f",
+          "after": "bfh/cgj;G",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "j→i",
+            "after": "bfh/cgi;B",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "e→i",
+          "after": "bhi/cgj;G",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "j→f",
+            "after": "bhi/cfg;B",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "be→ad",
+          "after": "adh/cgj;G",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "c→b",
+            "after": "adh/bgj;B",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "be→fi",
+          "after": "fhi/cgj;G",
+          "kind": "three_ply_bypass",
+          "all_responses": [
+            {
+              "reply": "c→b",
+              "after": "fhi/bgj;B",
+              "ejection": "hi→ij",
+              "terminal": "fij/bg;G"
+            }
+          ]
+        },
+        {
+          "move": "h→d",
+          "after": "bde/cgj;G",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "c→f",
+            "after": "bde/fgj;B",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "h→i",
+          "after": "bei/cgj;G",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "c→f",
+            "after": "bei/fgj;B",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "eh→ad",
+          "after": "abd/cgj;G",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "c→f",
+            "after": "abd/fgj;B",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "eh→fi",
+          "after": "bfi/cgj;G",
+          "kind": "I_entry"
+        }
+      ]
+    },
+    {
+      "state": "bei/cgj;B",
+      "pass_optimal": [
+        "b→f",
+        "e→f",
+        "i→f"
+      ],
+      "loss_optimal": [
+        "e→f"
+      ],
+      "draw_optimal": [
+        "b→f",
+        "i→f"
+      ],
+      "all_first_moves": [
+        {
+          "move": "b→a",
+          "after": "aei/cgj;G",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "c→b",
+            "after": "aei/bgj;B",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "b→f",
+          "after": "efi/cgj;G",
+          "kind": "three_ply_bypass",
+          "all_responses": [
+            {
+              "reply": "c→b",
+              "after": "efi/bgj;B",
+              "ejection": "ef→fg",
+              "terminal": "fgi/bj;G"
+            }
+          ]
+        },
+        {
+          "move": "e→a",
+          "after": "abi/cgj;G",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "c→f",
+            "after": "abi/fgj;B",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "e→d",
+          "after": "bdi/cgj;G",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "c→f",
+            "after": "bdi/fgj;B",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "e→f",
+          "after": "bfi/cgj;G",
+          "kind": "I_entry"
+        },
+        {
+          "move": "e→h",
+          "after": "bhi/cgj;G",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "j→f",
+            "after": "bhi/cfg;B",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "be→ad",
+          "after": "adi/cgj;G",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "c→b",
+            "after": "adi/bgj;B",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "be→eh",
+          "after": "ehi/cgj;G",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "j→f",
+            "after": "ehi/cfg;B",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "i→f",
+          "after": "bef/cgj;G",
+          "kind": "three_ply_bypass",
+          "all_responses": [
+            {
+              "reply": "j→i",
+              "after": "bef/cgi;B",
+              "ejection": "ef→fg",
+              "terminal": "bfg/ci;G"
+            }
+          ]
+        },
+        {
+          "move": "i→h",
+          "after": "beh/cgj;G",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "c→f",
+            "after": "beh/fgj;B",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "ei→ae",
+          "after": "abe/cgj;G",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "c→f",
+            "after": "abe/fgj;B",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "ei→dh",
+          "after": "bdh/cgj;G",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "c→f",
+            "after": "bdh/fgj;B",
+            "opponent_ejection": false
+          }
+        }
+      ]
+    },
+    {
+      "state": "bfi/adh;B",
+      "pass_optimal": [
+        "b→e",
+        "f→e",
+        "i→e"
+      ],
+      "loss_optimal": [
+        "f→e"
+      ],
+      "draw_optimal": [
+        "b→e",
+        "i→e"
+      ],
+      "all_first_moves": [
+        {
+          "move": "b→c",
+          "after": "cfi/adh;G",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "a→b",
+            "after": "cfi/bdh;B",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "b→e",
+          "after": "efi/adh;G",
+          "kind": "three_ply_bypass",
+          "all_responses": [
+            {
+              "reply": "a→b",
+              "after": "efi/bdh;B",
+              "ejection": "ef→de",
+              "terminal": "dei/bh;G"
+            }
+          ]
+        },
+        {
+          "move": "f→c",
+          "after": "bci/adh;G",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "a→e",
+            "after": "bci/deh;B",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "f→e",
+          "after": "bei/adh;G",
+          "kind": "I_entry"
+        },
+        {
+          "move": "f→g",
+          "after": "bgi/adh;G",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "a→e",
+            "after": "bgi/deh;B",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "f→j",
+          "after": "bij/adh;G",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "h→e",
+            "after": "bij/ade;B",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "bf→cg",
+          "after": "cgi/adh;G",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "a→b",
+            "after": "cgi/bdh;B",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "bf→fj",
+          "after": "fij/adh;G",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "h→e",
+            "after": "fij/ade;B",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "i→e",
+          "after": "bef/adh;G",
+          "kind": "three_ply_bypass",
+          "all_responses": [
+            {
+              "reply": "h→i",
+              "after": "bef/adi;B",
+              "ejection": "ef→de",
+              "terminal": "bde/ai;G"
+            }
+          ]
+        },
+        {
+          "move": "i→j",
+          "after": "bfj/adh;G",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "a→e",
+            "after": "bfj/deh;B",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "fi→cf",
+          "after": "bcf/adh;G",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "a→e",
+            "after": "bcf/deh;B",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "fi→gj",
+          "after": "bgj/adh;G",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "a→e",
+            "after": "bgj/deh;B",
+            "opponent_ejection": false
+          }
+        }
+      ]
+    },
+    {
+      "state": "bfj/adh;B",
+      "pass_optimal": [
+        "bf→ei",
+        "b→e",
+        "fj→ei"
+      ],
+      "loss_optimal": [
+        "fj→ei"
+      ],
+      "draw_optimal": [
+        "bf→ei",
+        "b→e"
+      ],
+      "all_first_moves": [
+        {
+          "move": "b→c",
+          "after": "cfj/adh;G",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "a→e",
+            "after": "cfj/deh;B",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "b→e",
+          "after": "efj/adh;G",
+          "kind": "three_ply_bypass",
+          "all_responses": [
+            {
+              "reply": "a→b",
+              "after": "efj/bdh;B",
+              "ejection": "ef→de",
+              "terminal": "dej/bh;G"
+            },
+            {
+              "reply": "h→i",
+              "after": "efj/adi;B",
+              "ejection": "ef→de",
+              "terminal": "dej/ai;G"
+            }
+          ]
+        },
+        {
+          "move": "f→c",
+          "after": "bcj/adh;G",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "a→e",
+            "after": "bcj/deh;B",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "f→e",
+          "after": "bej/adh;G",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "h→i",
+            "after": "bej/adi;B",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "f→g",
+          "after": "bgj/adh;G",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "a→e",
+            "after": "bgj/deh;B",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "f→i",
+          "after": "bij/adh;G",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "h→e",
+            "after": "bij/ade;B",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "bf→cg",
+          "after": "cgj/adh;G",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "a→b",
+            "after": "cgj/bdh;B",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "bf→ei",
+          "after": "eij/adh;G",
+          "kind": "three_ply_bypass",
+          "all_responses": [
+            {
+              "reply": "a→b",
+              "after": "eij/bdh;B",
+              "ejection": "ij→hi",
+              "terminal": "ehi/bd;G"
+            }
+          ]
+        },
+        {
+          "move": "j→g",
+          "after": "bfg/adh;G",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "a→e",
+            "after": "bfg/deh;B",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "j→i",
+          "after": "bfi/adh;G",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "a→e",
+            "after": "bfi/deh;B",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "fj→cg",
+          "after": "bcg/adh;G",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "a→e",
+            "after": "bcg/deh;B",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "fj→ei",
+          "after": "bei/adh;G",
+          "kind": "I_entry"
+        }
+      ]
+    },
+    {
+      "state": "cfi/adh;B",
+      "pass_optimal": [
+        "cf→be",
+        "fi→be",
+        "i→e"
+      ],
+      "loss_optimal": [
+        "cf→be"
+      ],
+      "draw_optimal": [
+        "fi→be",
+        "i→e"
+      ],
+      "all_first_moves": [
+        {
+          "move": "c→b",
+          "after": "bfi/adh;G",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "a→e",
+            "after": "bfi/deh;B",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "c→g",
+          "after": "fgi/adh;G",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "a→b",
+            "after": "fgi/bdh;B",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "f→b",
+          "after": "bci/adh;G",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "a→e",
+            "after": "bci/deh;B",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "f→e",
+          "after": "cei/adh;G",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "a→b",
+            "after": "cei/bdh;B",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "f→g",
+          "after": "cgi/adh;G",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "a→b",
+            "after": "cgi/bdh;B",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "f→j",
+          "after": "cij/adh;G",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "h→e",
+            "after": "cij/ade;B",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "cf→be",
+          "after": "bei/adh;G",
+          "kind": "I_entry"
+        },
+        {
+          "move": "cf→gj",
+          "after": "gij/adh;G",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "h→e",
+            "after": "gij/ade;B",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "i→e",
+          "after": "cef/adh;G",
+          "kind": "three_ply_bypass",
+          "all_responses": [
+            {
+              "reply": "a→b",
+              "after": "cef/bdh;B",
+              "ejection": "ef→de",
+              "terminal": "cde/bh;G"
+            },
+            {
+              "reply": "h→i",
+              "after": "cef/adi;B",
+              "ejection": "cf→fi",
+              "terminal": "efi/ad;G"
+            }
+          ]
+        },
+        {
+          "move": "i→j",
+          "after": "cfj/adh;G",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "a→e",
+            "after": "cfj/deh;B",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "fi→be",
+          "after": "bce/adh;G",
+          "kind": "three_ply_bypass",
+          "all_responses": [
+            {
+              "reply": "h→i",
+              "after": "bce/adi;B",
+              "ejection": "bc→ab",
+              "terminal": "abe/di;G"
+            }
+          ]
+        },
+        {
+          "move": "fi→gj",
+          "after": "cgj/adh;G",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "a→b",
+            "after": "cgj/bdh;B",
+            "opponent_ejection": false
+          }
+        }
+      ]
+    },
+    {
+      "state": "cgj/aei;G",
+      "pass_optimal": [
+        "ae→bf",
+        "ei→bf",
+        "i→f"
+      ],
+      "loss_optimal": [
+        "ae→bf"
+      ],
+      "draw_optimal": [
+        "ei→bf",
+        "i→f"
+      ],
+      "all_first_moves": [
+        {
+          "move": "a→b",
+          "after": "cgj/bei;B",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "c→f",
+            "after": "fgj/bei;G",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "a→d",
+          "after": "cgj/dei;B",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "c→b",
+            "after": "bgj/dei;G",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "e→b",
+          "after": "cgj/abi;B",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "c→f",
+            "after": "fgj/abi;G",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "e→d",
+          "after": "cgj/adi;B",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "c→b",
+            "after": "bgj/adi;G",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "e→f",
+          "after": "cgj/afi;B",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "c→b",
+            "after": "bgj/afi;G",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "e→h",
+          "after": "cgj/ahi;B",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "j→f",
+            "after": "cfg/ahi;G",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "ae→bf",
+          "after": "cgj/bfi;B",
+          "kind": "I_entry"
+        },
+        {
+          "move": "ae→dh",
+          "after": "cgj/dhi;B",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "j→f",
+            "after": "cfg/dhi;G",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "i→f",
+          "after": "cgj/aef;B",
+          "kind": "three_ply_bypass",
+          "all_responses": [
+            {
+              "reply": "c→b",
+              "after": "bgj/aef;G",
+              "ejection": "ef→fg",
+              "terminal": "bj/afg;B"
+            },
+            {
+              "reply": "j→i",
+              "after": "cgi/aef;G",
+              "ejection": "ae→ei",
+              "terminal": "cg/efi;B"
+            }
+          ]
+        },
+        {
+          "move": "i→h",
+          "after": "cgj/aeh;B",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "c→f",
+            "after": "fgj/aeh;G",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "ei→bf",
+          "after": "cgj/abf;B",
+          "kind": "three_ply_bypass",
+          "all_responses": [
+            {
+              "reply": "j→i",
+              "after": "cgi/abf;G",
+              "ejection": "ab→bc",
+              "terminal": "gi/bcf;B"
+            }
+          ]
+        },
+        {
+          "move": "ei→dh",
+          "after": "cgj/adh;B",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "c→b",
+            "after": "bgj/adh;G",
+            "opponent_ejection": false
+          }
+        }
+      ]
+    },
+    {
+      "state": "cgj/beh;G",
+      "pass_optimal": [
+        "be→fi",
+        "b→f",
+        "eh→fi"
+      ],
+      "loss_optimal": [
+        "eh→fi"
+      ],
+      "draw_optimal": [
+        "be→fi",
+        "b→f"
+      ],
+      "all_first_moves": [
+        {
+          "move": "b→a",
+          "after": "cgj/aeh;B",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "c→f",
+            "after": "fgj/aeh;G",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "b→f",
+          "after": "cgj/efh;B",
+          "kind": "three_ply_bypass",
+          "all_responses": [
+            {
+              "reply": "c→b",
+              "after": "bgj/efh;G",
+              "ejection": "ef→fg",
+              "terminal": "bj/fgh;B"
+            },
+            {
+              "reply": "j→i",
+              "after": "cgi/efh;G",
+              "ejection": "ef→fg",
+              "terminal": "ci/fgh;B"
+            }
+          ]
+        },
+        {
+          "move": "e→a",
+          "after": "cgj/abh;B",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "c→f",
+            "after": "fgj/abh;G",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "e→d",
+          "after": "cgj/bdh;B",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "c→f",
+            "after": "fgj/bdh;G",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "e→f",
+          "after": "cgj/bfh;B",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "j→i",
+            "after": "cgi/bfh;G",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "e→i",
+          "after": "cgj/bhi;B",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "j→f",
+            "after": "cfg/bhi;G",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "be→ad",
+          "after": "cgj/adh;B",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "c→b",
+            "after": "bgj/adh;G",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "be→fi",
+          "after": "cgj/fhi;B",
+          "kind": "three_ply_bypass",
+          "all_responses": [
+            {
+              "reply": "c→b",
+              "after": "bgj/fhi;G",
+              "ejection": "hi→ij",
+              "terminal": "bg/fij;B"
+            }
+          ]
+        },
+        {
+          "move": "h→d",
+          "after": "cgj/bde;B",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "c→f",
+            "after": "fgj/bde;G",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "h→i",
+          "after": "cgj/bei;B",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "c→f",
+            "after": "fgj/bei;G",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "eh→ad",
+          "after": "cgj/abd;B",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "c→f",
+            "after": "fgj/abd;G",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "eh→fi",
+          "after": "cgj/bfi;B",
+          "kind": "I_entry"
+        }
+      ]
+    },
+    {
+      "state": "cgj/bei;G",
+      "pass_optimal": [
+        "b→f",
+        "e→f",
+        "i→f"
+      ],
+      "loss_optimal": [
+        "e→f"
+      ],
+      "draw_optimal": [
+        "b→f",
+        "i→f"
+      ],
+      "all_first_moves": [
+        {
+          "move": "b→a",
+          "after": "cgj/aei;B",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "c→b",
+            "after": "bgj/aei;G",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "b→f",
+          "after": "cgj/efi;B",
+          "kind": "three_ply_bypass",
+          "all_responses": [
+            {
+              "reply": "c→b",
+              "after": "bgj/efi;G",
+              "ejection": "ef→fg",
+              "terminal": "bj/fgi;B"
+            }
+          ]
+        },
+        {
+          "move": "e→a",
+          "after": "cgj/abi;B",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "c→f",
+            "after": "fgj/abi;G",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "e→d",
+          "after": "cgj/bdi;B",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "c→f",
+            "after": "fgj/bdi;G",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "e→f",
+          "after": "cgj/bfi;B",
+          "kind": "I_entry"
+        },
+        {
+          "move": "e→h",
+          "after": "cgj/bhi;B",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "j→f",
+            "after": "cfg/bhi;G",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "be→ad",
+          "after": "cgj/adi;B",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "c→b",
+            "after": "bgj/adi;G",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "be→eh",
+          "after": "cgj/ehi;B",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "j→f",
+            "after": "cfg/ehi;G",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "i→f",
+          "after": "cgj/bef;B",
+          "kind": "three_ply_bypass",
+          "all_responses": [
+            {
+              "reply": "j→i",
+              "after": "cgi/bef;G",
+              "ejection": "ef→fg",
+              "terminal": "ci/bfg;B"
+            }
+          ]
+        },
+        {
+          "move": "i→h",
+          "after": "cgj/beh;B",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "c→f",
+            "after": "fgj/beh;G",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "ei→ae",
+          "after": "cgj/abe;B",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "c→f",
+            "after": "fgj/abe;G",
+            "opponent_ejection": false
+          }
+        },
+        {
+          "move": "ei→dh",
+          "after": "cgj/bdh;B",
+          "kind": "not_three_ply_win",
+          "counter_response": {
+            "reply": "c→f",
+            "after": "fgj/bdh;G",
+            "opponent_ejection": false
+          }
+        }
+      ]
+    }
+  ],
+  "Q_I": [
+    {
+      "state": "adh/bef;G",
+      "immediate_ejections": [
+        "be→eh",
+        "ef→de"
+      ],
+      "I_entries": [
+        "f→i"
+      ],
+      "pass_optimal": [
+        "be→eh",
+        "ef→de"
+      ],
+      "loss_optimal": [
+        "be→eh",
+        "ef→de",
+        "f→i"
+      ],
+      "draw_optimal": [
+        "be→eh",
+        "ef→de"
+      ]
+    },
+    {
+      "state": "adh/bej;G",
+      "immediate_ejections": [
+        "be→eh"
+      ],
+      "I_entries": [
+        "j→i"
+      ],
+      "pass_optimal": [
+        "be→eh"
+      ],
+      "loss_optimal": [
+        "be→eh",
+        "j→i"
+      ],
+      "draw_optimal": [
+        "be→eh"
+      ]
+    },
+    {
+      "state": "adh/cei;G",
+      "immediate_ejections": [
+        "ei→ae"
+      ],
+      "I_entries": [
+        "c→b"
+      ],
+      "pass_optimal": [
+        "ei→ae"
+      ],
+      "loss_optimal": [
+        "c→b",
+        "ei→ae"
+      ],
+      "draw_optimal": [
+        "ei→ae"
+      ]
+    },
+    {
+      "state": "adh/efi;G",
+      "immediate_ejections": [
+        "ef→de",
+        "ei→ae"
+      ],
+      "I_entries": [
+        "f→b"
+      ],
+      "pass_optimal": [
+        "ef→de",
+        "ei→ae"
+      ],
+      "loss_optimal": [
+        "ef→de",
+        "ei→ae",
+        "f→b"
+      ],
+      "draw_optimal": [
+        "ef→de",
+        "ei→ae"
+      ]
+    },
+    {
+      "state": "afi/cgj;B",
+      "immediate_ejections": [
+        "fi→cf"
+      ],
+      "I_entries": [
+        "a→b"
+      ],
+      "pass_optimal": [
+        "fi→cf"
+      ],
+      "loss_optimal": [
+        "a→b",
+        "fi→cf"
+      ],
+      "draw_optimal": [
+        "fi→cf"
+      ]
+    },
+    {
+      "state": "bef/adh;B",
+      "immediate_ejections": [
+        "be→eh",
+        "ef→de"
+      ],
+      "I_entries": [
+        "f→i"
+      ],
+      "pass_optimal": [
+        "be→eh",
+        "ef→de"
+      ],
+      "loss_optimal": [
+        "be→eh",
+        "ef→de",
+        "f→i"
+      ],
+      "draw_optimal": [
+        "be→eh",
+        "ef→de"
+      ]
+    },
+    {
+      "state": "bef/cgj;B",
+      "immediate_ejections": [
+        "bf→fj",
+        "ef→fg"
+      ],
+      "I_entries": [
+        "e→i"
+      ],
+      "pass_optimal": [
+        "bf→fj",
+        "ef→fg"
+      ],
+      "loss_optimal": [
+        "bf→fj",
+        "ef→fg",
+        "e→i"
+      ],
+      "draw_optimal": [
+        "bf→fj",
+        "ef→fg"
+      ]
+    },
+    {
+      "state": "bej/adh;B",
+      "immediate_ejections": [
+        "be→eh"
+      ],
+      "I_entries": [
+        "j→i"
+      ],
+      "pass_optimal": [
+        "be→eh"
+      ],
+      "loss_optimal": [
+        "be→eh",
+        "j→i"
+      ],
+      "draw_optimal": [
+        "be→eh"
+      ]
+    },
+    {
+      "state": "bfh/cgj;B",
+      "immediate_ejections": [
+        "bf→fj"
+      ],
+      "I_entries": [
+        "h→i"
+      ],
+      "pass_optimal": [
+        "bf→fj"
+      ],
+      "loss_optimal": [
+        "bf→fj",
+        "h→i"
+      ],
+      "draw_optimal": [
+        "bf→fj"
+      ]
+    },
+    {
+      "state": "cei/adh;B",
+      "immediate_ejections": [
+        "ei→ae"
+      ],
+      "I_entries": [
+        "c→b"
+      ],
+      "pass_optimal": [
+        "ei→ae"
+      ],
+      "loss_optimal": [
+        "c→b",
+        "ei→ae"
+      ],
+      "draw_optimal": [
+        "ei→ae"
+      ]
+    },
+    {
+      "state": "cgj/afi;G",
+      "immediate_ejections": [
+        "fi→cf"
+      ],
+      "I_entries": [
+        "a→b"
+      ],
+      "pass_optimal": [
+        "fi→cf"
+      ],
+      "loss_optimal": [
+        "a→b",
+        "fi→cf"
+      ],
+      "draw_optimal": [
+        "fi→cf"
+      ]
+    },
+    {
+      "state": "cgj/bef;G",
+      "immediate_ejections": [
+        "bf→fj",
+        "ef→fg"
+      ],
+      "I_entries": [
+        "e→i"
+      ],
+      "pass_optimal": [
+        "bf→fj",
+        "ef→fg"
+      ],
+      "loss_optimal": [
+        "bf→fj",
+        "ef→fg",
+        "e→i"
+      ],
+      "draw_optimal": [
+        "bf→fj",
+        "ef→fg"
+      ]
+    },
+    {
+      "state": "cgj/bfh;G",
+      "immediate_ejections": [
+        "bf→fj"
+      ],
+      "I_entries": [
+        "h→i"
+      ],
+      "pass_optimal": [
+        "bf→fj"
+      ],
+      "loss_optimal": [
+        "bf→fj",
+        "h→i"
+      ],
+      "draw_optimal": [
+        "bf→fj"
+      ]
+    },
+    {
+      "state": "cgj/efi;G",
+      "immediate_ejections": [
+        "ef→fg",
+        "fi→cf"
+      ],
+      "I_entries": [
+        "e→b"
+      ],
+      "pass_optimal": [
+        "ef→fg",
+        "fi→cf"
+      ],
+      "loss_optimal": [
+        "ef→fg",
+        "e→b",
+        "fi→cf"
+      ],
+      "draw_optimal": [
+        "ef→fg",
+        "fi→cf"
+      ]
+    },
+    {
+      "state": "efi/adh;B",
+      "immediate_ejections": [
+        "ef→de",
+        "ei→ae"
+      ],
+      "I_entries": [
+        "f→b"
+      ],
+      "pass_optimal": [
+        "ef→de",
+        "ei→ae"
+      ],
+      "loss_optimal": [
+        "ef→de",
+        "ei→ae",
+        "f→b"
+      ],
+      "draw_optimal": [
+        "ef→de",
+        "ei→ae"
+      ]
+    },
+    {
+      "state": "efi/cgj;B",
+      "immediate_ejections": [
+        "ef→fg",
+        "fi→cf"
+      ],
+      "I_entries": [
+        "e→b"
+      ],
+      "pass_optimal": [
+        "ef→fg",
+        "fi→cf"
+      ],
+      "loss_optimal": [
+        "ef→fg",
+        "e→b",
+        "fi→cf"
+      ],
+      "draw_optimal": [
+        "ef→fg",
+        "fi→cf"
+      ]
+    }
+  ]
+}

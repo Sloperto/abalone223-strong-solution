@@ -1,0 +1,4967 @@
+{
+ "status": "PASS",
+ "command": [
+  "python",
+  "-u",
+  "-X",
+  "utf8",
+  "-B",
+  "verification/lean_v1_3/check.py",
+  "--jobs",
+  "4",
+  "--replay-record",
+  ".review/phase2c_lean_lightweighting/final_replay/full.json",
+  "--output",
+  ".review/lean_v1_3_final2"
+ ],
+ "python": "3.11.4 (tags/v3.11.4:d2340ef, Jun  7 2023, 05:45:37) [MSC v.1934 64 bit (AMD64)]",
+ "python_optimize": 0,
+ "platform": "Windows-10-10.0.19045-SP0",
+ "source_sha256": {
+  "formal/Abalone.lean": "e9ab018d61c201f505aa249225721e80effc1f63f3ba83f6ed87a68fcb967921",
+  "formal/Abalone/BoardImages.lean": "950b8282afe1ecfa8e18d20a4f21ca73cf40276eed65a256cb9c306a78b998ad",
+  "formal/Abalone/BoardSymmetry.lean": "85e534140693ccfaa667647e6fda8a1e6fcba2a410c5c4be995138f365027758",
+  "formal/Abalone/CenterCertificate.lean": "c40036e1dfda18f63182b32d66027118660d45825553d2993f368c4af5682401",
+  "formal/Abalone/CenterLowerLines.lean": "c9a149ed33d95ef0e65b2176bd5c69deb653c10c5b45c3b0db8f246e3e726344",
+  "formal/Abalone/CenterLowerMap.lean": "1267c510b475d9f9224623135af41168ae41a9dc45c6d07424ccdccec5ee019d",
+  "formal/Abalone/CenterLowerPairs.lean": "2518ccfe777de16a8a53c70bacfdb43c275a9b9f11a35f7da6acf8269aad6e0b",
+  "formal/Abalone/CenterWin.lean": "c8192a5db5180b115eb16777a6aa69f6df8b88b075ecbda52d1291534e4696c9",
+  "formal/Abalone/ColorSwap.lean": "d926f3d8a1b54c4d96055bf28cf19d9df7c29417b0c2dadbf811d6b0c357f8cd",
+  "formal/Abalone/Distance.lean": "0c030059ad44f48565b79ae49d261179b7be40d22b8be33391e5290261e5370a",
+  "formal/Abalone/DistanceCheck.lean": "b8303d18e63d8fd519c58dd56073f2606dffe002772af541e7ca822453350150",
+  "formal/Abalone/DistanceColorRep.lean": "c3f78036d0fe515238a97aa58ddf7c927ed37ef48e634a2d58e1e337a4bd9bc8",
+  "formal/Abalone/DistanceColorRepFamilies.lean": "c888edd8e4c2e7fa16dbdbdb3c1bc37fdbc9f659ef686ca91f2278b584fd1001",
+  "formal/Abalone/DistanceColorSymmetry.lean": "0a3edca138dfcc7341cfe1200ce32297236998c038d830111b1899631b1def65",
+  "formal/Abalone/DistanceLowerLines.lean": "6bad1d0acbe2aca61accfb7d7c7faa3b59a9cae6d381f038c072b261e2ae5cb6",
+  "formal/Abalone/DistanceLowerMap.lean": "7a5c1227aa4be4c384172e91a9426e584839d799f123be294a55d05a6ce04792",
+  "formal/Abalone/DistanceProof.lean": "e9cd093b01f4645c304bab36f211960ee46c14b4fb034eb865121c1fd9d2b2e4",
+  "formal/Abalone/DistanceSymmetry.lean": "d7307ea38c1d0359400449ea679352890bd38a034797e709c8d27e38dd87e34a",
+  "formal/Abalone/DistanceTable.lean": "19bdac60106638c47098a0f45f7a1c5e68506374d0676a6904f4c022f74af6f8",
+  "formal/Abalone/EBDefense.lean": "b077a285b73bd6dc759f3cadc2226db74fae665239081be61f1abd1c877d1008",
+  "formal/Abalone/ImmediateCertificate.lean": "791a70fcee0c9fa4d8e9d11e33d3c3c89c42c34734b7960443ec9b5622be294e",
+  "formal/Abalone/ImmediateWin.lean": "27bbc8eccf6811e13363a6964ac57b49aa96414baee7f2b435ea986f30ac11d0",
+  "formal/Abalone/LevelCheck.lean": "a935d7a5f27145577d66fcf184fd7e758bfc5f595b4aa655d09aaa48a5056c90",
+  "formal/Abalone/LevelCorr.lean": "dcf2a68d4a015016503e01d6f1f77407acc4b361ccf761ed229de87e53d9b0ca",
+  "formal/Abalone/LevelRep.lean": "6ef84a4eb0868752f04f5ad5514a1f82989d7eeb30eae2c8cff4f90bb952f7ab",
+  "formal/Abalone/LevelRepFamilies.lean": "9d32afb02aee0773820ccadf6d7eeb1c8b4232ad3fb217c5e671777b1852abc1",
+  "formal/Abalone/LevelSymmetry.lean": "ad16489ec79b17957f78cd9d99eb981934eaa5c1a1641cb82955dada1d5fcbce",
+  "formal/Abalone/LevelTable.lean": "3df9490040c3321bf96f61032d1b1f1c55cf1a66719ed4ce2437ab2a2e9f7cee",
+  "formal/Abalone/LowerDodge.lean": "420d3a789374bd7c6137b3f24b103ef8e8cbf3781b63bc56a03c16166e6f576b",
+  "formal/Abalone/LowerHuman.lean": "240f4a8d6e82f556f095a1436ff57533c102409b08d9afdd3ae3e99764574889",
+  "formal/Abalone/LowerPrincipal.lean": "b6082824ec7468be563205f31384c60d02849f7010a7ba3d3ce5d91835b8e802",
+  "formal/Abalone/MaximumTwelve.lean": "7db6e6ea74abe9e3c9dd67c645b2ef67bf9104a8e104df5e7a8964d4b265139d",
+  "formal/Abalone/MoveSpec.lean": "c61a53fe8df29dd2e81fa1a5066ef150b899f6919880387c3fb026b5ddf0b00f",
+  "formal/Abalone/MoveSpecAction.lean": "2aa728a280f56a3eb1ba2df0d717cfee3de1115a69fb32b1da587e0ee11fb8a0",
+  "formal/Abalone/MoveSpecExamples.lean": "1bb14f529eb664ca4be112004997e8524c9bf0fc52b21dce5c6feb8e93633163",
+  "formal/Abalone/MoveSpecGeometry.lean": "8c97fd30522938fd439575dd0aa670862860be0def67814f878706db1b556e4f",
+  "formal/Abalone/MoveSpecOperations.lean": "85f6dbeb2a5390b2530f2b2225e31bf950b4343e5f3c7ed502e46102837e3467",
+  "formal/Abalone/RBaseAdmission.lean": "afd915c3e4f1b7200a33049a5fd0da31b2813aa5df90d4d0d9c9d7daad6343c8",
+  "formal/Abalone/RBaseCertificate.lean": "c2048a4d2642c62b1f1bb02807cd2fb480188b22827be2aead0ca694164456b1",
+  "formal/Abalone/RBaseGates.lean": "df1bed209713bede888701ddd2edd9120589c49c0968204a61526068c7d6302f",
+  "formal/Abalone/RBaseGeometry.lean": "3223e3027cb75c764622a1cbdd17bd689ac57ccc8ce25a66a163346db19e35b7",
+  "formal/Abalone/RBaseNonloss.lean": "6e98d763bc481ad1d0fea0d1baf4cdf28059d37340e26a1a05bb7a0773773af3",
+  "formal/Abalone/RColorNonloss.lean": "97b48871f5382aa72e9a2158ac8ecab5a33cc4580a2b44f54b773b607a2bab90",
+  "formal/Abalone/RControllerCover.lean": "d21085549e8b96a0d95e5927910e94ff6f68100736182a35073bb17aacd9b89d",
+  "formal/Abalone/REntryCertificate.lean": "ca72b6956057100f9dabeaeb0c77c30b6464557ac6802b7fedcfb240cb503fb3",
+  "formal/Abalone/REntryGeometry.lean": "2e01e2c2755bad02b6b3d4e8f2d33c2459325d0a5309c65fe4249d9e2e520e6e",
+  "formal/Abalone/RGame.lean": "fca85b73c6a9330f9d9093c17cbc503114c37684bc7b35d63fbdf982a79a1b7f",
+  "formal/Abalone/RGateCertificate.lean": "2376cf0f068852fc906dec73a3a95f1008c691b53a82072225087eb5d9a8fd62",
+  "formal/Abalone/RGateComplete.lean": "e8e80bd4a41fc2dc9d36789e3aede0b88adc46a0d3f030e6c7bc8edf79f6a1c9",
+  "formal/Abalone/RGateGeometry.lean": "126bb74be7bc3777a2a7c90dd13921a1678eff7b29dffc43b1992a6c14f4ff3a",
+  "formal/Abalone/RGateHandoff.lean": "046e39c1a85665badde36ed20de4007a7bb5575b80c34cd8f49f71a7676afaf8",
+  "formal/Abalone/RGeometry.lean": "590a6247061458d6d7f677f1da7ce6c5e6cf8ec0216240f3d4aa047db8f2d5a3",
+  "formal/Abalone/RMemory.lean": "4ecb4c6b259b6ebc8ae8a4aee323a5cb69a982859ea605cba414a5b08412d2df",
+  "formal/Abalone/RMemoryAdequacy.lean": "84efed8b3661d4d9abb20bdbb01684d1a177f15878992e786ef392667394bf97",
+  "formal/Abalone/RMemoryExamples.lean": "6928525dec0e54ca7b098090202ff406c8990bb6f0161ebc9f4289efb89feb7e",
+  "formal/Abalone/RMemoryProbe.lean": "6113ed5ca53ae83fbdad416ba9e9aca529ab5d2967f20f7a8993039460a61ab1",
+  "formal/Abalone/RSource.lean": "353961a4a08ce0b9fba7da85ea071f89abd40a65b7912a5a40749b3198c37874",
+  "formal/Abalone/RSourceCheck.lean": "796772bc282607a3b00c249fc3c8dfe25b9eee1adca9c1f2fa660bbb1333beab",
+  "formal/Abalone/RSourceFamilies.lean": "98ff9e40685bc49b7fb3a3e508bf488790f327dc3197033b6d4a22f4a0ba0b13",
+  "formal/Abalone/RSourceMatch.lean": "16c1de1cdc8dd64609c21e0f58ba0045002786d846acdcceef2395b63696841a",
+  "formal/Abalone/RSourceTable.lean": "5f5bc64449709f983ecc0a76863ea4b1131186d696c5b9d31314d571b1ef7c34",
+  "formal/Abalone/RStartCentral.lean": "62f6dc7e43d2959e46c3e5758e626eb1d8b1b9e8c209a0f0b9c37b57a7878c79",
+  "formal/Abalone/RStartOuter.lean": "167c0ff8f72d868f23d692fd2f2e7c25df0cb3f71a3f3d23965dfcde2afb45ce",
+  "formal/Abalone/RTIComplete.lean": "c3ce707afb11cf404bf09343bf2f48d999ef03195f140200835e3a5adcfedc98",
+  "formal/Abalone/RTICover.lean": "05ea14c61381b4de11eebcc7d2c01f4509d6580a8dd53d41d05a5dd8205d0aaa",
+  "formal/Abalone/RTIFoundation.lean": "c5dbbef6f90a3f29c45366e55d1628577d98277a29c8063867d6a6eeb1ef007d",
+  "formal/Abalone/RTIFoundationGeometry.lean": "d832b51527b15655bebabc07808b6d1a45a40504f76074a33b419738d2d7804f",
+  "formal/Abalone/RTIGeometry.lean": "109145684d64af3106450fa2cada3098fb2e6686fb970e3d520e58f4e94fe001",
+  "formal/Abalone/RTIHandoff.lean": "a16ca15c06cd8310303f78a7b18020369adb2d8c4c2dc672256254ece443b86a",
+  "formal/Abalone/RTIProbe.lean": "85be3f249a8833891a600d26189dfffc9138604b78fa6eeccbbdea7e973c9e53",
+  "formal/Abalone/RWholeComplete.lean": "992c8b72bf0fa14c01628141308380b97444ab78da313dc0b1bf6aa47fe81974",
+  "formal/Abalone/RWholeHandoff.lean": "60b8444c85555a53b02a9247fa8826c1e4519e99c240705dbdf26cfe96cff037",
+  "formal/Abalone/RXComplete.lean": "ec5922e27453d3d4c49b17ad1bfffd752566e4ae0e176d7e83599ec2c16e5f86",
+  "formal/Abalone/RXGeometry.lean": "632bf8b4c12bdf99230d056633a7a9821e2ea84ab6ad6ada344796077fe50e24",
+  "formal/Abalone/RXHandoff.lean": "b4d8bc583d7b2a2a3ea4a5552d81bc67ab53ffcf0c2e5f4600f10456e94f0f4c",
+  "formal/Abalone/RawGeometry.lean": "1b314a2ba27f8d1c77e0db75844e724f5c28a919b45b43b518ac35e79d432f72",
+  "formal/Abalone/RawPreservation.lean": "621e7986bda701937b2683ab59df8bf0e7bedc5de002b1d0f8113ef51c7e18e2",
+  "formal/Abalone/RawValidity.lean": "0c7d63bc198f4d03975319499ce6f71416a4b253808880602fb6119f5d3c1636",
+  "formal/Abalone/RuleEquivalence.lean": "8bd2749191fae0e17797b8207548d38d60ff41869fb61c1a726ce1a016f4c579",
+  "formal/Abalone/Rules.lean": "e66c3876b76fda381f07ea36c5e1c6d7b24264a3c135c67e1360ea576c95c413",
+  "formal/Abalone/RulesExamples.lean": "cf3abba455cb05796f8a906de1ecbb89ee746b7e32fa81fe3f69e0248f9b945c",
+  "formal/Abalone/RulesProbe.lean": "1a5dcb77e6d2ef63f03569dfff986c25edf4adfa6288dc6aa156f4c17dc25dad",
+  "formal/Abalone/SDefense.lean": "3fce256b005d900535ad3fe196cfb6b23e3821a5b3398eb7ff59b9670d64d5f4",
+  "formal/Abalone/SearchSolution.lean": "1036f32dfe7446b24f6b893a8058a6e77db009aa3c5a013ad611aa706e564dee",
+  "formal/Abalone/StartPosition.lean": "447893ed59000ac60591d278b0e07b1f4b354062406143ef1c46e314d0cc7c11",
+  "formal/Abalone/StrongHuman.lean": "9eb03a734c1222564e7ccb936c14926cf6e79f1cf7a6af0dddc6c564975772b4",
+  "formal/Abalone/StrongSolution.lean": "8d58fd8d20da45c617bf57a529f368b13b5de03163ddbe767101bd97723ff999",
+  "formal/Abalone/StructuralArgument.lean": "0be982ecd4b106c5353bbcc0196184e13f5f09dc42ae01306655f47d69f5cffd",
+  "formal/Abalone/StructuralChapter.lean": "d7b133ac7dd415f8c68b5dc57b66660ec408ccc113b4c565762a2cbd91217a11",
+  "formal/Abalone/StructuralChapterCheck.lean": "39d1e74c66cee32ab1d053edcc466ef1342c716bfb68f73dc6a7a10bb526d76f",
+  "formal/Abalone/StructuralChapterFamilies.lean": "49a678ddb3e2c4b5f53f55b77b2d7bff6d89313a186530717bd6a80f0a878947",
+  "formal/Abalone/StructuralChapterTable.lean": "343a57bf06f17d4aa90165b9b477bcdf1061aac4e3ae20bc278741619a86fb7a",
+  "formal/Abalone/StructuralClassBridge.lean": "1fef7a590a2a189875efe9afeac48b092ee48ff9a5a9f6eeb7537fcf592f85f7",
+  "formal/Abalone/StructuralClasses.lean": "4b1e48fcdfa9d7ee9240720808826886a439c34a17e82e1bef002fd022c13514",
+  "formal/Abalone/StructuralDNB.lean": "a1ce8bff6dc72d65acded8039a00311117d10973e25185fa9d482482b429b2c0",
+  "formal/Abalone/StructuralDNS.lean": "12eccec39944c4725aa22cc726452ee373cfefc415e5928387cdc1695cd72243",
+  "formal/Abalone/StructuralDistanceMap.lean": "7069ec5d3ac9e81f6568aa0641de3b4976b0a756706d8d9afc29c6f94de3664c",
+  "formal/Abalone/StructuralEDirect.lean": "3038d8ae582db9f18be00c45f85527e2f4db1af04372ff4f8ef0f15c2bdc2ad8",
+  "formal/Abalone/StructuralNamed.lean": "296ac937e2812f32dd46f0d07d0e9a5cc2a74ae08db79cf988a6b5dd6b951d1a",
+  "formal/Abalone/StructuralProse.lean": "18e576edb04672bd93140955bd9077e1b849dae5780e2a5a9e2643fc27a7c85a",
+  "formal/Abalone/StructuralProseRest.lean": "ec24570f29a1eeb3681f1db0ed3020d5175d5e0e7e41c7dae50b6bfa172aa160",
+  "formal/Abalone/StructuralRound.lean": "f2c18eea99d4bb17ea56442813e821e1c04d926bd9b490293888a2a1fbbe7d22",
+  "formal/Abalone/StructuralSCurrent.lean": "10c207aa6d23d01dfc1ee75bb0eb5f92e1239f01dd43282e9d95d23f0fc7690e",
+  "formal/Abalone/StructuralSDefense.lean": "d168dba7fb7400d31f133bb32d2818e029dfc5b577c88746b8dfd1062e1cad3b",
+  "formal/Abalone/StructuralWin.lean": "2d3aed08ea273bae237f1eaf909d54b2b6d1c263bb8a0d6103136158d06a9593",
+  "formal/Abalone/SymmetryInvariance.lean": "15bcd71acdacc7a34b5d99fb59ac832400c5dd8c2e6857e0a06a870d87f23b9d",
+  "formal/Abalone/UpperHuman.lean": "bd124339e7e91a7913b30ddb0df9aad560fd8e5090b6ec740a5091d39bed98db",
+  "formal/Abalone/UpperSearch.lean": "221d31413e9549db0d1bd8cfceb48265a9ddab3518b20f3c8d8f1b45021fa184",
+  "formal/Abalone/XBaseCertificate.lean": "f3c6772a6e79417f5a41336e199d48a0f17ee6da20eba44a74efe175405a0386",
+  "formal/Abalone/XBaseGeometry.lean": "bc1013b4ccd1e68cb7a9162616f2052e6c400b35c1eb67a09e4ca9a13e863044",
+  "formal/Abalone/XBaseNonloss.lean": "bf27adb65e96fa2de2e123ab3a10e948fa9a8bf7bfd9b62538ca536ab97158ce",
+  "formal/AbstractGame.lean": "1674c5ceb0740fc8c8bf2b7b64292b0b86bb94982bb97b7246c0394ed2a5a759",
+  "formal/AbstractGame/ColorRelabel.lean": "97393d3e24dc8f68f77bae7d04203e08f51eaa2d80938c350832f4e8d666b373",
+  "formal/AbstractGame/Composition.lean": "0bfc15490a0e3867c655be3c40aae542e1b88f9bc11279d4b6a1791d32daba44",
+  "formal/AbstractGame/Core.lean": "edd77ac2d769cd166f5d6d6b56b4d09f7014ba7570d69a3fa7fee13172ff3075",
+  "formal/AbstractGame/DrawClosure.lean": "afc20d9e84325550023d1145431fdc1ed87fb895244429b0663d6d628446ad51",
+  "formal/AbstractGame/Examples.lean": "084bb0c380e60cc4801b8fb32482f36c8408c1ed4b80f8fa667b9c15c82749e5",
+  "formal/AbstractGame/HandoffOrder.lean": "2f634d408f103d77b5610702093c130532c342ef04b267063e272fc0e2d56c1b",
+  "formal/AbstractGame/HandoffOrderExamples.lean": "0d6b76f588a13ff6e1dd826c4e46d042cbdba1dc9736024cdf3bf88327ac9a5a",
+  "formal/AbstractGame/HandoffOrderTransfer.lean": "4fd9f63687ff24827998fc49e5c291dc25c8cf626d4ccc8270ceda9313e81b95",
+  "formal/AbstractGame/Invariant.lean": "fd565acc782c010092d9cbf590f1c9e7acd9ffcf669c633f3c3e23627fa85358",
+  "formal/AbstractGame/MemoryExamples.lean": "e6751a260964a2025ecc97947f53f9767c6f695cd8df39736bff9b7b870badad",
+  "formal/AbstractGame/MemoryExtension.lean": "3dde29d8d3e52f63e7bfe1d4d81f993c8d24923461a4a4f9e25b0720f9ba06f0",
+  "formal/AbstractGame/MemoryLift.lean": "39e2c3aa012fe0e389f8513db1548dfecfdadcb604b036e8d64fa5551a1193ed",
+  "formal/AbstractGame/MemoryTransfer.lean": "cdf9c437de8392c3aec432c6ca669a45ee13530affc658988944829c07eee0b0",
+  "formal/AbstractGame/OneMoveWin.lean": "5a6876f277e00fb2c72ea3a06ead3b881b082cb728d4674575b9f7836b40f50e",
+  "formal/AbstractGame/Rank.lean": "48cea1931800ad964c810588681d63fbd391e467715b15974eef5a79aa39ea53",
+  "formal/AbstractGame/StrategyConfrontation.lean": "dec1d238cc4f655fc5c1d803f30e8977ff14b5a1ad3bf64437769249554978e6",
+  "formal/AbstractGame/Symmetry.lean": "bfefafb9351c86505816f11d4815315b88ba52157054fa026818ff3bb5d7cf00",
+  "formal/AbstractGame/WinTail.lean": "57e97eb0da07bbef3f38f344bf3be7f9dd92b097ffdc7785980f6530ba7264ca",
+  "formal/Audit.lean": "26c0584d0ddb1b67c2c67f003357420fe5985529cb86b1b11c36c84b9fbf5982",
+  "formal/lake-manifest.json": "657f63649f46072d0c66c22b33a09b812f4e47c42d8640fb363412bc53eb979b",
+  "formal/lakefile.toml": "c27a678feac57301f15bf566673afc7cd6ed6ba242f6951e7ea168336996a666",
+  "formal/lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+  "formal/run_leanchecker.py": "69cb2e72ebc5d95dbd866bcd328b86272a81ddcc9f1000ac8481e8adb920c726",
+  "paper/abalone223.tex": "9713980be9a91a262a8f4894adc65a2e1feff26c9a666af4358131e36c0b9e0b",
+  "proofs_v2_en/verify_ledgers.py": "1152a3675805614104e3b51598a81b99fe1ebe5ae57f0eeadc2a5616b3cac5bd",
+  "verification/appendix_d/verify_appD.py": "811a74d5b43f0d6299cd668a8f89509a79675e377905c24b08a0fc3ee74025e1",
+  "verification/eb_defense/check.py": "fbfbcfed30434462575c09d0362b8c0bab2f6d5e3986ef93a3c55e28fd738d49",
+  "verification/eb_defense/deps.lean": "ee5b422445cda219556c0de9e0d7e856353411d19b4ca8516c95236ccaab5ecc",
+  "verification/eb_defense/fixtures.py": "2145288185978b0c1d6068a9bd4e8fc6782fe2d9effc52724c31a7bc65a11f49",
+  "verification/lean_v1_3/agreement_deps.lean": "2513ac36d6dfa8b89409cfcb2bd62e5349d1653c9fea3808ce3fb5a8c28e7752",
+  "verification/lean_v1_3/check.py": "cfa2deac0f2406c23f32e96934a10b604be5802eb7ad2bb45529ace95565af2a",
+  "verification/lean_v1_3/pins.json": "d07b8f2e58f40604333d3d73e17fdbd5b89422fb5f812979510f2078931cfecb",
+  "verification/lean_v1_3/v1_2_sources.zip": "eef229428266184b6c63888b59a1c05c84520bde96e660d2d44ec6103a91f133",
+  "verification/lower_human/check.py": "50d64cdcb7b635fcadda4a6a282f93130a9079eceab6133924dda1e63edd2113",
+  "verification/lower_human/deps.lean": "49962e998de9ca259777426760feaddd14dfa293f419e78be04d9f90fc21e897",
+  "verification/lower_human/fixtures.py": "2bcc36994db1ec3ac864f8d7ddaea481f6bdc4688c8b3ee0037148a02115911e",
+  "verification/maximum_twelve/check.py": "52eea086943fda0538f55fe9e351ae3f7de100334bc18ca39a6683f1ceaab7cb",
+  "verification/maximum_twelve/fixtures.py": "c1d13c0cd17a2bfbbd7c0763ba50264ea2a09c5b262b6103d656785dbc03151b",
+  "verification/maximum_twelve/lower_half_deps.lean": "e9776cda82ab87a4b6567363151daec8d73ce53b17251880928f7550c76a2233",
+  "verification/maximum_twelve/search_deps.lean": "68cb0c941e7b0aeaa960cb41f991491a1ca8041172e4ee6494d52d24b4de7923",
+  "verification/r_brace_gates/check.py": "b74c6298be60bce13eeb95eb269e716fe0af13c8a2f1f5ec2178b803e5be2bc4",
+  "verification/r_brace_gates/deps.lean": "a32931c9f89a883c0dd113b2c29b2253276dd61d37bf3d118c96c93a98ce732e",
+  "verification/r_brace_gates/fixtures.py": "b67fd3087c007ed4be864d67ea5e6400a5c47ff5b502225f85e303ffdd0fca22",
+  "verification/r_start_entries/check.py": "ab5c8cc80be0ce41e48f73b1502948b6d5cfd74a4d4c5e826ada5ed7c1a06c32",
+  "verification/r_start_entries/deps.lean": "73630bfd959b87b3e817604d5b7ebb0e0cea08a577e970ee408d09ed449f6797",
+  "verification/r_start_entries/fixtures.py": "ad291cec5e83c496dce6d399ca6b27b333a728c9281127120fe3fed8a99fa16e",
+  "verification/r_start_outer/check.py": "5eb6c457bb611db195029a52ac446c35819816c54404070033daeea35b476eb1",
+  "verification/r_start_outer/deps.lean": "c07d554d4a9571e342624fdbff6f8f8ecfdaba25d9f3586c418978c941480674",
+  "verification/r_start_outer/fixtures.py": "fecd2b8321f4208e382c2d4cdf27dbf1aacec6b48981770440338ce5f72db34e",
+  "verification/s_strong/check.py": "7b47e8c778e03bbc4e2bc58b704efb7ad561afe8b4206a11b3fee80148755c94",
+  "verification/s_strong/deps.lean": "5158e808d7ee5e18c54e2fec3f050182fc8335b48c70a9c189044dee7a2acf5e",
+  "verification/s_strong/fixtures.py": "4f07b9095673e3bf2ef120b94f4b2a0414ad1990afffbdab56df76cc344834ea",
+  "verification/structural_argument/check.py": "f4afb2128a977255f11b5e6a10eb15bdaa5a118299ea7ae88583503f800906d1",
+  "verification/structural_argument/fixtures.py": "696b0d1b6e73aa9c4a4e30887a52f5e11a5f9f3d692e9ed13aa3410e78daf75e",
+  "verification/structural_argument/table_free.lean": "9d9009b2c439548d85daf5c9d654f406eb2c0175ea1e40285cbf812d0f395adb",
+  "verification/structural_chapter/check.py": "0f5150ca6fc26886ccae836205578a5edc6b0da9b81d0e1d6d90bd1fc69c70f3",
+  "verification/structural_chapter/fixtures.py": "5ace0d5570f42dc0b8d50491d9ff8cb83b31383193de8b74f9f6b5aeb6ce9e36",
+  "verification/structural_chapter/generate.py": "e24ce4d37688f5f6fee73fffe2dea30c3b72a7368417b800ba221d6df965b31a",
+  "verification/structural_classes/check.py": "2b13e40e1ad2c1df25db61dd3d3b223aa42581167eee6b9abfdb9499bd6c0b1b",
+  "verification/structural_classes/fixtures.py": "46985221e7dafe36ef16872f4782f96bdb3e51ed335f1aec169084de969a0687",
+  "verification/structural_classes/table_free.lean": "63341208e6c8abbfa31142d525a79a7cab910cdfe587c642ef684e33f3f34218",
+  "verification/upper_human/check.py": "41dd965c9b90da1d925d7b2c8c4530a6c1c45ee20efb5e2d2544a2063e530ee5",
+  "verification/upper_human/deps.lean": "c9ec02f2f53466130418913f32b1b34494fc077535ea75c960dbc88da322349c",
+  "verification/upper_human/fixtures.py": "0e3e8915abc52b7201152e6936213fd9231ba01d280ca1223fa0bd19f5a1143d",
+  "verification/v2_library/check.py": "214232668b4bd68327c51bc8b08294ebbd315e5c3fbeb71de45fdfa7f644f883",
+  "verification/v2_library/fixtures.py": "01743eced4294716f72d1ca5686c14195f538fed6a1942f22007979929d6aa9f"
+ },
+ "static": {
+  "changed_lean_files": 33,
+  "tampered_sources_rejected": 10,
+  "v1_2_static_checks": [
+   "r_brace_gates",
+   "r_start_entries",
+   "r_start_outer",
+   "lower_human",
+   "eb_defense",
+   "s_strong",
+   "upper_human",
+   "structural_argument",
+   "structural_chapter",
+   "structural_classes",
+   "v2_library"
+  ]
+ },
+ "commands": [
+  {
+   "label": "axioms",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "Audit.lean"
+   ],
+   "exit_code": 0,
+   "seconds": 15.7,
+   "output_sha256": "86dc38b7f8c171aa2a13bebcdfd219b90ac04a77a04d84a823a06f74a35f7582"
+  },
+  {
+   "label": "deps:agreement",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    ".\\verification\\lean_v1_3\\agreement_deps.lean"
+   ],
+   "exit_code": 0,
+   "seconds": 5.4,
+   "output_sha256": "4b5992c8e79f8c7d534a0717aed3f0277f7b876ccd17ac2c6b79dc36cd90446d"
+  },
+  {
+   "label": "deps:eb_defense",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    ".\\verification\\eb_defense\\deps.lean"
+   ],
+   "exit_code": 0,
+   "seconds": 200.5,
+   "output_sha256": "1498a9c29e91f1392a5a9f3f6d638819d28b213002d04f91aca749b05153b2fc"
+  },
+  {
+   "label": "deps:lower_half",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    ".\\verification\\maximum_twelve\\lower_half_deps.lean"
+   ],
+   "exit_code": 0,
+   "seconds": 5.5,
+   "output_sha256": "9c068c02c7a323837832dc3ea2359682c71ac2b72ba275c1c55a0c273aa5f72f"
+  },
+  {
+   "label": "deps:lower_human",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    ".\\verification\\lower_human\\deps.lean"
+   ],
+   "exit_code": 0,
+   "seconds": 42.8,
+   "output_sha256": "14afe53d86db4ed55d343a3b3a3d0743ecae2d00b7868ccb8d90caf73817573a"
+  },
+  {
+   "label": "deps:r_brace_gates",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    ".\\verification\\r_brace_gates\\deps.lean"
+   ],
+   "exit_code": 0,
+   "seconds": 86.7,
+   "output_sha256": "d70d63d1171529c88a64af806190e14bcea14e35ff0d301e7503c73b62f344e1"
+  },
+  {
+   "label": "deps:r_start_entries",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    ".\\verification\\r_start_entries\\deps.lean"
+   ],
+   "exit_code": 0,
+   "seconds": 88.2,
+   "output_sha256": "31cd7e2923ad0af71585f9aaab90e4720efa32ce6b9f7a5690232ee8a73c9895"
+  },
+  {
+   "label": "deps:r_start_outer",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    ".\\verification\\r_start_outer\\deps.lean"
+   ],
+   "exit_code": 0,
+   "seconds": 87.9,
+   "output_sha256": "5895d8da233870d0b0009fa7278f733ac24ef74c324abc287c0d02572cbbc848"
+  },
+  {
+   "label": "deps:s_strong",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    ".\\verification\\s_strong\\deps.lean"
+   ],
+   "exit_code": 0,
+   "seconds": 398.3,
+   "output_sha256": "350d3f64aea139f731a4771ded60229d0b1267e92884e6ecbf7f43cc9f76d60a"
+  },
+  {
+   "label": "deps:search",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    ".\\verification\\maximum_twelve\\search_deps.lean"
+   ],
+   "exit_code": 0,
+   "seconds": 11.8,
+   "output_sha256": "1a4671bc5e317c6cceefb18704ccfbac3df156bb9ef321dd080357608bbd3a91"
+  },
+  {
+   "label": "deps:structural_argument",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    ".\\verification\\structural_argument\\table_free.lean"
+   ],
+   "exit_code": 0,
+   "seconds": 41.8,
+   "output_sha256": "f389e8c74cd6c3032b50dcd2bbf0bce0e725098c49bded72e0d1b6f7b36a1710"
+  },
+  {
+   "label": "deps:structural_classes",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    ".\\verification\\structural_classes\\table_free.lean"
+   ],
+   "exit_code": 0,
+   "seconds": 343.6,
+   "output_sha256": "5f16cff9608fc8d3d6d50f14e3fe8ebddbb85b47bf05efd5b057ce0330c7a6c3"
+  },
+  {
+   "label": "deps:upper_human",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    ".\\verification\\upper_human\\deps.lean"
+   ],
+   "exit_code": 0,
+   "seconds": 171.7,
+   "output_sha256": "574c305c1e054e756d9d7eb2333ee6932dab582d986647be0e49f6b34252c872"
+  },
+  {
+   "label": "examples:eb_defense:chapter_tables",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\eb_defense",
+    ".\\.review\\lean_v1_3_final2\\examples\\eb_defense\\chapter_tables.lean"
+   ],
+   "exit_code": 0,
+   "seconds": 3.6,
+   "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "label": "examples:eb_defense:false:aej_bcg_ae_ei",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\eb_defense",
+    ".\\.review\\lean_v1_3_final2\\examples\\eb_defense\\false_aej_bcg_ae_ei.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 2.4,
+   "output_sha256": "5b6057bed046c97fd61d9f1495fd47646c815bbec0962628e908c1c67f832df2",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:eb_defense:false:bx1_is_q",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\eb_defense",
+    ".\\.review\\lean_v1_3_final2\\examples\\eb_defense\\false_bx1_is_q.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 3.6,
+   "output_sha256": "ebbf7e1237bdc0fdbff80a4b81b7c9a1b8703051203b02e5397e3320bfff6b0d",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:eb_defense:false:bx_at_three",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\eb_defense",
+    ".\\.review\\lean_v1_3_final2\\examples\\eb_defense\\false_bx_at_three.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 7.5,
+   "output_sha256": "211aeda00b1a7728bd34a73fd93e17ac2c2d170f9bdde18269c4c5a2c13f0010",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:eb_defense:false:dei_bch_b_to_f",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\eb_defense",
+    ".\\.review\\lean_v1_3_final2\\examples\\eb_defense\\false_dei_bch_b_to_f.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 9.0,
+   "output_sha256": "9b8070361dcc4e52489c1eaf22b6a282e8f6eb9df2330c331e35a1d1b9458b54",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:eb_defense:false:ef_without_w0",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\eb_defense",
+    ".\\.review\\lean_v1_3_final2\\examples\\eb_defense\\false_ef_without_w0.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 4.3,
+   "output_sha256": "d8b971bb56c9360882c75450940481d759114ee169ce84c36117524ffe5eaedc",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:eb_defense:false:hl_e_to_d_quiet_gray",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\eb_defense",
+    ".\\.review\\lean_v1_3_final2\\examples\\eb_defense\\false_hl_e_to_d_quiet_gray.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 2.8,
+   "output_sha256": "1b922b1203beeaf6a21f4f7d2bf2fd153967f1a853c58b7eccb4e3246039d5fd",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:eb_defense:false:hl_is_q",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\eb_defense",
+    ".\\.review\\lean_v1_3_final2\\examples\\eb_defense\\false_hl_is_q.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 3.1,
+   "output_sha256": "eaaaba1a1427f1b11fd6449a12a40146da0a271e1f8e56d42d7d2de7aaf3c517",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:eb_defense:false:hl_within_eleven",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\eb_defense",
+    ".\\.review\\lean_v1_3_final2\\examples\\eb_defense\\false_hl_within_eleven.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 3.0,
+   "output_sha256": "7c59c65d59ce8647aeaf8a3ff62bf5e6cc63bc0f293cade3a01892aab79d81fc",
+   "expected_diagnostic": "type mismatch"
+  },
+  {
+   "label": "examples:eb_defense:false:ke_at_four",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\eb_defense",
+    ".\\.review\\lean_v1_3_final2\\examples\\eb_defense\\false_ke_at_four.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 26.6,
+   "output_sha256": "a40a40250a3a9d1bb3c9f67c7174830bdb13589b207f8d1762ccabcaffc53734",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:eb_defense:false:ke_without_el5_reply",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\eb_defense",
+    ".\\.review\\lean_v1_3_final2\\examples\\eb_defense\\false_ke_without_el5_reply.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 57.9,
+   "output_sha256": "6e4850eb9084635c09a8d5b1eb7c118fdea1e88548186e7a8deae2371e34feb6",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:eb_defense:false:ke_without_hl_reply",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\eb_defense",
+    ".\\.review\\lean_v1_3_final2\\examples\\eb_defense\\false_ke_without_hl_reply.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 24.3,
+   "output_sha256": "f982c93a14d8ede51f2eaa9d224898f59bed99d280dee14a2c6358985c3ceea1",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:eb_defense:false:line_pair_without_exception",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\eb_defense",
+    ".\\.review\\lean_v1_3_final2\\examples\\eb_defense\\false_line_pair_without_exception.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 2.3,
+   "output_sha256": "3dae0e5e65c18a2ac27509896a4411bf071fa99c7dd183db1e2bc0287b73747d",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:eb_defense:false:nine_is_q",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\eb_defense",
+    ".\\.review\\lean_v1_3_final2\\examples\\eb_defense\\false_nine_is_q.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 3.8,
+   "output_sha256": "56e396b106879b9af5cb6ee136a4732e92fd29a9314a31a719ec87682876d4ce",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:eb_defense:false:nine_table_ae_ei",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\eb_defense",
+    ".\\.review\\lean_v1_3_final2\\examples\\eb_defense\\false_nine_table_ae_ei.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 56.9,
+   "output_sha256": "cd82193f4c22dcde889116168800937257a836c1b95a8d187d1b674fed69343a",
+   "expected_diagnostic": "(kernel) application type mismatch"
+  },
+  {
+   "label": "examples:eb_defense:false:old_adh_line",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\eb_defense",
+    ".\\.review\\lean_v1_3_final2\\examples\\eb_defense\\false_old_adh_line.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 2.3,
+   "output_sha256": "e9320767ebd31c9c31e59e200eee60c041284f7d69d56e3ffa59b7106dd79b2b",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:eb_defense:false:old_cdj_line",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\eb_defense",
+    ".\\.review\\lean_v1_3_final2\\examples\\eb_defense\\false_old_cdj_line.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 2.1,
+   "output_sha256": "ec489b36ab991ab175b3f5e7c7196e75b38a07d93b80b477f96533d4e25b5390",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:eb_defense:false:split_without_nine",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\eb_defense",
+    ".\\.review\\lean_v1_3_final2\\examples\\eb_defense\\false_split_without_nine.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 5.7,
+   "output_sha256": "2a312614a977b8e05b6a6e6519e5984c43bd3a68aca54dda32fd6fee7f11c389",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:eb_defense:false:t11_without_aeg_bch",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\eb_defense",
+    ".\\.review\\lean_v1_3_final2\\examples\\eb_defense\\false_t11_without_aeg_bch.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 3.3,
+   "output_sha256": "8752090a40598a62295381b36146ff40391810112db059f0f52202dad54e673b",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:eb_defense:false:t11_without_bx7",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\eb_defense",
+    ".\\.review\\lean_v1_3_final2\\examples\\eb_defense\\false_t11_without_bx7.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 3.4,
+   "output_sha256": "36854ce594bdc781d0c3ed0c4559352d6f6a87cd150f1310eb9b42db4ea9c463",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:eb_defense:negations",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\eb_defense",
+    ".\\.review\\lean_v1_3_final2\\examples\\eb_defense\\negations.lean"
+   ],
+   "exit_code": 0,
+   "seconds": 66.0,
+   "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "label": "examples:eb_defense:old_names",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\eb_defense",
+    ".\\.review\\lean_v1_3_final2\\examples\\eb_defense\\old_names.lean"
+   ],
+   "exit_code": 0,
+   "seconds": 10.1,
+   "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "label": "examples:eb_defense:old_rule",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\eb_defense",
+    ".\\.review\\lean_v1_3_final2\\examples\\eb_defense\\old_rule.lean"
+   ],
+   "exit_code": 0,
+   "seconds": 54.3,
+   "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "label": "examples:lower_human:chapter_table",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\lower_human",
+    ".\\.review\\lean_v1_3_final2\\examples\\lower_human\\chapter_table.lean"
+   ],
+   "exit_code": 0,
+   "seconds": 3.9,
+   "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "label": "examples:lower_human:floor_arrival_claimed_entry",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\lower_human",
+    ".\\.review\\lean_v1_3_final2\\examples\\lower_human\\floor_arrival_claimed_entry.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 2.3,
+   "output_sha256": "97f1971be4d67d09cdf83d74d8b98bf28dc24683c8f6b8918f652e96c8693707",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:lower_human:h04_budget_plus_one",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\lower_human",
+    ".\\.review\\lean_v1_3_final2\\examples\\lower_human\\h04_budget_plus_one.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 36.1,
+   "output_sha256": "8f5e9d0bc5d578ac958168cfd800fffd63f1b67f0b1c54b7af61d7b769e11a33",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:lower_human:h05_budget_plus_one",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\lower_human",
+    ".\\.review\\lean_v1_3_final2\\examples\\lower_human\\h05_budget_plus_one.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 17.0,
+   "output_sha256": "27572e80e3634d5d55eec65e4a9d673335bcef71f517e491e7af0d310309531b",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:lower_human:left_right_frame_dropped",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\lower_human",
+    ".\\.review\\lean_v1_3_final2\\examples\\lower_human\\left_right_frame_dropped.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 33.7,
+   "output_sha256": "10adac76a0db7155bb6f743c5f0fc1f74102addc6e059095aac7a02395b6ab8a",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:lower_human:negations",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\lower_human",
+    ".\\.review\\lean_v1_3_final2\\examples\\lower_human\\negations.lean"
+   ],
+   "exit_code": 0,
+   "seconds": 68.2,
+   "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "label": "examples:lower_human:old_statements",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\lower_human",
+    ".\\.review\\lean_v1_3_final2\\examples\\lower_human\\old_statements.lean"
+   ],
+   "exit_code": 0,
+   "seconds": 2.8,
+   "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "label": "examples:lower_human:pre_gate_claimed_entry",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\lower_human",
+    ".\\.review\\lean_v1_3_final2\\examples\\lower_human\\pre_gate_claimed_entry.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 2.4,
+   "output_sha256": "75655b97d2c43a7adba2251a58c10561ba2ba1db8fd97771ed979ccf53c52957",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:lower_human:root_budget_plus_one",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\lower_human",
+    ".\\.review\\lean_v1_3_final2\\examples\\lower_human\\root_budget_plus_one.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 17.5,
+   "output_sha256": "129983013c446738465c0a3d6fb0586f0cf0ef32baddd579643dfbb8c1acd456",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:lower_human:root_claimed_w0",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\lower_human",
+    ".\\.review\\lean_v1_3_final2\\examples\\lower_human\\root_claimed_w0.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 2.2,
+   "output_sha256": "04a5a08af2b497beb6c3f3529c3efe2a903dd9abade5df0f33b03d7d6f11b0af",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:lower_human:root_twelve_claimed",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\lower_human",
+    ".\\.review\\lean_v1_3_final2\\examples\\lower_human\\root_twelve_claimed.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 2.4,
+   "output_sha256": "8fc153840c536d8569de66242ba417072c0dfa56e1e71b35bb844e0aaf3ec7b5",
+   "expected_diagnostic": "mismatch"
+  },
+  {
+   "label": "examples:lower_human:row_18_removed",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\lower_human",
+    ".\\.review\\lean_v1_3_final2\\examples\\lower_human\\row_18_removed.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 8.7,
+   "output_sha256": "5b0ffb0a1e2f932fdc4d916a9e70712f74dc69bf5acb7d4e0fd9edfa5f263951",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:lower_human:row_30_removed",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\lower_human",
+    ".\\.review\\lean_v1_3_final2\\examples\\lower_human\\row_30_removed.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 3.9,
+   "output_sha256": "e9d8544b96c092c17226a10151ce4b9e04c36d862777216f936e6156d16b47ed",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:lower_human:row_45_old_move",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\lower_human",
+    ".\\.review\\lean_v1_3_final2\\examples\\lower_human\\row_45_old_move.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 9.6,
+   "output_sha256": "dc5c3fa2652f4a966e5eccec5e52e9c5e501902747a14a3d4763b31f557b3e09",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:lower_human:row_45_removed",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\lower_human",
+    ".\\.review\\lean_v1_3_final2\\examples\\lower_human\\row_45_removed.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 8.7,
+   "output_sha256": "81dd0348c53d14cfb390a699d83280e15853cca9fd58b541b7f75215a11e3001",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:lower_human:rows_without_frames",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\lower_human",
+    ".\\.review\\lean_v1_3_final2\\examples\\lower_human\\rows_without_frames.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 3.3,
+   "output_sha256": "a33ec7edd3c421d53e1f2f700e0ba819eb768e0e91d3247b95813921b54ee668",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:lower_human:v3_budget_plus_one",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\lower_human",
+    ".\\.review\\lean_v1_3_final2\\examples\\lower_human\\v3_budget_plus_one.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 5.7,
+   "output_sha256": "7cb2424976c8c0c858e5ec5787a188c9b5d3a6ff86020c8be0e41e0d951b8228",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:lower_human:v3_five_claimed",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\lower_human",
+    ".\\.review\\lean_v1_3_final2\\examples\\lower_human\\v3_five_claimed.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 62.6,
+   "output_sha256": "fb9b58bfee843c6830a31636d40810bde3dbc399029406d347c404e8d93f6b98",
+   "expected_diagnostic": "mismatch"
+  },
+  {
+   "label": "examples:lower_human:v5_budget_plus_one",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\lower_human",
+    ".\\.review\\lean_v1_3_final2\\examples\\lower_human\\v5_budget_plus_one.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 5.7,
+   "output_sha256": "c367625710bb9170911a6f696160e87b7d39477d400ec107f59289e913aa7b2b",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:maximum_twelve:agrees_with_the_distance_table",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\maximum_twelve",
+    ".\\.review\\lean_v1_3_final2\\examples\\maximum_twelve\\agrees_with_the_distance_table.lean"
+   ],
+   "exit_code": 0,
+   "seconds": 2.6,
+   "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "label": "examples:maximum_twelve:black_win_claimed_lost",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\maximum_twelve",
+    ".\\.review\\lean_v1_3_final2\\examples\\maximum_twelve\\black_win_claimed_lost.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 2.9,
+   "output_sha256": "ff7dee4d5d9108dd97be4af8f77955b8333d59060286604915b73750defa513b",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:maximum_twelve:eleven_claimed_enough",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\maximum_twelve",
+    ".\\.review\\lean_v1_3_final2\\examples\\maximum_twelve\\eleven_claimed_enough.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 3.1,
+   "output_sha256": "e12ab512b36eccb19eb0c7c9bde1be857081cd59ace14ba1ff48682e1042574f",
+   "expected_diagnostic": "mismatch"
+  },
+  {
+   "label": "examples:maximum_twelve:least_bound_is_twelve",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\maximum_twelve",
+    ".\\.review\\lean_v1_3_final2\\examples\\maximum_twelve\\least_bound_is_twelve.lean"
+   ],
+   "exit_code": 0,
+   "seconds": 2.2,
+   "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "label": "examples:maximum_twelve:root_claimed_not_lost",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\maximum_twelve",
+    ".\\.review\\lean_v1_3_final2\\examples\\maximum_twelve\\root_claimed_not_lost.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 2.7,
+   "output_sha256": "0e7314cf1865e960c0a041f10842bc0f4a0ecbe88fd6e6f492a01e3aed4df2e5",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:maximum_twelve:root_claimed_won_by_mover",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\maximum_twelve",
+    ".\\.review\\lean_v1_3_final2\\examples\\maximum_twelve\\root_claimed_won_by_mover.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 3.1,
+   "output_sha256": "79491c0256e9b98f282eeaef56ce7e8819afd5c2329ba343b68854d716ac057a",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:maximum_twelve:search_combo_dropped",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\maximum_twelve",
+    ".\\.review\\lean_v1_3_final2\\examples\\maximum_twelve\\search_combo_dropped.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 9.7,
+   "output_sha256": "0d35152be35d9e9439378007253a0561a8f2a461626fbaf9e4b9430f4ad7fea9",
+   "expected_diagnostic": "(kernel) application type mismatch\n  id (eq.refl true)"
+  },
+  {
+   "label": "examples:maximum_twelve:search_fixed_at_eleven",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\maximum_twelve",
+    ".\\.review\\lean_v1_3_final2\\examples\\maximum_twelve\\search_fixed_at_eleven.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 9.7,
+   "output_sha256": "6d72af9efaf5ebe1e4c081357df48596dac4660cc6e3d5cd570a02b6bfacfd31",
+   "expected_diagnostic": "(kernel) application type mismatch\n  id (eq.refl true)"
+  },
+  {
+   "label": "examples:maximum_twelve:search_layers",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\maximum_twelve",
+    ".\\.review\\lean_v1_3_final2\\examples\\maximum_twelve\\search_layers.lean"
+   ],
+   "exit_code": 0,
+   "seconds": 12.9,
+   "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "label": "examples:maximum_twelve:search_negations",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\maximum_twelve",
+    ".\\.review\\lean_v1_3_final2\\examples\\maximum_twelve\\search_negations.lean"
+   ],
+   "exit_code": 0,
+   "seconds": 25.6,
+   "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "label": "examples:maximum_twelve:search_root_lost_within_eleven",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\maximum_twelve",
+    ".\\.review\\lean_v1_3_final2\\examples\\maximum_twelve\\search_root_lost_within_eleven.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 7.3,
+   "output_sha256": "a610236536da11cbd68355073b9aa48944a6fb545de29dbfb0ba1faba0f85362",
+   "expected_diagnostic": "(kernel) application type mismatch\n  id (eq.refl true)"
+  },
+  {
+   "label": "examples:maximum_twelve:search_wins_within_ten",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\maximum_twelve",
+    ".\\.review\\lean_v1_3_final2\\examples\\maximum_twelve\\search_wins_within_ten.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 9.5,
+   "output_sha256": "8b81f670c49e620dae2397ac263a2b69725e7063e47827ceb4ed00dd351175f6",
+   "expected_diagnostic": "(kernel) application type mismatch\n  id (eq.refl true)"
+  },
+  {
+   "label": "examples:maximum_twelve:search_without_live_mask",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\maximum_twelve",
+    ".\\.review\\lean_v1_3_final2\\examples\\maximum_twelve\\search_without_live_mask.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 8.3,
+   "output_sha256": "930da09b40a1525e6781628bde030a80721d292909d80c15218bf50a6cc90279",
+   "expected_diagnostic": "(kernel) application type mismatch\n  id (eq.refl true)"
+  },
+  {
+   "label": "examples:maximum_twelve:search_without_pushes",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\maximum_twelve",
+    ".\\.review\\lean_v1_3_final2\\examples\\maximum_twelve\\search_without_pushes.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 7.9,
+   "output_sha256": "006b8c7517be7f6af4977247b0f4ca9bf0aa1e8043c7c7042a9c1920df09a9f4",
+   "expected_diagnostic": "(kernel) application type mismatch\n  id (eq.refl true)"
+  },
+  {
+   "label": "examples:maximum_twelve:solution_mover_needs_twelve",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\maximum_twelve",
+    ".\\.review\\lean_v1_3_final2\\examples\\maximum_twelve\\solution_mover_needs_twelve.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 2.0,
+   "output_sha256": "9787ff968b730f7515da3756d4d1a6b3c42c4ee07c1050a74aa8a1fa5aa8c293",
+   "expected_diagnostic": "mismatch"
+  },
+  {
+   "label": "examples:maximum_twelve:solution_negations",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\maximum_twelve",
+    ".\\.review\\lean_v1_3_final2\\examples\\maximum_twelve\\solution_negations.lean"
+   ],
+   "exit_code": 0,
+   "seconds": 15.1,
+   "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "label": "examples:maximum_twelve:solution_statements",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\maximum_twelve",
+    ".\\.review\\lean_v1_3_final2\\examples\\maximum_twelve\\solution_statements.lean"
+   ],
+   "exit_code": 0,
+   "seconds": 3.1,
+   "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "label": "examples:maximum_twelve:solution_twelve_without_color_swap",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\maximum_twelve",
+    ".\\.review\\lean_v1_3_final2\\examples\\maximum_twelve\\solution_twelve_without_color_swap.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 6.9,
+   "output_sha256": "cb9d28c07bfda78ae2926ae66d5feee2dcd7a15e8c09bf0518ddaca458ef2dd1",
+   "expected_diagnostic": "(kernel) application type mismatch\n  id (eq.refl true)"
+  },
+  {
+   "label": "examples:maximum_twelve:solution_twelve_without_first_root",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\maximum_twelve",
+    ".\\.review\\lean_v1_3_final2\\examples\\maximum_twelve\\solution_twelve_without_first_root.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 7.2,
+   "output_sha256": "366ca2b2f26e4367ce71686fbf190f82e9cf32b7cfd9a0585da1b86afd2c7ab4",
+   "expected_diagnostic": "(kernel) application type mismatch\n  id (eq.refl true)"
+  },
+  {
+   "label": "examples:maximum_twelve:solution_win_needs_twelve",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\maximum_twelve",
+    ".\\.review\\lean_v1_3_final2\\examples\\maximum_twelve\\solution_win_needs_twelve.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 7.4,
+   "output_sha256": "f56f42a8cf06eec0c5aabe95051485cfc66f1f523715f133c5788121fa597677",
+   "expected_diagnostic": "(kernel) application type mismatch\n  id (eq.refl true)"
+  },
+  {
+   "label": "examples:maximum_twelve:thirteen_claimed_needed",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\maximum_twelve",
+    ".\\.review\\lean_v1_3_final2\\examples\\maximum_twelve\\thirteen_claimed_needed.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 2.9,
+   "output_sha256": "dfbe58a990cb21bb0313fef1a5bacbd9da42a8026d7556c2a28e75d8cc4dd549",
+   "expected_diagnostic": "mismatch"
+  },
+  {
+   "label": "examples:maximum_twelve:three_roots_exact",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\maximum_twelve",
+    ".\\.review\\lean_v1_3_final2\\examples\\maximum_twelve\\three_roots_exact.lean"
+   ],
+   "exit_code": 0,
+   "seconds": 2.2,
+   "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "label": "examples:r_brace_gates:abf_deg_claimed_old_height",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\r_brace_gates",
+    ".\\.review\\lean_v1_3_final2\\examples\\r_brace_gates\\abf_deg_claimed_old_height.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 2.6,
+   "output_sha256": "4c59603ce4e7ff5bb0c1bc8725380e4f3d6299f55de13ae347f014eba037c726",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:r_brace_gates:ace_bgj_claimed_gate",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\r_brace_gates",
+    ".\\.review\\lean_v1_3_final2\\examples\\r_brace_gates\\ace_bgj_claimed_gate.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 2.7,
+   "output_sha256": "e48120b8a587aa81d8d2c43501fdd6416f11934bf3f99e0c917dcdd6da617ab1",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:r_brace_gates:aej_claimed_old_height",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\r_brace_gates",
+    ".\\.review\\lean_v1_3_final2\\examples\\r_brace_gates\\aej_claimed_old_height.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 2.6,
+   "output_sha256": "0850caf25dc2e1b8721d9b03ccab0504b2177fbd39acd0fbdba12014882b7f6e",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:r_brace_gates:bde_claimed_b_to_a",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\r_brace_gates",
+    ".\\.review\\lean_v1_3_final2\\examples\\r_brace_gates\\bde_claimed_b_to_a.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 2.5,
+   "output_sha256": "c417cedfe9a2374bdab92d93a45d8e0f4f90b9905a13b5ab40ab567efe07828c",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:r_brace_gates:bei_cgj_claimed_gate",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\r_brace_gates",
+    ".\\.review\\lean_v1_3_final2\\examples\\r_brace_gates\\bei_cgj_claimed_gate.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 2.5,
+   "output_sha256": "4917d1f85d0082834e76aa16382b99fc0374ccd23f64aaef7e4e2cde7c240529",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:r_brace_gates:chapter_examples",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\r_brace_gates",
+    ".\\.review\\lean_v1_3_final2\\examples\\r_brace_gates\\chapter_examples.lean"
+   ],
+   "exit_code": 0,
+   "seconds": 4.4,
+   "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "label": "examples:r_brace_gates:old_n_move_claimed_base",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\r_brace_gates",
+    ".\\.review\\lean_v1_3_final2\\examples\\r_brace_gates\\old_n_move_claimed_base.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 2.7,
+   "output_sha256": "459ccacd7094456f6655dc569a0e51574e1314d6253d536d4134c447daa80d82",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:r_brace_gates:pre_block_claimed_base",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\r_brace_gates",
+    ".\\.review\\lean_v1_3_final2\\examples\\r_brace_gates\\pre_block_claimed_base.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 2.7,
+   "output_sha256": "881879772b9d0859a8867ee3981e24853f65c6b9c19c5b64c2120c6960576026",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:r_brace_gates:unpermitted_claimed_gate",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\r_brace_gates",
+    ".\\.review\\lean_v1_3_final2\\examples\\r_brace_gates\\unpermitted_claimed_gate.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 2.7,
+   "output_sha256": "48b7966105cb8b851ae126366dd6a8f4840d3f2979ca950b184c3827b3f78088",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:r_start_entries:block_claimed_start",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\r_start_entries",
+    ".\\.review\\lean_v1_3_final2\\examples\\r_start_entries\\block_claimed_start.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 2.9,
+   "output_sha256": "4814c4214a49ad01c0c5e831b18a2ecd52496b7c2a7a0686c98a54e1dc723d44",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:r_start_entries:chapter_rows",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\r_start_entries",
+    ".\\.review\\lean_v1_3_final2\\examples\\r_start_entries\\chapter_rows.lean"
+   ],
+   "exit_code": 0,
+   "seconds": 18.3,
+   "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "label": "examples:r_start_entries:gate_arrival_claimed_base",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\r_start_entries",
+    ".\\.review\\lean_v1_3_final2\\examples\\r_start_entries\\gate_arrival_claimed_base.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 2.5,
+   "output_sha256": "21c4e8f6748543c66ef1464da5d680c5b3c459b3bd4cefd7b6598fce80da2ca1",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:r_start_entries:other_move_claimed",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\r_start_entries",
+    ".\\.review\\lean_v1_3_final2\\examples\\r_start_entries\\other_move_claimed.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 2.4,
+   "output_sha256": "43d7aeecf826936dc887f1efc036fcf3e9b6f4f587c11e5d56fb2b5ae1792c38",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:r_start_entries:outer_claimed_central",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\r_start_entries",
+    ".\\.review\\lean_v1_3_final2\\examples\\r_start_entries\\outer_claimed_central.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 2.6,
+   "output_sha256": "01b2f87d7e011d7f194a92e04abb695d16960e46b5114f80b3b3d9309028cae3",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:r_start_entries:pre_block_arrival_claimed_base",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\r_start_entries",
+    ".\\.review\\lean_v1_3_final2\\examples\\r_start_entries\\pre_block_arrival_claimed_base.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 2.5,
+   "output_sha256": "38ab0b0ca15893c85913fc4e53c32900b8759dc8b7f293ad7c33b942b6c77c2c",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:r_start_entries:se_aei_bcd_claimed_start",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\r_start_entries",
+    ".\\.review\\lean_v1_3_final2\\examples\\r_start_entries\\se_aei_bcd_claimed_start.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 3.4,
+   "output_sha256": "fcd2cfb49e8087e14a72714eeb0daf8bd61e22f528e1c0d95ff72eafac00f800",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:r_start_entries:sp_ace_fgj_claimed_start",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\r_start_entries",
+    ".\\.review\\lean_v1_3_final2\\examples\\r_start_entries\\sp_ace_fgj_claimed_start.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 4.2,
+   "output_sha256": "43ef51862f9e597602188245c203056640cb5db511fa6cff66670f19bef00af4",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:r_start_entries:w1_claimed_against_bc",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\r_start_entries",
+    ".\\.review\\lean_v1_3_final2\\examples\\r_start_entries\\w1_claimed_against_bc.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 2.4,
+   "output_sha256": "6d404a96a8afe24b8569bc72406e54c44b6d9e9c2896103d5f6763dd58bb3bca",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:r_start_entries:x_claimed_start",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\r_start_entries",
+    ".\\.review\\lean_v1_3_final2\\examples\\r_start_entries\\x_claimed_start.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 2.7,
+   "output_sha256": "c3fa8007500751aa6038c9e7030dfa028f9ccd703a55c5ad6509af5f8407eba7",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:r_start_outer:c3_other_move_claimed",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\r_start_outer",
+    ".\\.review\\lean_v1_3_final2\\examples\\r_start_outer\\c3_other_move_claimed.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 2.4,
+   "output_sha256": "4ddfb902f395eaa2ffdc2ef258e14850ef616d81a9690b9827cab429539a1382",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:r_start_outer:cdh_other_move_claimed",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\r_start_outer",
+    ".\\.review\\lean_v1_3_final2\\examples\\r_start_outer\\cdh_other_move_claimed.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 2.5,
+   "output_sha256": "e05c5c87aa463ded82b1ecc16407f512d545b64fb6533510a819dd62adad7367",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:r_start_outer:chapter_rows",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\r_start_outer",
+    ".\\.review\\lean_v1_3_final2\\examples\\r_start_outer\\chapter_rows.lean"
+   ],
+   "exit_code": 0,
+   "seconds": 16.8,
+   "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "label": "examples:r_start_outer:ee_failure_claimed_start",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\r_start_outer",
+    ".\\.review\\lean_v1_3_final2\\examples\\r_start_outer\\ee_failure_claimed_start.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 3.5,
+   "output_sha256": "3ca0194654f992a0d6c9f16307435e087cf432c8f85e334aadc400870af23d22",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:r_start_outer:forbidden_gate_claimed",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\r_start_outer",
+    ".\\.review\\lean_v1_3_final2\\examples\\r_start_outer\\forbidden_gate_claimed.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 2.5,
+   "output_sha256": "2f04b767e7c7a1ce64dd600d5305339fdd80a34d2d0b2ef96376091ec03db33c",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:r_start_outer:oe_one_answer_claimed_start",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\r_start_outer",
+    ".\\.review\\lean_v1_3_final2\\examples\\r_start_outer\\oe_one_answer_claimed_start.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 3.5,
+   "output_sha256": "6f204ad63be2f42c3463e322ddf47aa6a9b8da6df6b21e32ae7bccf125f2e3fd",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:r_start_outer:one_neighbour_claimed_start",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\r_start_outer",
+    ".\\.review\\lean_v1_3_final2\\examples\\r_start_outer\\one_neighbour_claimed_start.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 4.1,
+   "output_sha256": "505d49f268fd4c0009ba7f221c49787de58eaf09a3229d8a6eba953ea7ab5fab",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:r_start_outer:outer_claimed_central",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\r_start_outer",
+    ".\\.review\\lean_v1_3_final2\\examples\\r_start_outer\\outer_claimed_central.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 2.6,
+   "output_sha256": "cd2443b113aa4c87e08655c55ddec64d9fe5438014d2143a592df0bb92b3f69f",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:r_start_outer:pre_block_arrival_claimed_base",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\r_start_outer",
+    ".\\.review\\lean_v1_3_final2\\examples\\r_start_outer\\pre_block_arrival_claimed_base.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 2.6,
+   "output_sha256": "82e5ffdbc60da05ae66655f77dcbd283dffc22f0fdb3f0dd12eceadd40314c98",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:r_start_outer:x_claimed_start",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\r_start_outer",
+    ".\\.review\\lean_v1_3_final2\\examples\\r_start_outer\\x_claimed_start.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 2.7,
+   "output_sha256": "89c66a00966ac8dd185d917771253a64047eea7b5f5f20fd041509a07f9b9d2b",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:s_strong:chapter_tables",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\s_strong",
+    ".\\.review\\lean_v1_3_final2\\examples\\s_strong\\chapter_tables.lean"
+   ],
+   "exit_code": 0,
+   "seconds": 31.1,
+   "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "label": "examples:s_strong:false:blockade_not_q",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\s_strong",
+    ".\\.review\\lean_v1_3_final2\\examples\\s_strong\\false_blockade_not_q.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 4.2,
+   "output_sha256": "f56daa2df3c5c017c2021dae12c3c79540d664146f3f7ccb2613985ea50d6db0",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:s_strong:false:dns_without_hw",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\s_strong",
+    ".\\.review\\lean_v1_3_final2\\examples\\s_strong\\false_dns_without_hw.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 4.2,
+   "output_sha256": "1a5d6108bf2280fde05489ad93e879e2d239488cc100cf8a9d071015fdacf4f0",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:s_strong:false:hl_at_two",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\s_strong",
+    ".\\.review\\lean_v1_3_final2\\examples\\s_strong\\false_hl_at_two.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 5.0,
+   "output_sha256": "bd0d59d62d13ae4a34803d546d62a9813683fe79b6540d008686ce8365e25801",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:s_strong:false:hl_is_closing",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\s_strong",
+    ".\\.review\\lean_v1_3_final2\\examples\\s_strong\\false_hl_is_closing.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 3.8,
+   "output_sha256": "68bd449e712f37a45b342fdeec96e40892a1f640e6dce4725a160b44e65f6b2d",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:s_strong:false:hl_without_sd2",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\s_strong",
+    ".\\.review\\lean_v1_3_final2\\examples\\s_strong\\false_hl_without_sd2.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 5.0,
+   "output_sha256": "9bc90d03d7d716d98775ea75182a4729e27ce04247bd8d4312323ca9a6b9bf3a",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:s_strong:false:l_within_thirteen",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\s_strong",
+    ".\\.review\\lean_v1_3_final2\\examples\\s_strong\\false_l_within_thirteen.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 2.6,
+   "output_sha256": "0c1799b5ff4870eb9cc1183e1be9d64d1bbab64cc08246a9e2a7fe3384308913",
+   "expected_diagnostic": "type mismatch"
+  },
+  {
+   "label": "examples:s_strong:false:old_sp_line",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\s_strong",
+    ".\\.review\\lean_v1_3_final2\\examples\\s_strong\\false_old_sp_line.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 2.5,
+   "output_sha256": "d782ad2649adf2ebfda1a7afd05b728c5864e3cd784987d6590384761160971c",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:s_strong:false:s_direct_without_aeh",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\s_strong",
+    ".\\.review\\lean_v1_3_final2\\examples\\s_strong\\false_s_direct_without_aeh.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 4.4,
+   "output_sha256": "ebb0d74f1f1c18181c8ae6ff98de581e2adce4e5d9a6616bd9cc01fbc524bec4",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:s_strong:false:start_is_w",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\s_strong",
+    ".\\.review\\lean_v1_3_final2\\examples\\s_strong\\false_start_is_w.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 53.4,
+   "output_sha256": "1fca0f64bb90f0617f08fa89bdc5d44ef26652290f5b2aaf7e372ed0d28a50f0",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:s_strong:false:tally_l_plus_one",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\s_strong",
+    ".\\.review\\lean_v1_3_final2\\examples\\s_strong\\false_tally_l_plus_one.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 5.1,
+   "output_sha256": "769c2edde4cd8e779248e50f4761e0e32c465a509cdb9edbdb7e36f73c4e5282",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:s_strong:false:tally_w_plus_one",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\s_strong",
+    ".\\.review\\lean_v1_3_final2\\examples\\s_strong\\false_tally_w_plus_one.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 5.2,
+   "output_sha256": "bc9f13fc24dea1b7754224643eff37564d82ce685156430b5937b8c6e5c609b8",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:s_strong:false:tally_z_plus_one",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\s_strong",
+    ".\\.review\\lean_v1_3_final2\\examples\\s_strong\\false_tally_z_plus_one.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 4.8,
+   "output_sha256": "8ab2aa418069fe0614b0700d9eefb7da78e037f459e6075d2ea01c2cf19cc47b",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:s_strong:false:w_within_fourteen",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\s_strong",
+    ".\\.review\\lean_v1_3_final2\\examples\\s_strong\\false_w_within_fourteen.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 2.6,
+   "output_sha256": "2fc4d9cb7f728f7cf893428f025a5a6d397f46acca7de18219eb386bf1dd2398",
+   "expected_diagnostic": "type mismatch"
+  },
+  {
+   "label": "examples:s_strong:false:wider_le_dn",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\s_strong",
+    ".\\.review\\lean_v1_3_final2\\examples\\s_strong\\false_wider_le_dn.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 72.2,
+   "output_sha256": "78f032444de53ea1916c327b7468a9d180876b99f2e6e923afadca4dd0f246d0",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:s_strong:negations",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\s_strong",
+    ".\\.review\\lean_v1_3_final2\\examples\\s_strong\\negations.lean"
+   ],
+   "exit_code": 0,
+   "seconds": 56.2,
+   "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "label": "examples:s_strong:old_names",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\s_strong",
+    ".\\.review\\lean_v1_3_final2\\examples\\s_strong\\old_names.lean"
+   ],
+   "exit_code": 0,
+   "seconds": 6.0,
+   "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "label": "examples:s_strong:old_rule",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\s_strong",
+    ".\\.review\\lean_v1_3_final2\\examples\\s_strong\\old_rule.lean"
+   ],
+   "exit_code": 0,
+   "seconds": 208.2,
+   "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "label": "examples:s_strong:old_wl",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\s_strong",
+    ".\\.review\\lean_v1_3_final2\\examples\\s_strong\\old_wl.lean"
+   ],
+   "exit_code": 0,
+   "seconds": 2.5,
+   "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "label": "examples:structural_argument:bce_is_not_needed",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_argument",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_argument\\bce_is_not_needed.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 2.3,
+   "output_sha256": "7a2f280ea8e3b86e32c8d38e4e4b92660a36ac86261e0ee113a99558d3eb30f0",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:structural_argument:bef_claimed_exposed",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_argument",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_argument\\bef_claimed_exposed.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 2.0,
+   "output_sha256": "38c60e6b8e045dba917acfe64eaba2d0dc77bcf8763958355d367aee75e2bf1c",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:structural_argument:corner_claimed_never_exposed",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_argument",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_argument\\corner_claimed_never_exposed.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 1.8,
+   "output_sha256": "0976d0afc3ec38281a4c201d94373c717f4edca46f3d0e05220524f2397f65d6",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:structural_argument:eb_row_removed",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_argument",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_argument\\eb_row_removed.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 2.5,
+   "output_sha256": "72831d27ca1e5657e9c864e01c944a25a1f6846779600622d5989678b8104435",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:structural_argument:every_deep_move_claimed_conceding",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_argument",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_argument\\every_deep_move_claimed_conceding.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 2.8,
+   "output_sha256": "d4224e385a72c9a1cbb71e75b317e7cfa5ec16994dd81baa5160857a53dbe89a",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:structural_argument:every_row_is_needed",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_argument",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_argument\\every_row_is_needed.lean"
+   ],
+   "exit_code": 0,
+   "seconds": 3.6,
+   "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "label": "examples:structural_argument:exactly_four_shapes_are_missed",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_argument",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_argument\\exactly_four_shapes_are_missed.lean"
+   ],
+   "exit_code": 0,
+   "seconds": 3.9,
+   "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "label": "examples:structural_argument:long_loss_claimed_without_xstar",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_argument",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_argument\\long_loss_claimed_without_xstar.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 6.8,
+   "output_sha256": "53a97f9a5a819494d3aa7c6778d00f8315f9cf88e365f1f7d2a615662606ef9c",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:structural_argument:np_evidence_without_the_six",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_argument",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_argument\\np_evidence_without_the_six.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 2.3,
+   "output_sha256": "a57f9f08b794ebd314d4f709d6795fb7e7d880746da3c348eb4bc04064042415",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:structural_argument:np_row_removed",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_argument",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_argument\\np_row_removed.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 2.4,
+   "output_sha256": "e482a7fd7c09ff045ad783738e9c729219e9f007a43ffd61f2a06f5b48abfc57",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:structural_argument:nx_row_removed",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_argument",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_argument\\nx_row_removed.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 2.0,
+   "output_sha256": "730475fc27774753d7be1f430377399fc297705db3a1ecc3584c73d97d2fa4c5",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:structural_argument:only_de_pushes_stay_on_board",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_argument",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_argument\\only_de_pushes_stay_on_board.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 3.1,
+   "output_sha256": "e07d267f11adc31c9d92be0fd5ab3d4ea8363515dc3a4f5211188daaac86cd7c",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:structural_argument:qp_row_removed",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_argument",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_argument\\qp_row_removed.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 2.2,
+   "output_sha256": "aa46c875f46a712b8b6f7afa7426e33a98e7b4e29c8503710016290e3b56febd",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:structural_argument:qstar_claimed_fast",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_argument",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_argument\\qstar_claimed_fast.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 3.6,
+   "output_sha256": "831d55a49110fa541462d9439612b08a4ad5e935a8d046f80e2d15e753b56ab7",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:structural_argument:same_statements_as_the_scanning_proofs",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_argument",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_argument\\same_statements_as_the_scanning_proofs.lean"
+   ],
+   "exit_code": 0,
+   "seconds": 2.0,
+   "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "label": "examples:structural_argument:sd_row_removed",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_argument",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_argument\\sd_row_removed.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 3.5,
+   "output_sha256": "95e51dcba4264dc15f3c0c1717e1ed7c91f7acb36cd31d1d81bae27d810f4d68",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:structural_argument:shallow_claimed_within_five",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_argument",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_argument\\shallow_claimed_within_five.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 3.7,
+   "output_sha256": "f4203bdf52cef23e9259a8cbfd6fb20ea771162717b5bcf9af70e90a907bed72",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:structural_argument:sq0_claimed_within_five",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_argument",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_argument\\sq0_claimed_within_five.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 3.0,
+   "output_sha256": "19ebda9162246e7fad5a405c597427e314495bf168011ca4f9926b619ba97c1b",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:structural_argument:the_chapter_rows_are_the_reversal",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_argument",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_argument\\the_chapter_rows_are_the_reversal.lean"
+   ],
+   "exit_code": 0,
+   "seconds": 2.1,
+   "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "label": "examples:structural_argument:the_prose_list_is_complete",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_argument",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_argument\\the_prose_list_is_complete.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 3.1,
+   "output_sha256": "d4860e37f3c866ef259e971c090ee850ae65d2d91154dd009dc2962163e25543",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:structural_argument:the_sideways_pair_is_a_real_move",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_argument",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_argument\\the_sideways_pair_is_a_real_move.lean"
+   ],
+   "exit_code": 0,
+   "seconds": 2.4,
+   "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "label": "examples:structural_argument:xstar_claimed_fast",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_argument",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_argument\\xstar_claimed_fast.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 5.7,
+   "output_sha256": "4aba3e2417f89c7693ab01b93fbe25ddf8cd346d32c8cf9c4b4cf82e2cd35ba9",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:structural_chapter:budget_bounds_the_distance_table",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_chapter",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_chapter\\budget_bounds_the_distance_table.lean"
+   ],
+   "exit_code": 0,
+   "seconds": 2.2,
+   "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "label": "examples:structural_chapter:chapter_agrees_with_the_claims",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_chapter",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_chapter\\chapter_agrees_with_the_claims.lean"
+   ],
+   "exit_code": 0,
+   "seconds": 2.2,
+   "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "label": "examples:structural_chapter:excluded_shape_bdf_claimed_slow",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_chapter",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_chapter\\excluded_shape_bdf_claimed_slow.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 2.8,
+   "output_sha256": "12f9a421922edb65ae6d8849053d565fb1d369bb8529170c3cc1d5c3ec53536c",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:structural_chapter:long_loss_budget_lowered",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_chapter",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_chapter\\long_loss_budget_lowered.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 2.6,
+   "output_sha256": "d20c75a61cf25324f7b984fe5a5c94dc53d80e60359348c818568883796f129c",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:structural_chapter:named_costs",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_chapter",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_chapter\\named_costs.lean"
+   ],
+   "exit_code": 0,
+   "seconds": 4.6,
+   "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "label": "examples:structural_chapter:qstar_claimed_fast",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_chapter",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_chapter\\qstar_claimed_fast.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 4.4,
+   "output_sha256": "ee644adf11333f5044ecc632e635fe4658c059dea33dc635263cb790cac607a8",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:structural_chapter:row_removed",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_chapter",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_chapter\\row_removed.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 3.4,
+   "output_sha256": "3c14a69c2452a7ec724cf680eba5ff1438871e088acf73bf5c8ec452fc93b6d1",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:structural_chapter:unlisted_entry_claimed",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_chapter",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_chapter\\unlisted_entry_claimed.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 2.9,
+   "output_sha256": "69c06c836484bd30d00dceb5beb602681a36c0e2afab226f093ff6dc861ed808",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:structural_chapter:xstar_budget_lowered",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_chapter",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_chapter\\xstar_budget_lowered.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 2.9,
+   "output_sha256": "5db9ef9db3e064c3926cf5c9343251ca35c0cdb9d95455706f0304125367796d",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:structural_chapter:xstar_claimed_fast",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_chapter",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_chapter\\xstar_claimed_fast.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 7.4,
+   "output_sha256": "53a58fc1b24efbd6f751970c35095b455b8de17192500f79bed345ad9ee29919",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:structural_classes:a_draw_claimed_c1",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_classes",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_classes\\a_draw_claimed_c1.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 26.1,
+   "output_sha256": "3714751ef72083d1bfe9e140d81ec54c4f25e31785ab5b42fe505730c31dfd5c",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:structural_classes:a_k_copy_claimed_held",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_classes",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_classes\\a_k_copy_claimed_held.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 40.0,
+   "output_sha256": "f271344fcd459e09b99f6e8914815630135ece5b8bd5ac66d88af5d86997d8ca",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:structural_classes:aci_claimed_four_images",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_classes",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_classes\\aci_claimed_four_images.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 2.6,
+   "output_sha256": "b4e85af58dc7e44817990340279dcc302eb731e37abd04970c133e2ba8fa3ed4",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:structural_classes:bx1_bx5_claimed_ordinary",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_classes",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_classes\\bx1_bx5_claimed_ordinary.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 8.0,
+   "output_sha256": "62dd96707bfc6069b5dbc93c418a04389adbcc7992e6013512c0d77d8ce0cc75",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:structural_classes:bx7_claimed_a_win",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_classes",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_classes\\bx7_claimed_a_win.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 3.0,
+   "output_sha256": "5e38af4d0343b9c47dee37b40809c581af62c9fa1be6f41a308ca844daecedaf",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:structural_classes:bx_tactic_without_the_q_entry",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_classes",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_classes\\bx_tactic_without_the_q_entry.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 7.2,
+   "output_sha256": "d63b62bc560d12d617de4eb369ca78f0993f555f10d135ae20a97dd0f96896be",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:structural_classes:bypass_claimed_within_eight",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_classes",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_classes\\bypass_claimed_within_eight.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 6.2,
+   "output_sha256": "22d18ead4c66b679c5cc57b43efc123248381bd5e6f7d561d73bb558eee34358",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:structural_classes:candidate_claimed_a_loss",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_classes",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_classes\\candidate_claimed_a_loss.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 2.5,
+   "output_sha256": "b150c253a1c061d4daeeaa9352295f84c04de9bf311a5f8000ba040b3e0ac8d9",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:structural_classes:candidate_claimed_a_win",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_classes",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_classes\\candidate_claimed_a_win.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 3.1,
+   "output_sha256": "63b0918d42d0f248b9dab56fab35cfe96c1dc208a8ccefd6c742b1aaf292f859",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:structural_classes:candidates_without_bx7",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_classes",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_classes\\candidates_without_bx7.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 13.9,
+   "output_sha256": "cfe9033848b7f1ab15cf9f749fe073a01ab0df40bb49f36e4b0b462b2a8de596",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:structural_classes:candidates_without_c1",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_classes",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_classes\\candidates_without_c1.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 3.2,
+   "output_sha256": "9ddf5d4846e902e2c9e015cc3b0f7a37e0c51519cdef37b0c785d97f67006e2a",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:structural_classes:candidates_without_one_of_the_nine",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_classes",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_classes\\candidates_without_one_of_the_nine.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 7.4,
+   "output_sha256": "b1ef58c6da27547624e3fac415a6c7e338bcdf620b3849b2c9fee7c17f5e9996",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:structural_classes:candidates_without_the_nine",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_classes",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_classes\\candidates_without_the_nine.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 6.7,
+   "output_sha256": "18c79056e3e5250d1e0e73d4e97efe07ee50fef83c2e652da3c89e604f79e30b",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:structural_classes:cells_without_ss7",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_classes",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_classes\\cells_without_ss7.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 2.6,
+   "output_sha256": "362d8e3332c776ce7852a7aef63a40730ba473a30420d71baede92ab5b8ce602",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:structural_classes:cover_without_q_entry",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_classes",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_classes\\cover_without_q_entry.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 80.4,
+   "output_sha256": "fc642e21aff6c7268656591ea2d1338e3ffa22cf778e054e3168262a9eb5a287",
+   "expected_diagnostic": "(kernel) application type mismatch\n  id (eq.refl true)"
+  },
+  {
+   "label": "examples:structural_classes:cover_without_refuge",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_classes",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_classes\\cover_without_refuge.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 51.0,
+   "output_sha256": "c5521608c9a1856d97754dc13109d96d21d68698a672c6deaecf4e77ef000e4d",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:structural_classes:deep_losses_claimed_concessions",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_classes",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_classes\\deep_losses_claimed_concessions.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 3.4,
+   "output_sha256": "b74ca8d01a36eaada346fff11b258930a2a2c377f683fa47a40445418c37c645",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:structural_classes:deep_win_claimed_a_loss",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_classes",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_classes\\deep_win_claimed_a_loss.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 3.3,
+   "output_sha256": "1550c0f32db9b5ee2c6f91ddeb86c3a9d9e75c2353230f195171065a4c5aa556",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:structural_classes:deep_win_claimed_ordinary",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_classes",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_classes\\deep_win_claimed_ordinary.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 3.9,
+   "output_sha256": "0074d1c8e4d517b6f688f940be518c20098fd8dcd94769e38d91e8aa810f5c8a",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:structural_classes:dn_s_without_row_seven",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_classes",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_classes\\dn_s_without_row_seven.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 3.2,
+   "output_sha256": "abf5350e00bf311b4979ee1cc50b071fdef1b13b99bfbe68771d1e946d0b38ef",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:structural_classes:doubles_without_si6",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_classes",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_classes\\doubles_without_si6.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 2.6,
+   "output_sha256": "6c5c829868ec25b900e8e91de671531852d349f3989e4cc60f31c29478ea3771",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:structural_classes:draw_claimed_r_source",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_classes",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_classes\\draw_claimed_r_source.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 2.3,
+   "output_sha256": "923b2b1ca4fe78990fe0f1946d778b771b7c7876426804e95bfebe8ec5e04e31",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:structural_classes:drawn_e_claimed_decided",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_classes",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_classes\\drawn_e_claimed_decided.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 7.7,
+   "output_sha256": "36ffc3f3a9273ac2ee34e17317b9e8e6be013b73e39dee82b4ba990848325acd",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:structural_classes:drawn_n_claimed_decided",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_classes",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_classes\\drawn_n_claimed_decided.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 5.4,
+   "output_sha256": "2663319085348a880cf235ba125f245f0b30017b3fd5477070ed0a69da429786",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:structural_classes:drawn_s_claimed_decided",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_classes",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_classes\\drawn_s_claimed_decided.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 3.9,
+   "output_sha256": "2ac44ec0c0f59d3b665158a9788add557bf6f1dd9c382309794727c8a485b8d7",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:structural_classes:draws_held_for_black_only",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_classes",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_classes\\draws_held_for_black_only.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 8.7,
+   "output_sha256": "adf20f9828a63a6a4736ab06d92d372320a2433082786038b5f5328388aa4e0c",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:structural_classes:e_entry_r_alone",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_classes",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_classes\\e_entry_r_alone.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 17.8,
+   "output_sha256": "20f2d7eada4c3c3dcd028e2cba9c9de67212c4f5afdddc151be90321e763d86f",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:structural_classes:e_entry_r_without_c",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_classes",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_classes\\e_entry_r_without_c.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 18.9,
+   "output_sha256": "f4d2017f411d6c49328c988ed8f78fab6900af2423d63305518d0ae001369619",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:structural_classes:e_entry_without_r",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_classes",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_classes\\e_entry_without_r.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 3.9,
+   "output_sha256": "6f3fcdaa5670e5402ad3c8d987867c4f611ace356ddbd7b067309b426e6993e6",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:structural_classes:e_waiting_moves_only",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_classes",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_classes\\e_waiting_moves_only.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 2.7,
+   "output_sha256": "5585ded7184265bc227eb4bcf3117b6b1c869e17e911c7c12a00b181e046aeea",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:structural_classes:eb_row_removed",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_classes",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_classes\\eb_row_removed.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 3.2,
+   "output_sha256": "3e7a441c7ff77f78776e9bdbfb75fec75913e24b3a941c4aedccec655156b593",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:structural_classes:ed1_without_its_exceptions",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_classes",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_classes\\ed1_without_its_exceptions.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 3.2,
+   "output_sha256": "0b47b9bca43109bc21fa0184f83d678494d89cfc2a66a6750fad15879ec577c6",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:structural_classes:ed8_without_its_middle_branch",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_classes",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_classes\\ed8_without_its_middle_branch.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 3.1,
+   "output_sha256": "a71af77e45ea7770e498af63e07525ad8e86c221e0c735b4b1ae83613f5322db",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:structural_classes:ef_without_d",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_classes",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_classes\\ef_without_d.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 2.5,
+   "output_sha256": "6dfe3aadce12bb39ea95bd5a2020413cf2bcf0df6b8802fb6e8bfb62a2deb0d7",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:structural_classes:ef_without_the_exit",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_classes",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_classes\\ef_without_the_exit.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 2.7,
+   "output_sha256": "785d5440fd4d5426763cf4cb59fbd040dc123e3597054ffeeff848c91e353c4d",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:structural_classes:escapes_without_r",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_classes",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_classes\\escapes_without_r.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 3.2,
+   "output_sha256": "345506829687544470bc305b4499a8e0a65b6c27ce4fbf293efe83442feb49f5",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:structural_classes:f60_five_predecessors",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_classes",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_classes\\f60_five_predecessors.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 3.7,
+   "output_sha256": "a37b7834304dd1836c2dc93e9978378e9c720b0640f82bd1d6818585669a5855",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:structural_classes:inventory_cell_changed",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_classes",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_classes\\inventory_cell_changed.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 4.5,
+   "output_sha256": "4fc8e62eee86fa87818f7d9bc432c3f9e2e825122aa3384454b6a710ad693425",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:structural_classes:inventory_two_witnesses_claimed_exact",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_classes",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_classes\\inventory_two_witnesses_claimed_exact.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 4.7,
+   "output_sha256": "6372caed17de3e904b3d28d938026ac81377f2771757cfe5bd76935e6534d9b0",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:structural_classes:loss_claimed_held",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_classes",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_classes\\loss_claimed_held.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 3.5,
+   "output_sha256": "93db1bf87e9112ad2014caabdf5f7db7af1eeb82ca37593a6ad58577996b6bba",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:structural_classes:n_claimed_to_arrive_only_in_b",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_classes",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_classes\\n_claimed_to_arrive_only_in_b.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 2.6,
+   "output_sha256": "3809299610a443ba0d3a77c441abc8615ade06465510c0d62ea6e62cc7d615d6",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:structural_classes:np_row_removed",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_classes",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_classes\\np_row_removed.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 3.1,
+   "output_sha256": "158a88c7395f4c3761292d6285ac0e161a6f01d2a030e7a5199b1705bdb19f0d",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:structural_classes:nx_long_form_removed",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_classes",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_classes\\nx_long_form_removed.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 2.8,
+   "output_sha256": "7c4a6ff0e9ef9acd7a03fbe4d9689b632655beb32892ca68078e1557be99cdc2",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:structural_classes:outer_triples_without_one",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_classes",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_classes\\outer_triples_without_one.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 5.1,
+   "output_sha256": "1ef78438bb5b8ea3ba2f678bd89834cd47d575381b7bce9b20c02280a6d4fd07",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:structural_classes:push_normal_form_with_a_only",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_classes",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_classes\\push_normal_form_with_a_only.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 2.4,
+   "output_sha256": "bd43d8ab4d1e14de9356b149ef46dc5dbcd635ca95312badd587fc454ee08786",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:structural_classes:r_exit_claimed_lost",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_classes",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_classes\\r_exit_claimed_lost.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 7.1,
+   "output_sha256": "9f9a77f6e00d0c30840dd4aa1b4be4c659cc1cb2fcc6591c3a298307102cc1db",
+   "expected_diagnostic": "(kernel) application type mismatch\n  id (eq.refl true)"
+  },
+  {
+   "label": "examples:structural_classes:r_protecting_gray_only",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_classes",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_classes\\r_protecting_gray_only.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 19.9,
+   "output_sha256": "4afd411c5ad6851cb02decb9ed6e9755e2072d400e7faecede987840f6a87872",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:structural_classes:r_source_win_claimed_held",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_classes",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_classes\\r_source_win_claimed_held.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 4.6,
+   "output_sha256": "4ea4fa895f8b39b0cf2851ae51efec39093833225cd1a193bb40db72ed9da1dd",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:structural_classes:r_without_c",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_classes",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_classes\\r_without_c.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 39.5,
+   "output_sha256": "1e33fc053baace2f378244883b2b62914de61c9e627ccbdbdbca8d702fc577d7",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:structural_classes:round_not_needed_for_the_mover",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_classes",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_classes\\round_not_needed_for_the_mover.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 2.3,
+   "output_sha256": "b109614a5156fbe9c4b1879934115c267d3a90d9ed02b20f06f3fa78a2c78528",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:structural_classes:round_not_needed_for_the_replies",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_classes",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_classes\\round_not_needed_for_the_replies.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 2.7,
+   "output_sha256": "4f8e585128e682728c26c22aa586af3400332ff33d55b2f73c9ef4d796cd92a8",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:structural_classes:s_current_double_threat_kept",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_classes",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_classes\\s_current_double_threat_kept.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 3.0,
+   "output_sha256": "bb2d60d3df4273736c57c8c60121242bf7651097b6d2cdd0957f6923bedd8145",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:structural_classes:s_current_one_ply",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_classes",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_classes\\s_current_one_ply.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 7.2,
+   "output_sha256": "4a26770bcd090716af11be436085fa16c0f578d8ebaa52cfc6cbe6c74fd1b376",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:structural_classes:s_current_r_for_black_only",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_classes",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_classes\\s_current_r_for_black_only.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 3.9,
+   "output_sha256": "570ebd592efe73446cc3c67c8c6dcaf27f4ba00751e7ffde700fc480a56c4525",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:structural_classes:s_current_without_deep",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_classes",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_classes\\s_current_without_deep.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 33.9,
+   "output_sha256": "cfa8628dd07e1df5242b5288462494e3323ee245317711961360a461df92cb0a",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:structural_classes:s_current_without_r",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_classes",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_classes\\s_current_without_r.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 6.2,
+   "output_sha256": "137ab1ba8a70aea16118ea042355a93b9c32c117242bdea53e6320a923093cb4",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:structural_classes:s_kept_r_alone",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_classes",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_classes\\s_kept_r_alone.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 52.9,
+   "output_sha256": "99919ac4c9c4da7c76dfe3df8f064270c07dae88ac810025752b392ccab33952",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:structural_classes:s_kept_without_r",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_classes",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_classes\\s_kept_without_r.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 6.0,
+   "output_sha256": "455b077c7210485594105dce23ce78e12454a99ab550c35c57633692659386c6",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:structural_classes:s_one_ply",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_classes",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_classes\\s_one_ply.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 8.1,
+   "output_sha256": "444976a862b9f8f4e7d9989e81cb9f10683daa05b83ad3635fbe8bd29c8e26af",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:structural_classes:s_without_f70",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_classes",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_classes\\s_without_f70.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 34.4,
+   "output_sha256": "306e73dd88f56c23488f2f6bcf2e6ae231f7496f61f339d33102134dcaa20f12",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:structural_classes:s_without_q",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_classes",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_classes\\s_without_q.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 24.9,
+   "output_sha256": "ec119bc1648dff5c621a384ba208cd29d32978f1cde87a9ced068520cf01c732",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:structural_classes:same_statements_as_the_scanning_proofs",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_classes",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_classes\\same_statements_as_the_scanning_proofs.lean"
+   ],
+   "exit_code": 0,
+   "seconds": 2.4,
+   "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "label": "examples:structural_classes:seventeen_with_a_wrong_row",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_classes",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_classes\\seventeen_with_a_wrong_row.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 3.4,
+   "output_sha256": "e68f28b513ae9692641b7ead615f1a9b98fe1951be3a1fd10a7467c6430cb975",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:structural_classes:several_exits_claimed_lost",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_classes",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_classes\\several_exits_claimed_lost.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 7.2,
+   "output_sha256": "c8f38c00cf3509df754e7efc0d7bd3748f524287a4c5a3a19c685587ee0e94d5",
+   "expected_diagnostic": "(kernel) application type mismatch\n  id (eq.refl true)"
+  },
+  {
+   "label": "examples:structural_classes:several_exits_claimed_single",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_classes",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_classes\\several_exits_claimed_single.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 2.4,
+   "output_sha256": "8fded80d4b46e50533c4dc4f5814b581786d41836bf42f6b3f7801fdb1f48413",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:structural_classes:shallow_claimed_c0_or_c1",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_classes",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_classes\\shallow_claimed_c0_or_c1.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 5.1,
+   "output_sha256": "2a40e83ce4f880f1226c6b21d7be34018d2b107fd78cc391973c1bd4ee217564",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:structural_classes:shallow_claimed_within_six",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_classes",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_classes\\shallow_claimed_within_six.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 6.7,
+   "output_sha256": "1754470f90f8a2ffac289d20c8e27ff2b6be1a30bb297b4c63216e541707dd67",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:structural_classes:single_exit_other_move",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_classes",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_classes\\single_exit_other_move.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 2.8,
+   "output_sha256": "d50bf4c05df0cfdf7d48aa6c348e4853c63419f9d176b1f3414deccf7ae69f34",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:structural_classes:single_exits_claimed_r",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_classes",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_classes\\single_exits_claimed_r.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 38.2,
+   "output_sha256": "b25965731851e9b313187ea9aa3d2cfa19da2f350743b109459b673dc05fd2d3",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:structural_classes:split_triples_without_one",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_classes",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_classes\\split_triples_without_one.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 2.6,
+   "output_sha256": "b6a7b5359c4f63f249606463026bee68b407941ca5796d2b0bce3236822fbba0",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:structural_classes:ss4_claimed_in_r",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_classes",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_classes\\ss4_claimed_in_r.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 7.5,
+   "output_sha256": "b0abb02407d71d867778786f8deb880b9b5ba90aa543207960af04f08595a44e",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:structural_classes:ss6_claimed_robust",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_classes",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_classes\\ss6_claimed_robust.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 4.0,
+   "output_sha256": "a018111a66bf5812b5cd401f81208ebcef4755a886b66a566650ca511aa881b8",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:structural_classes:t1_claimed_an_n_win",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_classes",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_classes\\t1_claimed_an_n_win.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 3.6,
+   "output_sha256": "999f5a174ad801e8e497b3783379e5283b6859a784ef0c2a2251f3e091bf6a57",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:structural_classes:the_dn_s_rows",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_classes",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_classes\\the_dn_s_rows.lean"
+   ],
+   "exit_code": 0,
+   "seconds": 4.3,
+   "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "label": "examples:structural_classes:the_e_listing",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_classes",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_classes\\the_e_listing.lean"
+   ],
+   "exit_code": 0,
+   "seconds": 4.5,
+   "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "label": "examples:structural_classes:the_e_witnesses_are_held",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_classes",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_classes\\the_e_witnesses_are_held.lean"
+   ],
+   "exit_code": 0,
+   "seconds": 12.6,
+   "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "label": "examples:structural_classes:the_escape_counts",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_classes",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_classes\\the_escape_counts.lean"
+   ],
+   "exit_code": 0,
+   "seconds": 385.2,
+   "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "label": "examples:structural_classes:the_k_copies_lose_in_the_table",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_classes",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_classes\\the_k_copies_lose_in_the_table.lean"
+   ],
+   "exit_code": 0,
+   "seconds": 2.6,
+   "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "label": "examples:structural_classes:the_layers_agree_with_W_and_L",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_classes",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_classes\\the_layers_agree_with_W_and_L.lean"
+   ],
+   "exit_code": 0,
+   "seconds": 2.4,
+   "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "label": "examples:structural_classes:the_named_boards_land_in_their_layers",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_classes",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_classes\\the_named_boards_land_in_their_layers.lean"
+   ],
+   "exit_code": 0,
+   "seconds": 9.0,
+   "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "label": "examples:structural_classes:the_nine_are_draws_in_the_table",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_classes",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_classes\\the_nine_are_draws_in_the_table.lean"
+   ],
+   "exit_code": 0,
+   "seconds": 3.0,
+   "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "label": "examples:structural_classes:the_prose_tables",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_classes",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_classes\\the_prose_tables.lean"
+   ],
+   "exit_code": 0,
+   "seconds": 12.6,
+   "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "label": "examples:structural_classes:the_rest_tables",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_classes",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_classes\\the_rest_tables.lean"
+   ],
+   "exit_code": 0,
+   "seconds": 9.1,
+   "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "label": "examples:structural_classes:the_round",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_classes",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_classes\\the_round.lean"
+   ],
+   "exit_code": 0,
+   "seconds": 6.8,
+   "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "label": "examples:structural_classes:the_s_current_rows",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_classes",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_classes\\the_s_current_rows.lean"
+   ],
+   "exit_code": 0,
+   "seconds": 33.4,
+   "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "label": "examples:structural_classes:the_s_defense",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_classes",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_classes\\the_s_defense.lean"
+   ],
+   "exit_code": 0,
+   "seconds": 173.7,
+   "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "label": "examples:structural_classes:the_s_witnesses",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_classes",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_classes\\the_s_witnesses.lean"
+   ],
+   "exit_code": 0,
+   "seconds": 20.1,
+   "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "label": "examples:structural_classes:the_sixteen_candidates",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_classes",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_classes\\the_sixteen_candidates.lean"
+   ],
+   "exit_code": 0,
+   "seconds": 10.5,
+   "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "label": "examples:structural_classes:the_split_listing",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_classes",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_classes\\the_split_listing.lean"
+   ],
+   "exit_code": 0,
+   "seconds": 4.0,
+   "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "label": "examples:structural_classes:x_adi_claimed_s",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_classes",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_classes\\x_adi_claimed_s.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 2.2,
+   "output_sha256": "594df8997c22cd6bc02dc7ceaf16dff032e398e4e43aef2e95336f7b44cc604e",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:structural_classes:x_on_s_claimed_r",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_classes",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_classes\\x_on_s_claimed_r.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 2.9,
+   "output_sha256": "8301675cb304009daba761ec68af466a9444aee289f307b5277177d1fd52caf7",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:structural_classes:xstar_claimed_within_nine",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\structural_classes",
+    ".\\.review\\lean_v1_3_final2\\examples\\structural_classes\\xstar_claimed_within_nine.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 7.5,
+   "output_sha256": "da6829cf077397f8c50ed28a52e5585261b6d7b938abff04b0dd8e2376585604",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:upper_human:chapter_tables",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\upper_human",
+    ".\\.review\\lean_v1_3_final2\\examples\\upper_human\\chapter_tables.lean"
+   ],
+   "exit_code": 0,
+   "seconds": 202.2,
+   "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "label": "examples:upper_human:false:ace_fgj_within_nine",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\upper_human",
+    ".\\.review\\lean_v1_3_final2\\examples\\upper_human\\false_ace_fgj_within_nine.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 4.6,
+   "output_sha256": "5eee2cd03e6e8864f536366800cefe116ab943889f4deddd67a0a8eea9e3dd0b",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:upper_human:false:aeh_cfj_within_seven",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\upper_human",
+    ".\\.review\\lean_v1_3_final2\\examples\\upper_human\\false_aeh_cfj_within_seven.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 5.5,
+   "output_sha256": "b8a992981c0bbf03ed1d4414c186260f5e0a0040ae78985257438819834c219d",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:upper_human:false:bx1_within_eight",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\upper_human",
+    ".\\.review\\lean_v1_3_final2\\examples\\upper_human\\false_bx1_within_eight.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 4.3,
+   "output_sha256": "c3802671b7051312f5988a6e7f7e1e8556a8e8c99dee4f3ffbfbee453b2138f3",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:upper_human:false:bx2_within_six",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\upper_human",
+    ".\\.review\\lean_v1_3_final2\\examples\\upper_human\\false_bx2_within_six.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 4.3,
+   "output_sha256": "3580b514b768b526a6a3849786cb28f0ee786f14b91cb107ce3421411f4b1d85",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:upper_human:false:bypass_within_eight",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\upper_human",
+    ".\\.review\\lean_v1_3_final2\\examples\\upper_human\\false_bypass_within_eight.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 3.5,
+   "output_sha256": "235d93a501aa7397d12d62e3c1530247983ec4b9c38ff8f7f0216f5ec4126ea0",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:upper_human:false:eb_without_eb1",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\upper_human",
+    ".\\.review\\lean_v1_3_final2\\examples\\upper_human\\false_eb_without_eb1.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 3.8,
+   "output_sha256": "be4596f0b2b3306aa96e5bb15b4cc0faa7ec88d4e8fafd91ec8a65c1b9c64858",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:upper_human:false:hw_within_eight",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\upper_human",
+    ".\\.review\\lean_v1_3_final2\\examples\\upper_human\\false_hw_within_eight.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 6.8,
+   "output_sha256": "b175107d4f07a399e7f65625c41e0cf70ac6331c102dde5fc686bd783ed833be",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:upper_human:false:l_within_eleven",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\upper_human",
+    ".\\.review\\lean_v1_3_final2\\examples\\upper_human\\false_l_within_eleven.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 2.0,
+   "output_sha256": "71bb42c5ef60bc72fb25e676a15a859442a81753377b5d0a0b446d032f4b4262",
+   "expected_diagnostic": "type mismatch"
+  },
+  {
+   "label": "examples:upper_human:false:nx_without_t1",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\upper_human",
+    ".\\.review\\lean_v1_3_final2\\examples\\upper_human\\false_nx_without_t1.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 2.9,
+   "output_sha256": "4fbc8503cc0cd7853521cf0352dcd49855c1d4da7c72c63b45e2874128c22b5e",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:upper_human:false:nx_without_t2",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\upper_human",
+    ".\\.review\\lean_v1_3_final2\\examples\\upper_human\\false_nx_without_t2.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 2.9,
+   "output_sha256": "0a839ea3f63a2adf33e70b18bd22d5fa16d4abc963cbf29c2488a6e7f0c4d703",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:upper_human:false:q8_without_qstar",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\upper_human",
+    ".\\.review\\lean_v1_3_final2\\examples\\upper_human\\false_q8_without_qstar.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 4.9,
+   "output_sha256": "f3d799c2f9e4622d2071df286a51da834c4b33958b80cf197320dae718eb5a67",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:upper_human:false:qe_evidence_flipped",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\upper_human",
+    ".\\.review\\lean_v1_3_final2\\examples\\upper_human\\false_qe_evidence_flipped.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 3.0,
+   "output_sha256": "ad418a6ae114a49d6a11125f527064457214799c57a9a08796ac558124f42f60",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:upper_human:false:qstar_q_nine",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\upper_human",
+    ".\\.review\\lean_v1_3_final2\\examples\\upper_human\\false_qstar_q_nine.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 4.2,
+   "output_sha256": "7103019b746d1d13f2a828e31352f080b60259dbd2b257fba4665c68ed1b1c7b",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:upper_human:false:slow_without_adf",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\upper_human",
+    ".\\.review\\lean_v1_3_final2\\examples\\upper_human\\false_slow_without_adf.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 3.7,
+   "output_sha256": "2a8a00e991c3736f976d3a3241d490e15f3048de072781c9000a15661946a97f",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:upper_human:false:slow_without_afg",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\upper_human",
+    ".\\.review\\lean_v1_3_final2\\examples\\upper_human\\false_slow_without_afg.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 2.6,
+   "output_sha256": "5a46ee4b9ce88ec8dbe54fdde3a7f936264855bc527d11f723c117e4f7911af6",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:upper_human:false:slow_without_deg",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\upper_human",
+    ".\\.review\\lean_v1_3_final2\\examples\\upper_human\\false_slow_without_deg.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 2.7,
+   "output_sha256": "83697d46059617d1c88f8731cce88272d22a14264ab3100f5aa333e6aabe354d",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:upper_human:false:w_within_ten",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\upper_human",
+    ".\\.review\\lean_v1_3_final2\\examples\\upper_human\\false_w_within_ten.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 2.0,
+   "output_sha256": "444f3bdbc5d94fa143372bfd13d5b2d16ba2a84d413028757d652c277859b61e",
+   "expected_diagnostic": "type mismatch"
+  },
+  {
+   "label": "examples:upper_human:false:wq_without_qp1",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\upper_human",
+    ".\\.review\\lean_v1_3_final2\\examples\\upper_human\\false_wq_without_qp1.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 2.9,
+   "output_sha256": "4300ecce5b30f2e8518b1089d879ab552b2bebe12b3045ae08a1d63183a74f70",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:upper_human:false:wq_without_qp2",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\upper_human",
+    ".\\.review\\lean_v1_3_final2\\examples\\upper_human\\false_wq_without_qp2.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 2.9,
+   "output_sha256": "311c1f5d4b1db56e1cf84a4a6da6481932b442a07bae726b05ee189b2845f773",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:upper_human:negations",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\upper_human",
+    ".\\.review\\lean_v1_3_final2\\examples\\upper_human\\negations.lean"
+   ],
+   "exit_code": 0,
+   "seconds": 12.4,
+   "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "label": "examples:upper_human:old_maximum",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\upper_human",
+    ".\\.review\\lean_v1_3_final2\\examples\\upper_human\\old_maximum.lean"
+   ],
+   "exit_code": 0,
+   "seconds": 2.3,
+   "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "label": "examples:upper_human:old_tables",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\upper_human",
+    ".\\.review\\lean_v1_3_final2\\examples\\upper_human\\old_tables.lean"
+   ],
+   "exit_code": 0,
+   "seconds": 2.5,
+   "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "label": "examples:v2_library:false:maximum_eleven",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\v2_library",
+    ".\\.review\\lean_v1_3_final2\\examples\\v2_library\\false_maximum_eleven.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 2.5,
+   "output_sha256": "6bc8ddf6008b3dcaed4a62bf451b3ff2e3d67cea42161283ddb71a900062a726",
+   "expected_diagnostic": "type mismatch"
+  },
+  {
+   "label": "examples:v2_library:false:start_is_w",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\v2_library",
+    ".\\.review\\lean_v1_3_final2\\examples\\v2_library\\false_start_is_w.lean"
+   ],
+   "exit_code": 1,
+   "seconds": 61.4,
+   "output_sha256": "cbac6b7207b81631059c5be7754200d4d7d7c2a5fc980eaae2763c872902590c",
+   "expected_diagnostic": "proved that the proposition"
+  },
+  {
+   "label": "examples:v2_library:root_together",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true",
+    "--root=.\\.review\\lean_v1_3_final2\\examples\\v2_library",
+    ".\\.review\\lean_v1_3_final2\\examples\\v2_library\\root_together.lean"
+   ],
+   "exit_code": 0,
+   "seconds": 107.8,
+   "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "label": "strict-build",
+   "command": [
+    "lake",
+    "build"
+   ],
+   "exit_code": 0,
+   "seconds": 0.5,
+   "output_sha256": "0590913b29601f0f24b1973476421fbe823e8e847004fcf7d0afb6b74c86be48"
+  },
+  {
+   "label": "verify_appD",
+   "command": [
+    "python",
+    "-W",
+    "error",
+    "-OO",
+    "-X",
+    "utf8",
+    "-B",
+    ".\\verification\\appendix_d\\verify_appD.py"
+   ],
+   "exit_code": 0,
+   "seconds": 6.4,
+   "output_sha256": "2871fcb23e721f621d39540d04525f661810950339ffa2c0b5ee88969f99fd32"
+  },
+  {
+   "label": "verify_ledgers",
+   "command": [
+    "python",
+    "-W",
+    "error",
+    "-OO",
+    "-X",
+    "utf8",
+    "-B",
+    ".\\proofs_v2_en\\verify_ledgers.py"
+   ],
+   "exit_code": 0,
+   "seconds": 1.5,
+   "output_sha256": "09f79295d0f84213be5eae7da1327f1697ced6356dcbc0e7340b19636a4c5a35"
+  },
+  {
+   "label": "version",
+   "command": [
+    "lake",
+    "env",
+    "lean",
+    "--version"
+   ],
+   "exit_code": 0,
+   "seconds": 1.9,
+   "output_sha256": "cf9749f49a3b102ce1920c0af00c7bfac45ed75e63b4e66b487611ee5d9a7b3a"
+  }
+ ],
+ "stdlib_imports_trusted": true,
+ "replay_fresh": false,
+ "axiom_sets": {
+  "propext": 151,
+  "none": 195,
+  "Classical.choice, Quot.sound, propext": 3552,
+  "Quot.sound, propext": 132,
+  "Classical.choice, propext": 1,
+  "Classical.choice": 1
+ },
+ "dependency_reports": {
+  "r_brace_gates": {
+   "judged_by_the_unit": 334,
+   "added": 29
+  },
+  "r_start_entries": {
+   "judged_by_the_unit": 411,
+   "added": 51
+  },
+  "r_start_outer": {
+   "judged_by_the_unit": 412,
+   "added": 45
+  },
+  "lower_human": {
+   "judged_by_the_unit": 73,
+   "added": 15
+  },
+  "eb_defense": {
+   "judged_by_the_unit": 339,
+   "added": 43
+  },
+  "s_strong": {
+   "judged_by_the_unit": 870,
+   "added": 107
+  },
+  "upper_human": {
+   "judged_by_the_unit": 357,
+   "added": 38
+  }
+ },
+ "outside_allowed_modules": {
+  "WHOLE_MODULES": [],
+  "SOLUTION_MODULES": [],
+  "CLASSIFY_MODULES": [],
+  "UPPER_MODULES": []
+ },
+ "examples": {
+  "r_brace_gates": [
+   1,
+   8
+  ],
+  "r_start_entries": [
+   1,
+   9
+  ],
+  "r_start_outer": [
+   1,
+   9
+  ],
+  "lower_human": [
+   3,
+   16
+  ],
+  "eb_defense": [
+   4,
+   19
+  ],
+  "s_strong": [
+   5,
+   14
+  ],
+  "upper_human": [
+   4,
+   19
+  ],
+  "v2_library": [
+   1,
+   2
+  ],
+  "maximum_twelve": [
+   7,
+   15
+  ],
+  "structural_argument": [
+   5,
+   17
+  ],
+  "structural_chapter": [
+   3,
+   7
+  ],
+  "structural_classes": [
+   17,
+   75
+  ]
+ },
+ "replay": {
+  "target": "full",
+  "accounted": 127,
+  "replayed": 126,
+  "digests": {
+   "lean": "5b8771002a4bbb901360c7b1458c5fb0f11e07a706fafccb80f54c4abc3ec295",
+   "olean": "92d9f21e177677b866cdd41960a1b17336b42397616c39bc180bb002a2d7ac76"
+  },
+  "total_wall_seconds": 4846.753,
+  "record_sha256": "600fbdb3da66668ed972c1e2a22345a8f81a87ee9ffceda699a082c38b5b7251",
+  "made_by_this_run": false
+ },
+ "seconds": 1409
+}

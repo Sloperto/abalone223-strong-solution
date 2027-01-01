@@ -1,0 +1,179 @@
+{
+  "format": "abalone223-center-refinements-v1",
+  "upper": {
+    "N10": {
+      "state": "def/acj;B",
+      "bound": 3,
+      "move": "de→hi",
+      "replies": {
+        "a→b": {
+          "eject": "fi→cf"
+        },
+        "a→d": {
+          "eject": "fi→cf"
+        },
+        "a→e": {
+          "eject": "fi→cf"
+        },
+        "c→b": {
+          "eject": "hi→ij"
+        },
+        "c→g": {
+          "eject": "hi→ij"
+        },
+        "j→g": {
+          "eject": "fi→cf"
+        }
+      }
+    },
+    "N12": {
+      "state": "def/bcj;B",
+      "bound": 3,
+      "move": "de→hi",
+      "replies": {
+        "b→a": {
+          "eject": "fi→cf"
+        },
+        "b→e": {
+          "eject": "fi→cf"
+        },
+        "c→g": {
+          "eject": "hi→ij"
+        },
+        "bc→ab": {
+          "eject": "hi→ij"
+        },
+        "j→g": {
+          "eject": "fi→cf"
+        }
+      }
+    },
+    "N13": {
+      "state": "def/abh;B",
+      "bound": 5,
+      "move": "f→i",
+      "replies": {
+        "b→c": {
+          "eject": "ei→ae"
+        },
+        "b→f": {
+          "eject": "ei→ae"
+        },
+        "ab→bc": {
+          "reference": "A"
+        }
+      }
+    },
+    "N14": {
+      "state": "def/ach;B",
+      "bound": 5,
+      "move": "f→i",
+      "replies": {
+        "a→b": {
+          "reference": "A"
+        },
+        "c→b": {
+          "eject": "ei→ae"
+        },
+        "c→f": {
+          "eject": "ei→ae"
+        },
+        "c→g": {
+          "eject": "ei→ae"
+        }
+      }
+    },
+    "A": {
+      "state": "dei/bch;B",
+      "bound": 3,
+      "move": "de→ef",
+      "replies": {
+        "b→a": {
+          "eject": "ei→ae"
+        },
+        "c→g": {
+          "eject": "ef→fg"
+        },
+        "bc→ab": {
+          "eject": "ei→ae"
+        },
+        "h→d": {
+          "eject": "ef→de"
+        }
+      }
+    }
+  },
+  "lower_free": {
+    "def/abh;B": {
+      "e→i": "a→e",
+      "f→c": "b→f",
+      "f→g": "b→c",
+      "f→i": "ab→bc",
+      "f→j": "b→c",
+      "ef→fg": "a→e",
+      "ef→ij": "h→e",
+      "def→efg": "b→c"
+    },
+    "def/ach;B": {
+      "e→b": "a→e",
+      "e→i": "c→b",
+      "f→b": "h→i",
+      "f→g": "a→b",
+      "f→i": "a→b",
+      "f→j": "a→b",
+      "ef→fg": "a→b",
+      "ef→ij": "h→e",
+      "def→efg": "a→b"
+    }
+  },
+  "lower_center": {
+    "def/acj;B": {
+      "horizon": 3,
+      "moves": {
+        "d→h": {
+          "reply": "j→i",
+          "target_after_L": null
+        },
+        "def→efg": {
+          "reply": "c→b",
+          "target_after_L": null
+        }
+      }
+    },
+    "def/bcj;B": {
+      "horizon": 3,
+      "moves": {
+        "d→a": {
+          "reply": "bc→ab",
+          "target_after_L": null
+        },
+        "d→h": {
+          "reply": "b→a",
+          "target_after_L": null
+        },
+        "def→efg": {
+          "reply": "bc→ab",
+          "target_after_L": null
+        }
+      }
+    },
+    "def/abh;B": {
+      "horizon": 5,
+      "moves": {
+        "def→efg": {
+          "reply": "b→c",
+          "target_after_L": "def/acj;B"
+        }
+      }
+    },
+    "def/ach;B": {
+      "horizon": 5,
+      "moves": {
+        "def→efg": {
+          "reply": "c→b",
+          "target_after_L": "def/bcj;B"
+        }
+      }
+    }
+  }
+}

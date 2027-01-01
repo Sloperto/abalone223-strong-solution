@@ -1,0 +1,1378 @@
+{
+  "schema": "abalone223.local-nonloss-certificate.v1",
+  "scope": "Finite Black winning upper bounds and Black nonloss only; not an exact D proof or an independent rules implementation. Discovery uses solve; checker does not.",
+  "engine": "review_engine.py",
+  "symmetry_codes": {
+    "I": "(x,y)",
+    "L": "(2-x-y,y)",
+    "H": "(x+y-1,2-y)",
+    "R": "(1-x,2-y)"
+  },
+  "nonloss_root": "aei/bfj;B",
+  "predecessor_nonloss_representatives": [
+    "ade/bfi;B",
+    "ade/bfj;B",
+    "ade/cfi;B",
+    "adi/bfj;B",
+    "aeh/bfi;B",
+    "aeh/bfj;B",
+    "aei/bfj;B"
+  ],
+  "nonloss_nodes": [
+    {
+      "state": "abd/cfi;G",
+      "obligation": "all_gray_moves",
+      "edges": [
+        {
+          "move": "cf→gj",
+          "after": "abd/gij;B",
+          "target": "abd/gij;B",
+          "symmetry": "I"
+        },
+        {
+          "move": "c→g",
+          "after": "abd/fgi;B",
+          "target": "abd/fgi;B",
+          "symmetry": "I"
+        },
+        {
+          "move": "fi→eh",
+          "after": "abd/ceh;B",
+          "target": "abd/ceh;B",
+          "symmetry": "I"
+        },
+        {
+          "move": "fi→gj",
+          "after": "abd/cgj;B",
+          "target": "abd/cgj;B",
+          "symmetry": "I"
+        },
+        {
+          "move": "f→e",
+          "after": "abd/cei;B",
+          "target": "abd/cei;B",
+          "symmetry": "I"
+        },
+        {
+          "move": "f→g",
+          "after": "abd/cgi;B",
+          "target": "abd/cgi;B",
+          "symmetry": "I"
+        },
+        {
+          "move": "f→j",
+          "after": "abd/cij;B",
+          "target": "abd/cij;B",
+          "symmetry": "I"
+        },
+        {
+          "move": "i→e",
+          "after": "abd/cef;B",
+          "target": "abd/cef;B",
+          "symmetry": "I"
+        },
+        {
+          "move": "i→h",
+          "after": "abd/cfh;B",
+          "target": "abd/cfh;B",
+          "symmetry": "I"
+        },
+        {
+          "move": "i→j",
+          "after": "abd/cfj;B",
+          "target": "abd/cfj;B",
+          "symmetry": "I"
+        }
+      ]
+    },
+    {
+      "state": "abd/fgi;B",
+      "obligation": "one_black_choice",
+      "edges": [
+        {
+          "move": "a→e",
+          "after": "bde/fgi;G",
+          "target": "bde/fgi;G",
+          "symmetry": "I"
+        }
+      ]
+    },
+    {
+      "state": "ade/bfg;B",
+      "obligation": "one_black_choice",
+      "edges": [
+        {
+          "move": "ae→ei",
+          "after": "dei/bfg;G",
+          "target": "bde/fgi;G",
+          "symmetry": "H"
+        }
+      ]
+    },
+    {
+      "state": "ade/fgj;G",
+      "obligation": "all_gray_moves",
+      "edges": [
+        {
+          "move": "fg→bc",
+          "after": "ade/bcj;B",
+          "target": "ade/bcj;B",
+          "symmetry": "I"
+        },
+        {
+          "move": "fj→bf",
+          "after": "ade/bfg;B",
+          "target": "ade/bfg;B",
+          "symmetry": "I"
+        },
+        {
+          "move": "f→b",
+          "after": "ade/bgj;B",
+          "target": "ade/bgj;B",
+          "symmetry": "I"
+        },
+        {
+          "move": "f→c",
+          "after": "ade/cgj;B",
+          "target": "ade/cgj;B",
+          "symmetry": "I"
+        },
+        {
+          "move": "f→i",
+          "after": "ade/gij;B",
+          "target": "ade/gij;B",
+          "symmetry": "I"
+        },
+        {
+          "move": "g→c",
+          "after": "ade/cfj;B",
+          "target": "ade/cfj;B",
+          "symmetry": "I"
+        },
+        {
+          "move": "j→i",
+          "after": "ade/fgi;B",
+          "target": "ade/fgi;B",
+          "symmetry": "I"
+        }
+      ]
+    },
+    {
+      "state": "aei/bfj;B",
+      "obligation": "one_black_choice",
+      "edges": [
+        {
+          "move": "ae→dh",
+          "after": "dhi/bfj;G",
+          "target": "abd/cfi;G",
+          "symmetry": "H"
+        }
+      ]
+    },
+    {
+      "state": "bde/fgi;G",
+      "obligation": "all_gray_moves",
+      "edges": [
+        {
+          "move": "fi→cf",
+          "after": "bde/cfg;B",
+          "target": "bde/cfg;B",
+          "symmetry": "I"
+        },
+        {
+          "move": "f→c",
+          "after": "bde/cgi;B",
+          "target": "bde/cgi;B",
+          "symmetry": "I"
+        },
+        {
+          "move": "f→j",
+          "after": "bde/gij;B",
+          "target": "bde/gij;B",
+          "symmetry": "I"
+        },
+        {
+          "move": "g→c",
+          "after": "bde/cfi;B",
+          "target": "bde/cfi;B",
+          "symmetry": "I"
+        },
+        {
+          "move": "g→j",
+          "after": "bde/fij;B",
+          "target": "bde/fij;B",
+          "symmetry": "I"
+        },
+        {
+          "move": "i→h",
+          "after": "bde/fgh;B",
+          "target": "bde/fgh;B",
+          "symmetry": "I"
+        },
+        {
+          "move": "i→j",
+          "after": "bde/fgj;B",
+          "target": "bde/fgj;B",
+          "symmetry": "I"
+        }
+      ]
+    },
+    {
+      "state": "bde/fgj;B",
+      "obligation": "one_black_choice",
+      "edges": [
+        {
+          "move": "b→a",
+          "after": "ade/fgj;G",
+          "target": "ade/fgj;G",
+          "symmetry": "I"
+        }
+      ]
+    }
+  ],
+  "winning_roots": [
+    "abd/cef;B",
+    "abd/ceh;B",
+    "abd/cei;B",
+    "abd/cfh;B",
+    "abd/cfj;B",
+    "abd/cgi;B",
+    "abd/cgj;B",
+    "abd/cij;B",
+    "abd/gij;B",
+    "ade/bcj;B",
+    "ade/bfi;B",
+    "ade/bfj;B",
+    "ade/bgj;B",
+    "ade/cfi;B",
+    "ade/cfj;B",
+    "ade/cgj;B",
+    "ade/fgi;B",
+    "ade/gij;B",
+    "adi/bfj;B",
+    "aeh/bfi;B",
+    "aeh/bfj;B",
+    "bde/cfg;B",
+    "bde/cfi;B",
+    "bde/cgi;B",
+    "bde/fgh;B",
+    "bde/fij;B",
+    "bde/gij;B"
+  ],
+  "winning_nodes": [
+    {
+      "state": "abd/cef;B",
+      "rank_upper_bound": 1,
+      "obligation": "one_black_choice",
+      "edges": [
+        {
+          "move": "ab→bc",
+          "after": "bcd/ef;G",
+          "ejected": "c",
+          "terminal": "black_wins"
+        }
+      ]
+    },
+    {
+      "state": "abd/ceh;B",
+      "rank_upper_bound": 1,
+      "obligation": "one_black_choice",
+      "edges": [
+        {
+          "move": "ab→bc",
+          "after": "bcd/eh;G",
+          "ejected": "c",
+          "terminal": "black_wins"
+        }
+      ]
+    },
+    {
+      "state": "abd/cei;B",
+      "rank_upper_bound": 1,
+      "obligation": "one_black_choice",
+      "edges": [
+        {
+          "move": "ab→bc",
+          "after": "bcd/ei;G",
+          "ejected": "c",
+          "terminal": "black_wins"
+        }
+      ]
+    },
+    {
+      "state": "abd/cfh;B",
+      "rank_upper_bound": 1,
+      "obligation": "one_black_choice",
+      "edges": [
+        {
+          "move": "ab→bc",
+          "after": "bcd/fh;G",
+          "ejected": "c",
+          "terminal": "black_wins"
+        }
+      ]
+    },
+    {
+      "state": "abd/cfj;B",
+      "rank_upper_bound": 1,
+      "obligation": "one_black_choice",
+      "edges": [
+        {
+          "move": "ab→bc",
+          "after": "bcd/fj;G",
+          "ejected": "c",
+          "terminal": "black_wins"
+        }
+      ]
+    },
+    {
+      "state": "abd/cgi;B",
+      "rank_upper_bound": 1,
+      "obligation": "one_black_choice",
+      "edges": [
+        {
+          "move": "ab→bc",
+          "after": "bcd/gi;G",
+          "ejected": "c",
+          "terminal": "black_wins"
+        }
+      ]
+    },
+    {
+      "state": "abd/cgj;B",
+      "rank_upper_bound": 1,
+      "obligation": "one_black_choice",
+      "edges": [
+        {
+          "move": "ab→bc",
+          "after": "bcd/gj;G",
+          "ejected": "c",
+          "terminal": "black_wins"
+        }
+      ]
+    },
+    {
+      "state": "abd/cij;B",
+      "rank_upper_bound": 1,
+      "obligation": "one_black_choice",
+      "edges": [
+        {
+          "move": "ab→bc",
+          "after": "bcd/ij;G",
+          "ejected": "c",
+          "terminal": "black_wins"
+        }
+      ]
+    },
+    {
+      "state": "abe/cfh;B",
+      "rank_upper_bound": 1,
+      "obligation": "one_black_choice",
+      "edges": [
+        {
+          "move": "ab→bc",
+          "after": "bce/fh;G",
+          "ejected": "c",
+          "terminal": "black_wins"
+        }
+      ]
+    },
+    {
+      "state": "abe/cfj;B",
+      "rank_upper_bound": 1,
+      "obligation": "one_black_choice",
+      "edges": [
+        {
+          "move": "ab→bc",
+          "after": "bce/fj;G",
+          "ejected": "c",
+          "terminal": "black_wins"
+        }
+      ]
+    },
+    {
+      "state": "abe/cgi;B",
+      "rank_upper_bound": 1,
+      "obligation": "one_black_choice",
+      "edges": [
+        {
+          "move": "ab→bc",
+          "after": "bce/gi;G",
+          "ejected": "c",
+          "terminal": "black_wins"
+        }
+      ]
+    },
+    {
+      "state": "abe/cgj;B",
+      "rank_upper_bound": 1,
+      "obligation": "one_black_choice",
+      "edges": [
+        {
+          "move": "ab→bc",
+          "after": "bce/gj;G",
+          "ejected": "c",
+          "terminal": "black_wins"
+        }
+      ]
+    },
+    {
+      "state": "abe/cij;B",
+      "rank_upper_bound": 1,
+      "obligation": "one_black_choice",
+      "edges": [
+        {
+          "move": "ab→bc",
+          "after": "bce/ij;G",
+          "ejected": "c",
+          "terminal": "black_wins"
+        }
+      ]
+    },
+    {
+      "state": "abe/fgi;B",
+      "rank_upper_bound": 1,
+      "obligation": "one_black_choice",
+      "edges": [
+        {
+          "move": "ae→ei",
+          "after": "bei/fg;G",
+          "ejected": "i",
+          "terminal": "black_wins"
+        }
+      ]
+    },
+    {
+      "state": "abe/gij;B",
+      "rank_upper_bound": 1,
+      "obligation": "one_black_choice",
+      "edges": [
+        {
+          "move": "ae→ei",
+          "after": "bei/gj;G",
+          "ejected": "i",
+          "terminal": "black_wins"
+        }
+      ]
+    },
+    {
+      "state": "abf/cej;B",
+      "rank_upper_bound": 1,
+      "obligation": "one_black_choice",
+      "edges": [
+        {
+          "move": "ab→bc",
+          "after": "bcf/ej;G",
+          "ejected": "c",
+          "terminal": "black_wins"
+        }
+      ]
+    },
+    {
+      "state": "abf/cgi;B",
+      "rank_upper_bound": 1,
+      "obligation": "one_black_choice",
+      "edges": [
+        {
+          "move": "ab→bc",
+          "after": "bcf/gi;G",
+          "ejected": "c",
+          "terminal": "black_wins"
+        }
+      ]
+    },
+    {
+      "state": "abf/chi;B",
+      "rank_upper_bound": 1,
+      "obligation": "one_black_choice",
+      "edges": [
+        {
+          "move": "ab→bc",
+          "after": "bcf/hi;G",
+          "ejected": "c",
+          "terminal": "black_wins"
+        }
+      ]
+    },
+    {
+      "state": "abf/chj;B",
+      "rank_upper_bound": 1,
+      "obligation": "one_black_choice",
+      "edges": [
+        {
+          "move": "ab→bc",
+          "after": "bcf/hj;G",
+          "ejected": "c",
+          "terminal": "black_wins"
+        }
+      ]
+    },
+    {
+      "state": "abf/gij;B",
+      "rank_upper_bound": 1,
+      "obligation": "one_black_choice",
+      "edges": [
+        {
+          "move": "bf→fj",
+          "after": "afj/gi;G",
+          "ejected": "j",
+          "terminal": "black_wins"
+        }
+      ]
+    },
+    {
+      "state": "ade/bfi;B",
+      "rank_upper_bound": 1,
+      "obligation": "one_black_choice",
+      "edges": [
+        {
+          "move": "ae→ei",
+          "after": "dei/bf;G",
+          "ejected": "i",
+          "terminal": "black_wins"
+        }
+      ]
+    },
+    {
+      "state": "ade/cfi;B",
+      "rank_upper_bound": 1,
+      "obligation": "one_black_choice",
+      "edges": [
+        {
+          "move": "ae→ei",
+          "after": "dei/cf;G",
+          "ejected": "i",
+          "terminal": "black_wins"
+        }
+      ]
+    },
+    {
+      "state": "ade/fgi;B",
+      "rank_upper_bound": 1,
+      "obligation": "one_black_choice",
+      "edges": [
+        {
+          "move": "ae→ei",
+          "after": "dei/fg;G",
+          "ejected": "i",
+          "terminal": "black_wins"
+        }
+      ]
+    },
+    {
+      "state": "ade/gij;B",
+      "rank_upper_bound": 1,
+      "obligation": "one_black_choice",
+      "edges": [
+        {
+          "move": "ae→ei",
+          "after": "dei/gj;G",
+          "ejected": "i",
+          "terminal": "black_wins"
+        }
+      ]
+    },
+    {
+      "state": "aef/bgi;B",
+      "rank_upper_bound": 1,
+      "obligation": "one_black_choice",
+      "edges": [
+        {
+          "move": "ae→ei",
+          "after": "efi/bg;G",
+          "ejected": "i",
+          "terminal": "black_wins"
+        }
+      ]
+    },
+    {
+      "state": "aef/bgj;B",
+      "rank_upper_bound": 1,
+      "obligation": "one_black_choice",
+      "edges": [
+        {
+          "move": "ef→fg",
+          "after": "afg/bj;G",
+          "ejected": "g",
+          "terminal": "black_wins"
+        }
+      ]
+    },
+    {
+      "state": "aef/cgi;B",
+      "rank_upper_bound": 1,
+      "obligation": "one_black_choice",
+      "edges": [
+        {
+          "move": "ae→ei",
+          "after": "efi/cg;G",
+          "ejected": "i",
+          "terminal": "black_wins"
+        }
+      ]
+    },
+    {
+      "state": "aef/cgj;B",
+      "rank_upper_bound": 1,
+      "obligation": "one_black_choice",
+      "edges": [
+        {
+          "move": "ef→fg",
+          "after": "afg/cj;G",
+          "ejected": "g",
+          "terminal": "black_wins"
+        }
+      ]
+    },
+    {
+      "state": "aeh/bfi;B",
+      "rank_upper_bound": 1,
+      "obligation": "one_black_choice",
+      "edges": [
+        {
+          "move": "ae→ei",
+          "after": "ehi/bf;G",
+          "ejected": "i",
+          "terminal": "black_wins"
+        }
+      ]
+    },
+    {
+      "state": "aeh/bfj;B",
+      "rank_upper_bound": 1,
+      "obligation": "one_black_choice",
+      "edges": [
+        {
+          "move": "eh→be",
+          "after": "abe/fj;G",
+          "ejected": "b",
+          "terminal": "black_wins"
+        }
+      ]
+    },
+    {
+      "state": "bde/chi;B",
+      "rank_upper_bound": 1,
+      "obligation": "one_black_choice",
+      "edges": [
+        {
+          "move": "be→eh",
+          "after": "deh/ci;G",
+          "ejected": "h",
+          "terminal": "black_wins"
+        }
+      ]
+    },
+    {
+      "state": "bde/chj;B",
+      "rank_upper_bound": 1,
+      "obligation": "one_black_choice",
+      "edges": [
+        {
+          "move": "be→eh",
+          "after": "deh/cj;G",
+          "ejected": "h",
+          "terminal": "black_wins"
+        }
+      ]
+    },
+    {
+      "state": "bde/fgh;B",
+      "rank_upper_bound": 1,
+      "obligation": "one_black_choice",
+      "edges": [
+        {
+          "move": "be→eh",
+          "after": "deh/fg;G",
+          "ejected": "h",
+          "terminal": "black_wins"
+        }
+      ]
+    },
+    {
+      "state": "bef/adh;B",
+      "rank_upper_bound": 1,
+      "obligation": "one_black_choice",
+      "edges": [
+        {
+          "move": "be→eh",
+          "after": "efh/ad;G",
+          "ejected": "h",
+          "terminal": "black_wins"
+        }
+      ]
+    },
+    {
+      "state": "bef/adi;B",
+      "rank_upper_bound": 1,
+      "obligation": "one_black_choice",
+      "edges": [
+        {
+          "move": "ef→de",
+          "after": "bde/ai;G",
+          "ejected": "d",
+          "terminal": "black_wins"
+        }
+      ]
+    },
+    {
+      "state": "bef/adj;B",
+      "rank_upper_bound": 1,
+      "obligation": "one_black_choice",
+      "edges": [
+        {
+          "move": "bf→fj",
+          "after": "efj/ad;G",
+          "ejected": "j",
+          "terminal": "black_wins"
+        }
+      ]
+    },
+    {
+      "state": "bef/ahi;B",
+      "rank_upper_bound": 1,
+      "obligation": "one_black_choice",
+      "edges": [
+        {
+          "move": "be→eh",
+          "after": "efh/ai;G",
+          "ejected": "h",
+          "terminal": "black_wins"
+        }
+      ]
+    },
+    {
+      "state": "bef/ahj;B",
+      "rank_upper_bound": 1,
+      "obligation": "one_black_choice",
+      "edges": [
+        {
+          "move": "be→eh",
+          "after": "efh/aj;G",
+          "ejected": "h",
+          "terminal": "black_wins"
+        }
+      ]
+    },
+    {
+      "state": "bef/aij;B",
+      "rank_upper_bound": 1,
+      "obligation": "one_black_choice",
+      "edges": [
+        {
+          "move": "bf→fj",
+          "after": "efj/ai;G",
+          "ejected": "j",
+          "terminal": "black_wins"
+        }
+      ]
+    },
+    {
+      "state": "bef/dhi;B",
+      "rank_upper_bound": 1,
+      "obligation": "one_black_choice",
+      "edges": [
+        {
+          "move": "be→eh",
+          "after": "efh/di;G",
+          "ejected": "h",
+          "terminal": "black_wins"
+        }
+      ]
+    },
+    {
+      "state": "bef/dhj;B",
+      "rank_upper_bound": 1,
+      "obligation": "one_black_choice",
+      "edges": [
+        {
+          "move": "be→eh",
+          "after": "efh/dj;G",
+          "ejected": "h",
+          "terminal": "black_wins"
+        }
+      ]
+    },
+    {
+      "state": "bef/dij;B",
+      "rank_upper_bound": 1,
+      "obligation": "one_black_choice",
+      "edges": [
+        {
+          "move": "bf→fj",
+          "after": "efj/di;G",
+          "ejected": "j",
+          "terminal": "black_wins"
+        }
+      ]
+    },
+    {
+      "state": "def/abg;B",
+      "rank_upper_bound": 1,
+      "obligation": "one_black_choice",
+      "edges": [
+        {
+          "move": "def→efg",
+          "after": "efg/ab;G",
+          "ejected": "g",
+          "terminal": "black_wins"
+        }
+      ]
+    },
+    {
+      "state": "def/acg;B",
+      "rank_upper_bound": 1,
+      "obligation": "one_black_choice",
+      "edges": [
+        {
+          "move": "def→efg",
+          "after": "efg/ac;G",
+          "ejected": "g",
+          "terminal": "black_wins"
+        }
+      ]
+    },
+    {
+      "state": "abe/cfg;G",
+      "rank_upper_bound": 2,
+      "obligation": "all_gray_moves",
+      "edges": [
+        {
+          "move": "cf→fi",
+          "after": "abe/fgi;B",
+          "target": "abe/fgi;B",
+          "symmetry": "I"
+        },
+        {
+          "move": "fg→ef",
+          "after": "abd/cef;B",
+          "target": "abd/cef;B",
+          "symmetry": "I"
+        },
+        {
+          "move": "fg→ij",
+          "after": "abe/cij;B",
+          "target": "abe/cij;B",
+          "symmetry": "I"
+        },
+        {
+          "move": "f→i",
+          "after": "abe/cgi;B",
+          "target": "abe/cgi;B",
+          "symmetry": "I"
+        },
+        {
+          "move": "f→j",
+          "after": "abe/cgj;B",
+          "target": "abe/cgj;B",
+          "symmetry": "I"
+        },
+        {
+          "move": "g→j",
+          "after": "abe/cfj;B",
+          "target": "abe/cfj;B",
+          "symmetry": "I"
+        }
+      ]
+    },
+    {
+      "state": "abe/cfi;G",
+      "rank_upper_bound": 2,
+      "obligation": "all_gray_moves",
+      "edges": [
+        {
+          "move": "cf→gj",
+          "after": "abe/gij;B",
+          "target": "abe/gij;B",
+          "symmetry": "I"
+        },
+        {
+          "move": "c→g",
+          "after": "abe/fgi;B",
+          "target": "abe/fgi;B",
+          "symmetry": "I"
+        },
+        {
+          "move": "fi→gj",
+          "after": "abe/cgj;B",
+          "target": "abe/cgj;B",
+          "symmetry": "I"
+        },
+        {
+          "move": "f→g",
+          "after": "abe/cgi;B",
+          "target": "abe/cgi;B",
+          "symmetry": "I"
+        },
+        {
+          "move": "f→j",
+          "after": "abe/cij;B",
+          "target": "abe/cij;B",
+          "symmetry": "I"
+        },
+        {
+          "move": "i→h",
+          "after": "abe/cfh;B",
+          "target": "abe/cfh;B",
+          "symmetry": "I"
+        },
+        {
+          "move": "i→j",
+          "after": "abe/cfj;B",
+          "target": "abe/cfj;B",
+          "symmetry": "I"
+        }
+      ]
+    },
+    {
+      "state": "abf/cij;G",
+      "rank_upper_bound": 2,
+      "obligation": "all_gray_moves",
+      "edges": [
+        {
+          "move": "c→g",
+          "after": "abf/gij;B",
+          "target": "abf/gij;B",
+          "symmetry": "I"
+        },
+        {
+          "move": "ij→hi",
+          "after": "abf/chi;B",
+          "target": "abf/chi;B",
+          "symmetry": "I"
+        },
+        {
+          "move": "i→e",
+          "after": "abf/cej;B",
+          "target": "abf/cej;B",
+          "symmetry": "I"
+        },
+        {
+          "move": "i→h",
+          "after": "abf/chj;B",
+          "target": "abf/chj;B",
+          "symmetry": "I"
+        },
+        {
+          "move": "j→g",
+          "after": "abf/cgi;B",
+          "target": "abf/cgi;B",
+          "symmetry": "I"
+        }
+      ]
+    },
+    {
+      "state": "aef/cgj;G",
+      "rank_upper_bound": 2,
+      "obligation": "all_gray_moves",
+      "edges": [
+        {
+          "move": "c→b",
+          "after": "aef/bgj;B",
+          "target": "aef/bgj;B",
+          "symmetry": "I"
+        },
+        {
+          "move": "j→i",
+          "after": "aef/cgi;B",
+          "target": "aef/cgi;B",
+          "symmetry": "I"
+        }
+      ]
+    },
+    {
+      "state": "bef/adh;G",
+      "rank_upper_bound": 2,
+      "obligation": "all_gray_moves",
+      "edges": [
+        {
+          "move": "h→i",
+          "after": "bef/adi;B",
+          "target": "bef/adi;B",
+          "symmetry": "I"
+        }
+      ]
+    },
+    {
+      "state": "bef/adi;G",
+      "rank_upper_bound": 2,
+      "obligation": "all_gray_moves",
+      "edges": [
+        {
+          "move": "d→h",
+          "after": "bef/ahi;B",
+          "target": "bef/ahi;B",
+          "symmetry": "I"
+        },
+        {
+          "move": "i→h",
+          "after": "bef/adh;B",
+          "target": "bef/adh;B",
+          "symmetry": "I"
+        },
+        {
+          "move": "i→j",
+          "after": "bef/adj;B",
+          "target": "bef/adj;B",
+          "symmetry": "I"
+        }
+      ]
+    },
+    {
+      "state": "bef/ahi;G",
+      "rank_upper_bound": 2,
+      "obligation": "all_gray_moves",
+      "edges": [
+        {
+          "move": "a→d",
+          "after": "bef/dhi;B",
+          "target": "bef/dhi;B",
+          "symmetry": "I"
+        },
+        {
+          "move": "hi→ij",
+          "after": "bef/aij;B",
+          "target": "bef/aij;B",
+          "symmetry": "I"
+        },
+        {
+          "move": "h→d",
+          "after": "bef/adi;B",
+          "target": "bef/adi;B",
+          "symmetry": "I"
+        },
+        {
+          "move": "i→j",
+          "after": "bef/ahj;B",
+          "target": "bef/ahj;B",
+          "symmetry": "I"
+        }
+      ]
+    },
+    {
+      "state": "bef/dhi;G",
+      "rank_upper_bound": 2,
+      "obligation": "all_gray_moves",
+      "edges": [
+        {
+          "move": "d→a",
+          "after": "bef/ahi;B",
+          "target": "bef/ahi;B",
+          "symmetry": "I"
+        },
+        {
+          "move": "hi→ij",
+          "after": "bef/dij;B",
+          "target": "bef/dij;B",
+          "symmetry": "I"
+        },
+        {
+          "move": "i→j",
+          "after": "bef/dhj;B",
+          "target": "bef/dhj;B",
+          "symmetry": "I"
+        }
+      ]
+    },
+    {
+      "state": "ade/cfj;B",
+      "rank_upper_bound": 3,
+      "obligation": "one_black_choice",
+      "edges": [
+        {
+          "move": "de→ef",
+          "after": "aef/cgj;G",
+          "target": "aef/cgj;G",
+          "symmetry": "I"
+        }
+      ]
+    },
+    {
+      "state": "ade/cgj;B",
+      "rank_upper_bound": 3,
+      "obligation": "one_black_choice",
+      "edges": [
+        {
+          "move": "de→ef",
+          "after": "aef/cgj;G",
+          "target": "aef/cgj;G",
+          "symmetry": "I"
+        }
+      ]
+    },
+    {
+      "state": "adi/bfj;B",
+      "rank_upper_bound": 3,
+      "obligation": "one_black_choice",
+      "edges": [
+        {
+          "move": "ad→eh",
+          "after": "ehi/bfj;G",
+          "target": "abe/cfi;G",
+          "symmetry": "H"
+        }
+      ]
+    },
+    {
+      "state": "aef/bcj;B",
+      "rank_upper_bound": 3,
+      "obligation": "one_black_choice",
+      "edges": [
+        {
+          "move": "ae→ei",
+          "after": "efi/bcj;G",
+          "target": "bef/ahi;G",
+          "symmetry": "R"
+        }
+      ]
+    },
+    {
+      "state": "bde/cfg;B",
+      "rank_upper_bound": 3,
+      "obligation": "one_black_choice",
+      "edges": [
+        {
+          "move": "d→a",
+          "after": "abe/cfg;G",
+          "target": "abe/cfg;G",
+          "symmetry": "I"
+        }
+      ]
+    },
+    {
+      "state": "bde/cfi;B",
+      "rank_upper_bound": 3,
+      "obligation": "one_black_choice",
+      "edges": [
+        {
+          "move": "de→ef",
+          "after": "bef/cgi;G",
+          "target": "bef/adi;G",
+          "symmetry": "L"
+        }
+      ]
+    },
+    {
+      "state": "bde/cfj;B",
+      "rank_upper_bound": 3,
+      "obligation": "one_black_choice",
+      "edges": [
+        {
+          "move": "de→ef",
+          "after": "bef/cgj;G",
+          "target": "bef/adh;G",
+          "symmetry": "L"
+        }
+      ]
+    },
+    {
+      "state": "bde/cgi;B",
+      "rank_upper_bound": 3,
+      "obligation": "one_black_choice",
+      "edges": [
+        {
+          "move": "de→ef",
+          "after": "bef/cgi;G",
+          "target": "bef/adi;G",
+          "symmetry": "L"
+        }
+      ]
+    },
+    {
+      "state": "bde/fij;B",
+      "rank_upper_bound": 3,
+      "obligation": "one_black_choice",
+      "edges": [
+        {
+          "move": "de→ef",
+          "after": "bef/gij;G",
+          "target": "bef/dhi;G",
+          "symmetry": "L"
+        }
+      ]
+    },
+    {
+      "state": "bde/gij;B",
+      "rank_upper_bound": 3,
+      "obligation": "one_black_choice",
+      "edges": [
+        {
+          "move": "de→ef",
+          "after": "bef/gij;G",
+          "target": "bef/dhi;G",
+          "symmetry": "L"
+        }
+      ]
+    },
+    {
+      "state": "def/bcj;B",
+      "rank_upper_bound": 3,
+      "obligation": "one_black_choice",
+      "edges": [
+        {
+          "move": "de→hi",
+          "after": "fhi/bcj;G",
+          "target": "abf/cij;G",
+          "symmetry": "H"
+        }
+      ]
+    },
+    {
+      "state": "aef/bgj;G",
+      "rank_upper_bound": 4,
+      "obligation": "all_gray_moves",
+      "edges": [
+        {
+          "move": "b→c",
+          "after": "aef/cgj;B",
+          "target": "aef/cgj;B",
+          "symmetry": "I"
+        },
+        {
+          "move": "g→c",
+          "after": "aef/bcj;B",
+          "target": "aef/bcj;B",
+          "symmetry": "I"
+        },
+        {
+          "move": "j→i",
+          "after": "aef/bgi;B",
+          "target": "aef/bgi;B",
+          "symmetry": "I"
+        }
+      ]
+    },
+    {
+      "state": "bde/cij;G",
+      "rank_upper_bound": 4,
+      "obligation": "all_gray_moves",
+      "edges": [
+        {
+          "move": "c→f",
+          "after": "bde/fij;B",
+          "target": "bde/fij;B",
+          "symmetry": "I"
+        },
+        {
+          "move": "c→g",
+          "after": "bde/gij;B",
+          "target": "bde/gij;B",
+          "symmetry": "I"
+        },
+        {
+          "move": "ij→fg",
+          "after": "bde/cfg;B",
+          "target": "bde/cfg;B",
+          "symmetry": "I"
+        },
+        {
+          "move": "ij→hi",
+          "after": "bde/chi;B",
+          "target": "bde/chi;B",
+          "symmetry": "I"
+        },
+        {
+          "move": "i→f",
+          "after": "bde/cfj;B",
+          "target": "bde/cfj;B",
+          "symmetry": "I"
+        },
+        {
+          "move": "i→h",
+          "after": "bde/chj;B",
+          "target": "bde/chj;B",
+          "symmetry": "I"
+        },
+        {
+          "move": "j→f",
+          "after": "bde/cfi;B",
+          "target": "bde/cfi;B",
+          "symmetry": "I"
+        },
+        {
+          "move": "j→g",
+          "after": "bde/cgi;B",
+          "target": "bde/cgi;B",
+          "symmetry": "I"
+        }
+      ]
+    },
+    {
+      "state": "def/bcg;G",
+      "rank_upper_bound": 4,
+      "obligation": "all_gray_moves",
+      "edges": [
+        {
+          "move": "bc→ab",
+          "after": "def/abg;B",
+          "target": "def/abg;B",
+          "symmetry": "I"
+        },
+        {
+          "move": "b→a",
+          "after": "def/acg;B",
+          "target": "def/acg;B",
+          "symmetry": "I"
+        },
+        {
+          "move": "g→j",
+          "after": "def/bcj;B",
+          "target": "def/bcj;B",
+          "symmetry": "I"
+        }
+      ]
+    },
+    {
+      "state": "abd/gij;B",
+      "rank_upper_bound": 5,
+      "obligation": "one_black_choice",
+      "edges": [
+        {
+          "move": "ab→ef",
+          "after": "def/gij;G",
+          "target": "def/bcg;G",
+          "symmetry": "H"
+        }
+      ]
+    },
+    {
+      "state": "ade/bcj;B",
+      "rank_upper_bound": 5,
+      "obligation": "one_black_choice",
+      "edges": [
+        {
+          "move": "ae→ei",
+          "after": "dei/bcj;G",
+          "target": "bde/cij;G",
+          "symmetry": "H"
+        }
+      ]
+    },
+    {
+      "state": "ade/bfj;B",
+      "rank_upper_bound": 5,
+      "obligation": "one_black_choice",
+      "edges": [
+        {
+          "move": "de→ef",
+          "after": "aef/bgj;G",
+          "target": "aef/bgj;G",
+          "symmetry": "I"
+        }
+      ]
+    },
+    {
+      "state": "ade/bgj;B",
+      "rank_upper_bound": 5,
+      "obligation": "one_black_choice",
+      "edges": [
+        {
+          "move": "de→ef",
+          "after": "aef/bgj;G",
+          "target": "aef/bgj;G",
+          "symmetry": "I"
+        }
+      ]
+    }
+  ]
+}

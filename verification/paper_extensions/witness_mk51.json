@@ -1,0 +1,26 @@
+{
+  "format": "abalone223-history-cycle-witness-v1",
+  "claim": "From the standard start cgj/adh;B the simple path P (79 plies) reaches bhj/cgi;G, and the arc R (9 plies) returns to the start without meeting P again; P and R form a simple cycle of 88 plies. For k >= 2, run the cycle k - 2 times and then P. Every state of P then has k - 1 visits and every inner state of R has k - 2, so the saturated set is the set of states of P. In the static game of that set the current state bhj/cgi;G is a win in exactly 51 plies under P, L and D; without history it is a win in 7.",
+  "policies": ["P", "L", "D"],
+  "k_checked": [2, 3, 4, 5],
+  "start": "cgj/adh;B",
+  "current": "bhj/cgi;G",
+  "original": {"value": "W", "distance": 7},
+  "static": {"value": "W", "distance": 51},
+  "P_states": [
+    "cgj/adh;B", "cfg/adh;G", "cfg/bdh;B", "cij/bdh;G", "cij/abe;B", "chj/abe;G", "chj/bde;B", "chi/bde;G",
+    "chi/bef;B", "chj/bef;G", "chj/abf;B", "cij/abf;G", "cij/bef;B", "chi/bef;G", "chi/abf;B", "cde/abf;G",
+    "cde/abj;B", "cdi/abj;G", "cdi/efj;B", "aci/efj;G", "aci/bej;B", "ach/bej;G", "ach/efj;B", "bch/efj;G",
+    "bch/efi;B", "bcd/efi;G", "bcd/aef;B", "bch/aef;G", "bch/ade;B", "bfh/ade;G", "bfh/dei;B", "bhj/dei;G",
+    "bhj/def;B", "bhi/def;G", "bhi/cde;B", "bhj/cde;G", "bhj/cef;B", "bdj/cef;G", "bdj/efi;B", "bhj/efi;G",
+    "bhj/afi;B", "chj/afi;G", "chj/abe;B", "cgh/abe;G", "cgh/bei;B", "chj/bei;G", "chj/bef;B", "cgh/bef;G",
+    "cgh/adf;B", "chj/adf;G", "chj/aef;B", "cgh/aef;G", "cgh/aei;B", "bgh/aei;G", "bgh/afi;B", "bhj/afi;G",
+    "bhj/aci;B", "bdj/aci;G", "bdj/cei;B", "abj/cei;G", "abj/efi;B", "abg/efi;G", "abg/dfh;B", "bcg/dfh;G",
+    "bcg/deh;B", "bcj/deh;G", "bcj/efh;B", "bgj/efh;G", "bgj/dfh;B", "egj/dfh;G", "egj/dfi;B", "ghj/dfi;G",
+    "ghj/cdf;B", "ghi/cdf;G", "ghi/cef;B", "hij/cef;G", "hij/ceg;B", "fhj/ceg;G", "fhj/cgi;B", "bhj/cgi;G"
+  ],
+  "R_states": [
+    "bhj/cgi;G", "bhj/fgi;B", "chj/fgi;G", "chj/efi;B", "cgh/efi;G", "cgh/aef;B", "cgi/aef;G", "cgi/ade;B",
+    "cgj/ade;G", "cgj/adh;B"
+  ]
+}

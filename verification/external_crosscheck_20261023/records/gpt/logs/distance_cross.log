@@ -1,0 +1,3 @@
+PASS: wrote DistanceTable.lean; max 12 attained by 24 positions
+PASS: distance table regenerates byte-identically and agrees with the independent solver; max 12 at 24 positions
+elapsed=1.66 sec

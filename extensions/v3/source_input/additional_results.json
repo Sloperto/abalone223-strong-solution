@@ -1,0 +1,937 @@
+{
+  "scope": "New finite-horizon computation; previous review coordinate move generator reused; no external human review.",
+  "inputs": {
+    "results/full_graph.json.gz": "fc62596760971b36d49131d516ab3bc53fa43ff43b44cc9d312aefb923dbea5e",
+    "results/certificate.json.gz": "5100b1d7aacd18cadabc88485f4777d539f2cc065a25c39bae2904772bf59c09",
+    "review_engine.py": "2a84cc532bab8fb5a3cf39906387693e2ce42786e78fc89161ba6f8099785bdd"
+  },
+  "state_count": 8400,
+  "legal_geometric_edges": 55736,
+  "rule_results": {
+    "pass": {
+      "horizons": [
+        {
+          "horizon": 0,
+          "counts": {
+            "D": 8400
+          },
+          "differences_vs_unbounded_certificate": 6580
+        },
+        {
+          "horizon": 1,
+          "counts": {
+            "D": 5868,
+            "W": 2532
+          },
+          "differences_vs_unbounded_certificate": 4048
+        },
+        {
+          "horizon": 2,
+          "counts": {
+            "L": 568,
+            "D": 5300,
+            "W": 2532
+          },
+          "differences_vs_unbounded_certificate": 3480
+        },
+        {
+          "horizon": 3,
+          "counts": {
+            "L": 568,
+            "W": 3680,
+            "D": 4152
+          },
+          "differences_vs_unbounded_certificate": 2332
+        },
+        {
+          "horizon": 4,
+          "counts": {
+            "L": 1204,
+            "W": 3680,
+            "D": 3516
+          },
+          "differences_vs_unbounded_certificate": 1696
+        },
+        {
+          "horizon": 5,
+          "counts": {
+            "L": 1204,
+            "W": 4460,
+            "D": 2736
+          },
+          "differences_vs_unbounded_certificate": 916
+        },
+        {
+          "horizon": 6,
+          "counts": {
+            "L": 1496,
+            "W": 4460,
+            "D": 2444
+          },
+          "differences_vs_unbounded_certificate": 624
+        },
+        {
+          "horizon": 7,
+          "counts": {
+            "L": 1496,
+            "W": 4740,
+            "D": 2164
+          },
+          "differences_vs_unbounded_certificate": 344
+        },
+        {
+          "horizon": 8,
+          "counts": {
+            "L": 1604,
+            "W": 4740,
+            "D": 2056
+          },
+          "differences_vs_unbounded_certificate": 236
+        },
+        {
+          "horizon": 9,
+          "counts": {
+            "L": 1604,
+            "W": 4836,
+            "D": 1960
+          },
+          "differences_vs_unbounded_certificate": 140
+        },
+        {
+          "horizon": 10,
+          "counts": {
+            "L": 1676,
+            "W": 4836,
+            "D": 1888
+          },
+          "differences_vs_unbounded_certificate": 68
+        },
+        {
+          "horizon": 11,
+          "counts": {
+            "L": 1676,
+            "W": 4880,
+            "D": 1844
+          },
+          "differences_vs_unbounded_certificate": 24
+        },
+        {
+          "horizon": 12,
+          "counts": {
+            "L": 1700,
+            "W": 4880,
+            "D": 1820
+          },
+          "differences_vs_unbounded_certificate": 0
+        },
+        {
+          "horizon": 13,
+          "counts": {
+            "L": 1700,
+            "W": 4880,
+            "D": 1820
+          },
+          "differences_vs_unbounded_certificate": 0
+        }
+      ],
+      "all_values_and_distances_match": true,
+      "maximum_distance": 12
+    },
+    "loss": {
+      "horizons": [
+        {
+          "horizon": 0,
+          "counts": {
+            "D": 8396,
+            "L": 4
+          },
+          "differences_vs_unbounded_certificate": 6576
+        },
+        {
+          "horizon": 1,
+          "counts": {
+            "D": 5852,
+            "W": 2544,
+            "L": 4
+          },
+          "differences_vs_unbounded_certificate": 4032
+        },
+        {
+          "horizon": 2,
+          "counts": {
+            "L": 568,
+            "D": 5288,
+            "W": 2544
+          },
+          "differences_vs_unbounded_certificate": 3468
+        },
+        {
+          "horizon": 3,
+          "counts": {
+            "L": 568,
+            "W": 3680,
+            "D": 4152
+          },
+          "differences_vs_unbounded_certificate": 2332
+        },
+        {
+          "horizon": 4,
+          "counts": {
+            "L": 1204,
+            "W": 3680,
+            "D": 3516
+          },
+          "differences_vs_unbounded_certificate": 1696
+        },
+        {
+          "horizon": 5,
+          "counts": {
+            "L": 1204,
+            "W": 4460,
+            "D": 2736
+          },
+          "differences_vs_unbounded_certificate": 916
+        },
+        {
+          "horizon": 6,
+          "counts": {
+            "L": 1496,
+            "W": 4460,
+            "D": 2444
+          },
+          "differences_vs_unbounded_certificate": 624
+        },
+        {
+          "horizon": 7,
+          "counts": {
+            "L": 1496,
+            "W": 4740,
+            "D": 2164
+          },
+          "differences_vs_unbounded_certificate": 344
+        },
+        {
+          "horizon": 8,
+          "counts": {
+            "L": 1604,
+            "W": 4740,
+            "D": 2056
+          },
+          "differences_vs_unbounded_certificate": 236
+        },
+        {
+          "horizon": 9,
+          "counts": {
+            "L": 1604,
+            "W": 4836,
+            "D": 1960
+          },
+          "differences_vs_unbounded_certificate": 140
+        },
+        {
+          "horizon": 10,
+          "counts": {
+            "L": 1676,
+            "W": 4836,
+            "D": 1888
+          },
+          "differences_vs_unbounded_certificate": 68
+        },
+        {
+          "horizon": 11,
+          "counts": {
+            "L": 1676,
+            "W": 4880,
+            "D": 1844
+          },
+          "differences_vs_unbounded_certificate": 24
+        },
+        {
+          "horizon": 12,
+          "counts": {
+            "L": 1700,
+            "W": 4880,
+            "D": 1820
+          },
+          "differences_vs_unbounded_certificate": 0
+        },
+        {
+          "horizon": 13,
+          "counts": {
+            "L": 1700,
+            "W": 4880,
+            "D": 1820
+          },
+          "differences_vs_unbounded_certificate": 0
+        }
+      ],
+      "all_values_and_distances_match": true,
+      "maximum_distance": 12
+    },
+    "draw": {
+      "horizons": [
+        {
+          "horizon": 0,
+          "counts": {
+            "D": 8400
+          },
+          "differences_vs_unbounded_certificate": 6576
+        },
+        {
+          "horizon": 1,
+          "counts": {
+            "D": 5868,
+            "W": 2532
+          },
+          "differences_vs_unbounded_certificate": 4044
+        },
+        {
+          "horizon": 2,
+          "counts": {
+            "L": 564,
+            "D": 5304,
+            "W": 2532
+          },
+          "differences_vs_unbounded_certificate": 3480
+        },
+        {
+          "horizon": 3,
+          "counts": {
+            "L": 564,
+            "W": 3680,
+            "D": 4156
+          },
+          "differences_vs_unbounded_certificate": 2332
+        },
+        {
+          "horizon": 4,
+          "counts": {
+            "L": 1200,
+            "W": 3680,
+            "D": 3520
+          },
+          "differences_vs_unbounded_certificate": 1696
+        },
+        {
+          "horizon": 5,
+          "counts": {
+            "L": 1200,
+            "W": 4460,
+            "D": 2740
+          },
+          "differences_vs_unbounded_certificate": 916
+        },
+        {
+          "horizon": 6,
+          "counts": {
+            "L": 1492,
+            "W": 4460,
+            "D": 2448
+          },
+          "differences_vs_unbounded_certificate": 624
+        },
+        {
+          "horizon": 7,
+          "counts": {
+            "L": 1492,
+            "W": 4740,
+            "D": 2168
+          },
+          "differences_vs_unbounded_certificate": 344
+        },
+        {
+          "horizon": 8,
+          "counts": {
+            "L": 1600,
+            "W": 4740,
+            "D": 2060
+          },
+          "differences_vs_unbounded_certificate": 236
+        },
+        {
+          "horizon": 9,
+          "counts": {
+            "L": 1600,
+            "W": 4836,
+            "D": 1964
+          },
+          "differences_vs_unbounded_certificate": 140
+        },
+        {
+          "horizon": 10,
+          "counts": {
+            "L": 1672,
+            "W": 4836,
+            "D": 1892
+          },
+          "differences_vs_unbounded_certificate": 68
+        },
+        {
+          "horizon": 11,
+          "counts": {
+            "L": 1672,
+            "W": 4880,
+            "D": 1848
+          },
+          "differences_vs_unbounded_certificate": 24
+        },
+        {
+          "horizon": 12,
+          "counts": {
+            "L": 1696,
+            "W": 4880,
+            "D": 1824
+          },
+          "differences_vs_unbounded_certificate": 0
+        },
+        {
+          "horizon": 13,
+          "counts": {
+            "L": 1696,
+            "W": 4880,
+            "D": 1824
+          },
+          "differences_vs_unbounded_certificate": 0
+        }
+      ],
+      "all_values_and_distances_match": true,
+      "maximum_distance": 12
+    }
+  },
+  "immobility_distance_changes": {
+    "loss": [
+      {
+        "id": 2682,
+        "state": "adh/bei;B",
+        "value": "L",
+        "pass_distance": 2,
+        "new_value": "L",
+        "new_distance": 0
+      },
+      {
+        "id": 2687,
+        "state": "adh/bfi;G",
+        "value": "W",
+        "pass_distance": 3,
+        "new_value": "W",
+        "new_distance": 1
+      },
+      {
+        "id": 2689,
+        "state": "adh/cfi;G",
+        "value": "W",
+        "pass_distance": 3,
+        "new_value": "W",
+        "new_distance": 1
+      },
+      {
+        "id": 2707,
+        "state": "adh/bfj;G",
+        "value": "W",
+        "pass_distance": 3,
+        "new_value": "W",
+        "new_distance": 1
+      },
+      {
+        "id": 2994,
+        "state": "beh/cgj;B",
+        "value": "W",
+        "pass_distance": 3,
+        "new_value": "W",
+        "new_distance": 1
+      },
+      {
+        "id": 4394,
+        "state": "aei/cgj;B",
+        "value": "W",
+        "pass_distance": 3,
+        "new_value": "W",
+        "new_distance": 1
+      },
+      {
+        "id": 4433,
+        "state": "bei/adh;G",
+        "value": "L",
+        "pass_distance": 2,
+        "new_value": "L",
+        "new_distance": 0
+      },
+      {
+        "id": 4464,
+        "state": "bei/cgj;B",
+        "value": "W",
+        "pass_distance": 3,
+        "new_value": "W",
+        "new_distance": 1
+      },
+      {
+        "id": 4712,
+        "state": "bfi/adh;B",
+        "value": "W",
+        "pass_distance": 3,
+        "new_value": "W",
+        "new_distance": 1
+      },
+      {
+        "id": 4745,
+        "state": "bfi/cgj;G",
+        "value": "L",
+        "pass_distance": 2,
+        "new_value": "L",
+        "new_distance": 0
+      },
+      {
+        "id": 4782,
+        "state": "cfi/adh;B",
+        "value": "W",
+        "pass_distance": 3,
+        "new_value": "W",
+        "new_distance": 1
+      },
+      {
+        "id": 6672,
+        "state": "bfj/adh;B",
+        "value": "W",
+        "pass_distance": 3,
+        "new_value": "W",
+        "new_distance": 1
+      },
+      {
+        "id": 7099,
+        "state": "cgj/beh;G",
+        "value": "W",
+        "pass_distance": 3,
+        "new_value": "W",
+        "new_distance": 1
+      },
+      {
+        "id": 7117,
+        "state": "cgj/aei;G",
+        "value": "W",
+        "pass_distance": 3,
+        "new_value": "W",
+        "new_distance": 1
+      },
+      {
+        "id": 7119,
+        "state": "cgj/bei;G",
+        "value": "W",
+        "pass_distance": 3,
+        "new_value": "W",
+        "new_distance": 1
+      },
+      {
+        "id": 7124,
+        "state": "cgj/bfi;B",
+        "value": "L",
+        "pass_distance": 2,
+        "new_value": "L",
+        "new_distance": 0
+      }
+    ],
+    "draw": [
+      {
+        "id": 2682,
+        "state": "adh/bei;B",
+        "value": "L",
+        "pass_distance": 2,
+        "new_value": "D",
+        "new_distance": null
+      },
+      {
+        "id": 4433,
+        "state": "bei/adh;G",
+        "value": "L",
+        "pass_distance": 2,
+        "new_value": "D",
+        "new_distance": null
+      },
+      {
+        "id": 4745,
+        "state": "bfi/cgj;G",
+        "value": "L",
+        "pass_distance": 2,
+        "new_value": "D",
+        "new_distance": null
+      },
+      {
+        "id": 7124,
+        "state": "cgj/bfi;B",
+        "value": "L",
+        "pass_distance": 2,
+        "new_value": "D",
+        "new_distance": null
+      }
+    ]
+  },
+  "immobility_predecessor_count": 28,
+  "non_immediate_winning_predecessor_count": 12,
+  "loss_rule_unaffected_maximizer_boundary_count": 0,
+  "loss_rule_boundary_representatives": [],
+  "predecessors_of_non_immediate_winning_predecessors_count": 52,
+  "predecessors_P3_representatives": [
+    {
+      "id": 512,
+      "state": "ade/bfi;B",
+      "value": "W",
+      "pass_distance": 1,
+      "orbit_size": 8,
+      "moves_into_P3": [
+        "e→h"
+      ]
+    },
+    {
+      "id": 532,
+      "state": "ade/bfj;B",
+      "value": "W",
+      "pass_distance": 5,
+      "orbit_size": 8,
+      "moves_into_P3": [
+        "e→h"
+      ]
+    },
+    {
+      "id": 514,
+      "state": "ade/cfi;B",
+      "value": "W",
+      "pass_distance": 1,
+      "orbit_size": 8,
+      "moves_into_P3": [
+        "e→h"
+      ]
+    },
+    {
+      "id": 4176,
+      "state": "adi/bfj;B",
+      "value": "W",
+      "pass_distance": 3,
+      "orbit_size": 8,
+      "moves_into_P3": [
+        "i→h"
+      ]
+    },
+    {
+      "id": 2896,
+      "state": "aeh/bfi;B",
+      "value": "W",
+      "pass_distance": 1,
+      "orbit_size": 4,
+      "moves_into_P3": [
+        "e→d"
+      ]
+    },
+    {
+      "id": 2916,
+      "state": "aeh/bfj;B",
+      "value": "W",
+      "pass_distance": 1,
+      "orbit_size": 8,
+      "moves_into_P3": [
+        "e→d"
+      ]
+    },
+    {
+      "id": 4386,
+      "state": "aei/bfj;B",
+      "value": "D",
+      "pass_distance": null,
+      "orbit_size": 8,
+      "moves_into_P3": [
+        "ei→dh"
+      ]
+    }
+  ],
+  "non_immobilizing_three_ply_tactics": [
+    {
+      "root": "cgj/beh;G",
+      "first_move": "b→f",
+      "all_replies": [
+        {
+          "opponent_reply": "c→b",
+          "position": "bgj/efh;G",
+          "winning_action": "ef→fg",
+          "ejected_piece": "g"
+        },
+        {
+          "opponent_reply": "j→i",
+          "position": "cgi/efh;G",
+          "winning_action": "ef→fg",
+          "ejected_piece": "g"
+        }
+      ]
+    },
+    {
+      "root": "cgj/aei;G",
+      "first_move": "i→f",
+      "all_replies": [
+        {
+          "opponent_reply": "c→b",
+          "position": "bgj/aef;G",
+          "winning_action": "ef→fg",
+          "ejected_piece": "g"
+        },
+        {
+          "opponent_reply": "j→i",
+          "position": "cgi/aef;G",
+          "winning_action": "ef→fg",
+          "ejected_piece": "g"
+        }
+      ]
+    },
+    {
+      "root": "cgj/bei;G",
+      "first_move": "b→f",
+      "all_replies": [
+        {
+          "opponent_reply": "c→b",
+          "position": "bgj/efi;G",
+          "winning_action": "ef→fg",
+          "ejected_piece": "g"
+        }
+      ]
+    }
+  ],
+  "category_sharp_distance_bounds": [
+    {
+      "category": "A",
+      "W": {
+        "maximum_distance": 7,
+        "number_at_maximum": 8,
+        "representatives": [
+          "abj/efg;G"
+        ]
+      },
+      "L": {
+        "maximum_distance": 8,
+        "number_at_maximum": 32,
+        "representatives": [
+          "abh/def;B",
+          "abi/efg;B",
+          "ach/def;B",
+          "agi/def;B"
+        ]
+      }
+    },
+    {
+      "category": "B",
+      "W": {
+        "maximum_distance": 9,
+        "number_at_maximum": 8,
+        "representatives": [
+          "abh/cde;G"
+        ]
+      },
+      "L": {
+        "maximum_distance": 2,
+        "number_at_maximum": 8,
+        "representatives": [
+          "abg/cfi;G"
+        ]
+      }
+    },
+    {
+      "category": "S",
+      "W": {
+        "maximum_distance": 11,
+        "number_at_maximum": 4,
+        "representatives": [
+          "afh/deg;G"
+        ]
+      },
+      "L": {
+        "maximum_distance": 10,
+        "number_at_maximum": 16,
+        "representatives": [
+          "ace/fgj;B",
+          "afg/cej;G"
+        ]
+      }
+    },
+    {
+      "category": "N",
+      "W": {
+        "maximum_distance": 11,
+        "number_at_maximum": 24,
+        "representatives": [
+          "abd/fhj;B",
+          "ace/bgj;G",
+          "afh/bdj;G"
+        ]
+      },
+      "L": {
+        "maximum_distance": 12,
+        "number_at_maximum": 16,
+        "representatives": [
+          "abh/deg;B",
+          "ach/deg;B"
+        ]
+      }
+    },
+    {
+      "category": "E",
+      "W": {
+        "maximum_distance": 11,
+        "number_at_maximum": 16,
+        "representatives": [
+          "abj/cgh;G",
+          "adj/bgh;B"
+        ]
+      },
+      "L": {
+        "maximum_distance": 12,
+        "number_at_maximum": 8,
+        "representatives": [
+          "abd/chj;G"
+        ]
+      }
+    }
+  ],
+  "distance12_states": [
+    {
+      "id": 123,
+      "state": "abd/chj;G",
+      "value": "L",
+      "pass_distance": 12
+    },
+    {
+      "id": 1593,
+      "state": "bcg/ahj;G",
+      "value": "L",
+      "pass_distance": 12
+    },
+    {
+      "id": 2039,
+      "state": "deg/abh;G",
+      "value": "L",
+      "pass_distance": 12
+    },
+    {
+      "id": 2041,
+      "state": "deg/ach;G",
+      "value": "L",
+      "pass_distance": 12
+    },
+    {
+      "id": 2063,
+      "state": "deg/ahi;G",
+      "value": "L",
+      "pass_distance": 12
+    },
+    {
+      "id": 2083,
+      "state": "deg/ahj;G",
+      "value": "L",
+      "pass_distance": 12
+    },
+    {
+      "id": 2353,
+      "state": "dfg/acj;G",
+      "value": "L",
+      "pass_distance": 12
+    },
+    {
+      "id": 2355,
+      "state": "dfg/bcj;G",
+      "value": "L",
+      "pass_distance": 12
+    },
+    {
+      "id": 2367,
+      "state": "dfg/chj;G",
+      "value": "L",
+      "pass_distance": 12
+    },
+    {
+      "id": 2375,
+      "state": "dfg/cij;G",
+      "value": "L",
+      "pass_distance": 12
+    },
+    {
+      "id": 2462,
+      "state": "abh/deg;B",
+      "value": "L",
+      "pass_distance": 12
+    },
+    {
+      "id": 2532,
+      "state": "ach/deg;B",
+      "value": "L",
+      "pass_distance": 12
+    },
+    {
+      "id": 2588,
+      "state": "ach/gij;B",
+      "value": "L",
+      "pass_distance": 12
+    },
+    {
+      "id": 5420,
+      "state": "ahi/deg;B",
+      "value": "L",
+      "pass_distance": 12
+    },
+    {
+      "id": 5643,
+      "state": "dhi/acj;G",
+      "value": "L",
+      "pass_distance": 12
+    },
+    {
+      "id": 5966,
+      "state": "acj/dfg;B",
+      "value": "L",
+      "pass_distance": 12
+    },
+    {
+      "id": 6012,
+      "state": "acj/dhi;B",
+      "value": "L",
+      "pass_distance": 12
+    },
+    {
+      "id": 6036,
+      "state": "bcj/dfg;B",
+      "value": "L",
+      "pass_distance": 12
+    },
+    {
+      "id": 7370,
+      "state": "ahj/bcg;B",
+      "value": "L",
+      "pass_distance": 12
+    },
+    {
+      "id": 7380,
+      "state": "ahj/deg;B",
+      "value": "L",
+      "pass_distance": 12
+    },
+    {
+      "id": 7490,
+      "state": "chj/abd;B",
+      "value": "L",
+      "pass_distance": 12
+    },
+    {
+      "id": 7526,
+      "state": "chj/dfg;B",
+      "value": "L",
+      "pass_distance": 12
+    },
+    {
+      "id": 8016,
+      "state": "cij/dfg;B",
+      "value": "L",
+      "pass_distance": 12
+    },
+    {
+      "id": 8303,
+      "state": "gij/ach;G",
+      "value": "L",
+      "pass_distance": 12
+    }
+  ],
+  "winning_rank_descent_checked": true,
+  "all_checks_passed": true
+}

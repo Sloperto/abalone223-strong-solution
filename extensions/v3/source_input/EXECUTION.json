@@ -1,0 +1,7 @@
+{
+  "normal_all_checks_passed": true,
+  "optimized_all_checks_passed": true,
+  "normal_and_optimized_json_identical": true,
+  "independent_rules_implementation_newly_written_this_turn": false,
+  "finite_horizon_solver_newly_written_this_turn": true
+}

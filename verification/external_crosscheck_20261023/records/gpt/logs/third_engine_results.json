@@ -1,0 +1,98 @@
+{
+  "status": "PASS",
+  "lean_table_level_mismatches": 0,
+  "lean_table_distance_mismatches": 0,
+  "lean_rbit_popcount": 1784,
+  "lean_index_collisions": 0,
+  "code_scope": "Self-contained coordinate+subset move generation, simultaneous monotone WDL, finite-horizon winner minimax; no project Python imports or re-used move algorithm. Graph and certificate loaded for final comparison only, but state list used as index universe.",
+  "states_active": 8400,
+  "edges": 55736,
+  "terminal_edges": 3000,
+  "unique_terminal_states": 2448,
+  "complete_combinatorial_universe": true,
+  "blocked_positions": [
+    2682,
+    4433,
+    4745,
+    7124
+  ],
+  "detailed_move_witness_mismatches": 0,
+  "edge_set_mismatches": 0,
+  "win_loss_draw_counts": {
+    "L": 1700,
+    "W": 4880,
+    "D": 1820
+  },
+  "wdl_mismatches": 0,
+  "dtm_mismatches": 0,
+  "max_finite_dtm": 12,
+  "count_dtm12": 24,
+  "three_roots": {
+    "abh/deg;B": 12,
+    "ach/deg;B": 12,
+    "chj/abd;B": 12
+  },
+  "rounds": [
+    {
+      "wave": 1,
+      "new_wins": 2532,
+      "new_losses": 0
+    },
+    {
+      "wave": 2,
+      "new_wins": 0,
+      "new_losses": 568
+    },
+    {
+      "wave": 3,
+      "new_wins": 1148,
+      "new_losses": 0
+    },
+    {
+      "wave": 4,
+      "new_wins": 0,
+      "new_losses": 636
+    },
+    {
+      "wave": 5,
+      "new_wins": 780,
+      "new_losses": 0
+    },
+    {
+      "wave": 6,
+      "new_wins": 0,
+      "new_losses": 292
+    },
+    {
+      "wave": 7,
+      "new_wins": 280,
+      "new_losses": 0
+    },
+    {
+      "wave": 8,
+      "new_wins": 0,
+      "new_losses": 108
+    },
+    {
+      "wave": 9,
+      "new_wins": 96,
+      "new_losses": 0
+    },
+    {
+      "wave": 10,
+      "new_wins": 0,
+      "new_losses": 72
+    },
+    {
+      "wave": 11,
+      "new_wins": 44,
+      "new_losses": 0
+    },
+    {
+      "wave": 12,
+      "new_wins": 0,
+      "new_losses": 24
+    }
+  ],
+  "elapsed_seconds": 1.167
+}

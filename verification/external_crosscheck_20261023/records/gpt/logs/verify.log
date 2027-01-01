@@ -1,0 +1,90 @@
+{
+  "format": "abalone-independent-verification-v1",
+  "passed": true,
+  "method": "Independent coordinate move generation and synchronous least-fixed-point WDL/DTM; direct graph proof checks",
+  "root_solver_imported": false,
+  "inputs_sha256": {
+    "full_graph.json.gz": "fc62596760971b36d49131d516ab3bc53fa43ff43b44cc9d312aefb923dbea5e",
+    "certificate.json.gz": "5100b1d7aacd18cadabc88485f4777d539f2cc065a25c39bae2904772bf59c09"
+  },
+  "active_states_exhaustively_compared": 8400,
+  "distinct_terminal_states_exhaustively_compared": 2448,
+  "total_vertices": 10848,
+  "geometric_edges_exhaustively_compared": 55736,
+  "nonterminal_geometric_edges": 52736,
+  "ejection_edges": 3000,
+  "action_witnesses_replayed": 55736,
+  "action_kind_counts": {
+    "broadside": 5376,
+    "inline": 4560,
+    "push": 3240,
+    "single": 42560
+  },
+  "immobile_states": [
+    2682,
+    4433,
+    4745,
+    7124
+  ],
+  "compulsory_pass_edges_checked": 4,
+  "graph_symmetry_and_color_checks": {
+    "transformations": 5,
+    "vertex_rows": 54240,
+    "edge_images": 278680
+  },
+  "policies": {
+    "draw": {
+      "certificate_vertices_checked": 10848,
+      "active_wdl_compared_with_independent_solver": 8400,
+      "active_dtm_compared_with_independent_solver": 8400,
+      "ejection_terminals_verified": 2448,
+      "legal_optimal_strategy_edges_checked": 8396,
+      "geometric_and_color_value_rank_law_checks": 54240,
+      "active_wdl_counts": {
+        "D": 1824,
+        "L": 1696,
+        "W": 4880
+      },
+      "active_maximum_finite_dtm": 12,
+      "rank_bellman_and_draw_invariant_verified": true
+    },
+    "loss": {
+      "certificate_vertices_checked": 10848,
+      "active_wdl_compared_with_independent_solver": 8400,
+      "active_dtm_compared_with_independent_solver": 8400,
+      "ejection_terminals_verified": 2448,
+      "legal_optimal_strategy_edges_checked": 8396,
+      "geometric_and_color_value_rank_law_checks": 54240,
+      "active_wdl_counts": {
+        "D": 1820,
+        "L": 1700,
+        "W": 4880
+      },
+      "active_maximum_finite_dtm": 12,
+      "rank_bellman_and_draw_invariant_verified": true
+    },
+    "pass": {
+      "certificate_vertices_checked": 10848,
+      "active_wdl_compared_with_independent_solver": 8400,
+      "active_dtm_compared_with_independent_solver": 8400,
+      "ejection_terminals_verified": 2448,
+      "legal_optimal_strategy_edges_checked": 8400,
+      "geometric_and_color_value_rank_law_checks": 54240,
+      "active_wdl_counts": {
+        "D": 1820,
+        "L": 1700,
+        "W": 4880
+      },
+      "active_maximum_finite_dtm": 12,
+      "rank_bellman_and_draw_invariant_verified": true
+    }
+  },
+  "total_active_wdl_comparisons": 25200,
+  "total_active_dtm_comparisons": 25200,
+  "total_certificate_vertices_checked": 32544,
+  "elapsed_seconds": 3.855
+}
+
+real	0m4.750s
+user	0m5.053s
+sys	0m0.130s

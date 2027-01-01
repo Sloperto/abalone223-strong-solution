@@ -1,0 +1,11 @@
+name = "abalone_strategy"
+version = "0.1.0"
+defaultTargets = ["AbstractGame", "Abalone"]
+moreLeanArgs = ["-DautoImplicit=false", "-DwarningAsError=true"]
+weakLeanArgs = ["-j1"]
+
+[[lean_lib]]
+name = "AbstractGame"
+
+[[lean_lib]]
+name = "Abalone"

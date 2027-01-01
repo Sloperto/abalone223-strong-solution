@@ -1,0 +1,1151 @@
+{
+  "status": "PASS",
+  "command": [
+    "C:\\Users\\<user>\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+    "-X",
+    "utf8",
+    "-B",
+    "verification/paper_extensions/check.py",
+    "--output",
+    ".review/paper_extensions_final_20261130/check_normal"
+  ],
+  "python": "3.11.4 (tags/v3.11.4:d2340ef, Jun  7 2023, 05:45:37) [MSC v.1934 64 bit (AMD64)]",
+  "python_optimize": 0,
+  "platform": "Windows-10-10.0.19045-SP0",
+  "source_sha256": {
+    "verification/paper_extensions/check.py": "30d79e6d233b6470987f13631438cc7c7ac1fdbfc747a73fefa6eb02de9ef4dc",
+    "verification/paper_extensions/witness_mk51.json": "aa6354f22901e191ed45194b2231f713f9e0e06da36617cd2d45e191c5669cc6",
+    "extensions/v3/code/io_utils.py": "b41c5e1ddd1f453fbafde8d7bd6964e5d543763fe876f6b053374d3699d33317",
+    "results/full_graph.json.gz": "fc62596760971b36d49131d516ab3bc53fa43ff43b44cc9d312aefb923dbea5e",
+    "results/certificate.json.gz": "5100b1d7aacd18cadabc88485f4777d539f2cc065a25c39bae2904772bf59c09"
+  },
+  "scope": "Seven results on the 2x2x3 game for the revised manuscript, recomputed from the board coordinates and the rules with a move generator of this file: the regenerated graph and solutions against the stored results, then items 1 to 7. Python computation; no Lean. The transfer from a static game to the game with visit counters is Theorem 8.2 of the manuscript and is not proved here.",
+  "stdlib_imports_trusted": true,
+  "seconds": {
+    "engine": 0.313,
+    "stage 0: stored graph and certificate": 0.896,
+    "item 1": 119.79,
+    "item 2": 0.115,
+    "item 3": 0.074,
+    "item 4": 0.207,
+    "item 5": 0.804,
+    "item 6": 0.017,
+    "item 7": 0.08
+  },
+  "items": {
+    "1_one_saturated_state": {
+      "P": {
+        "saturated_states_tried": 8400,
+        "largest_distance_distribution": {
+          "12": 8088,
+          "13": 192,
+          "14": 88,
+          "15": 32
+        },
+        "largest": 15,
+        "games_that_differ_from_the_original": 3792,
+        "rows_certified_again": 264328,
+        "states_with_fifteen": [
+          "abh/def;B",
+          "abi/def;G",
+          "abj/efg;G",
+          "ach/def;G",
+          "acj/efg;G",
+          "ahi/def;B",
+          "ahj/def;G",
+          "aij/def;G",
+          "bch/def;G",
+          "bci/efg;G",
+          "bcj/efg;B",
+          "bhi/def;G",
+          "bij/efg;G",
+          "chi/efg;G",
+          "chj/efg;G",
+          "cij/efg;B",
+          "def/abh;G",
+          "def/abi;B",
+          "def/ach;B",
+          "def/ahi;G",
+          "def/ahj;B",
+          "def/aij;B",
+          "def/bch;B",
+          "def/bhi;B",
+          "efg/abj;B",
+          "efg/acj;B",
+          "efg/bci;B",
+          "efg/bcj;G",
+          "efg/bij;B",
+          "efg/chi;B",
+          "efg/chj;B",
+          "efg/cij;G"
+        ],
+        "manuscript_example": {
+          "saturated": "efg/cij;G",
+          "largest": 15,
+          "changes": {
+            "bgh/cej;B": [
+              "W",
+              11,
+              "W",
+              15
+            ],
+            "fgh/cej;G": [
+              "L",
+              10,
+              "L",
+              14
+            ],
+            "fgh/cij;B": [
+              "W",
+              9,
+              "W",
+              13
+            ]
+          }
+        }
+      },
+      "L": {
+        "saturated_states_tried": 8400,
+        "largest_distance_distribution": {
+          "12": 8088,
+          "13": 192,
+          "14": 88,
+          "15": 32
+        },
+        "largest": 15,
+        "games_that_differ_from_the_original": 3788,
+        "rows_certified_again": 264296,
+        "states_with_fifteen": [
+          "abh/def;B",
+          "abi/def;G",
+          "abj/efg;G",
+          "ach/def;G",
+          "acj/efg;G",
+          "ahi/def;B",
+          "ahj/def;G",
+          "aij/def;G",
+          "bch/def;G",
+          "bci/efg;G",
+          "bcj/efg;B",
+          "bhi/def;G",
+          "bij/efg;G",
+          "chi/efg;G",
+          "chj/efg;G",
+          "cij/efg;B",
+          "def/abh;G",
+          "def/abi;B",
+          "def/ach;B",
+          "def/ahi;G",
+          "def/ahj;B",
+          "def/aij;B",
+          "def/bch;B",
+          "def/bhi;B",
+          "efg/abj;B",
+          "efg/acj;B",
+          "efg/bci;B",
+          "efg/bcj;G",
+          "efg/bij;B",
+          "efg/chi;B",
+          "efg/chj;B",
+          "efg/cij;G"
+        ],
+        "manuscript_example": {
+          "saturated": "efg/cij;G",
+          "largest": 15,
+          "changes": {
+            "bgh/cej;B": [
+              "W",
+              11,
+              "W",
+              15
+            ],
+            "fgh/cej;G": [
+              "L",
+              10,
+              "L",
+              14
+            ],
+            "fgh/cij;B": [
+              "W",
+              9,
+              "W",
+              13
+            ]
+          }
+        }
+      },
+      "D": {
+        "saturated_states_tried": 8400,
+        "largest_distance_distribution": {
+          "12": 8088,
+          "13": 192,
+          "14": 88,
+          "15": 32
+        },
+        "largest": 15,
+        "games_that_differ_from_the_original": 3788,
+        "rows_certified_again": 264296,
+        "states_with_fifteen": [
+          "abh/def;B",
+          "abi/def;G",
+          "abj/efg;G",
+          "ach/def;G",
+          "acj/efg;G",
+          "ahi/def;B",
+          "ahj/def;G",
+          "aij/def;G",
+          "bch/def;G",
+          "bci/efg;G",
+          "bcj/efg;B",
+          "bhi/def;G",
+          "bij/efg;G",
+          "chi/efg;G",
+          "chj/efg;G",
+          "cij/efg;B",
+          "def/abh;G",
+          "def/abi;B",
+          "def/ach;B",
+          "def/ahi;G",
+          "def/ahj;B",
+          "def/aij;B",
+          "def/bch;B",
+          "def/bhi;B",
+          "efg/abj;B",
+          "efg/acj;B",
+          "efg/bci;B",
+          "efg/bcj;G",
+          "efg/bij;B",
+          "efg/chi;B",
+          "efg/chj;B",
+          "efg/cij;G"
+        ],
+        "manuscript_example": {
+          "saturated": "efg/cij;G",
+          "largest": 15,
+          "changes": {
+            "bgh/cej;B": [
+              "W",
+              11,
+              "W",
+              15
+            ],
+            "fgh/cej;G": [
+              "L",
+              10,
+              "L",
+              14
+            ],
+            "fgh/cij;B": [
+              "W",
+              9,
+              "W",
+              13
+            ]
+          }
+        }
+      },
+      "same_maximum_for_every_state_under_P_L_D": true,
+      "orbit_representatives": 1080
+    },
+    "2_upper_bound": {
+      "P": {
+        "W_states_winner_to_move": 2440,
+        "L_states_loser_to_move": 850,
+        "L_of_distance_0": 0,
+        "L_of_distance_2": 284,
+        "children_of_L2_that_are_not_W1": 0,
+        "W_of_distance_1": 1266,
+        "counting_bound": 1701,
+        "L_without_distance_0_and_2": 566,
+        "refined_counting_bound": 1135,
+        "vertices_of_H": 3290,
+        "components": 2251,
+        "nontrivial_components_size_black_gray": [
+          [
+            1040,
+            518,
+            522
+          ]
+        ],
+        "bound_without_parity": 1046,
+        "bound_from_a_W_state": 1041,
+        "bound_from_an_L_state": 1040,
+        "the_other_colour_gives_the_same": true
+      },
+      "L": {
+        "W_states_winner_to_move": 2440,
+        "L_states_loser_to_move": 850,
+        "L_of_distance_0": 2,
+        "L_of_distance_2": 282,
+        "children_of_L2_that_are_not_W1": 0,
+        "W_of_distance_1": 1272,
+        "counting_bound": 1701,
+        "L_without_distance_0_and_2": 566,
+        "refined_counting_bound": 1135,
+        "vertices_of_H": 3288,
+        "components": 2249,
+        "nontrivial_components_size_black_gray": [
+          [
+            1040,
+            518,
+            522
+          ]
+        ],
+        "bound_without_parity": 1046,
+        "bound_from_a_W_state": 1041,
+        "bound_from_an_L_state": 1040,
+        "the_other_colour_gives_the_same": true
+      },
+      "D": {
+        "W_states_winner_to_move": 2440,
+        "L_states_loser_to_move": 848,
+        "L_of_distance_0": 0,
+        "L_of_distance_2": 282,
+        "children_of_L2_that_are_not_W1": 0,
+        "W_of_distance_1": 1266,
+        "counting_bound": 1697,
+        "L_without_distance_0_and_2": 566,
+        "refined_counting_bound": 1135,
+        "vertices_of_H": 3288,
+        "components": 2249,
+        "nontrivial_components_size_black_gray": [
+          [
+            1040,
+            518,
+            522
+          ]
+        ],
+        "bound_without_parity": 1046,
+        "bound_from_a_W_state": 1041,
+        "bound_from_an_L_state": 1040,
+        "the_other_colour_gives_the_same": true
+      },
+      "upper_bound_for_every_k": 1041
+    },
+    "3_cycle_witness": {
+      "P_plies": 79,
+      "P_states": 80,
+      "R_plies": 9,
+      "R_states": 10,
+      "cycle_plies": 88,
+      "cycle_states": 88,
+      "start": "cgj/adh;B",
+      "current": "bhj/cgi;G",
+      "moves_are_geometric": true,
+      "passes": 0,
+      "immobile_states": 0,
+      "histories": {
+        "2": {
+          "plies": 79,
+          "largest_visit_count": 1,
+          "saturated_states": 80,
+          "saturated_set_is_the_states_of_P": true
+        },
+        "3": {
+          "plies": 167,
+          "largest_visit_count": 2,
+          "saturated_states": 80,
+          "saturated_set_is_the_states_of_P": true
+        },
+        "4": {
+          "plies": 255,
+          "largest_visit_count": 3,
+          "saturated_states": 80,
+          "saturated_set_is_the_states_of_P": true
+        },
+        "5": {
+          "plies": 343,
+          "largest_visit_count": 4,
+          "saturated_states": 80,
+          "saturated_set_is_the_states_of_P": true
+        }
+      },
+      "policies": {
+        "P": {
+          "original": [
+            "W",
+            7
+          ],
+          "static": [
+            "W",
+            51
+          ],
+          "static_values": {
+            "D": 2060,
+            "L": 1553,
+            "W": 4787
+          },
+          "largest_static_distance": 51,
+          "rows_certified": 10848,
+          "edges_read": 55740
+        },
+        "L": {
+          "original": [
+            "W",
+            7
+          ],
+          "static": [
+            "W",
+            51
+          ],
+          "static_values": {
+            "D": 2060,
+            "L": 1553,
+            "W": 4787
+          },
+          "largest_static_distance": 51,
+          "rows_certified": 10848,
+          "edges_read": 55736
+        },
+        "D": {
+          "original": [
+            "W",
+            7
+          ],
+          "static": [
+            "W",
+            51
+          ],
+          "static_values": {
+            "D": 2064,
+            "L": 1549,
+            "W": 4787
+          },
+          "largest_static_distance": 51,
+          "rows_certified": 10848,
+          "edges_read": 55736
+        }
+      },
+      "lower_bound_for_every_k": 51
+    },
+    "4_without_e_and_f": {
+      "P": {
+        "black_winning_states": 3290,
+        "without_e_and_f": 2750,
+        "survivors": 2012,
+        "survivors_per_mille": 732,
+        "survivors_by_original_distance": {
+          "1": [
+            1044,
+            1044
+          ],
+          "2": [
+            144,
+            144
+          ],
+          "3": [
+            396,
+            546
+          ],
+          "4": [
+            198,
+            254
+          ],
+          "5": [
+            178,
+            364
+          ],
+          "6": [
+            38,
+            106
+          ],
+          "7": [
+            14,
+            136
+          ],
+          "8": [
+            0,
+            38
+          ],
+          "9": [
+            0,
+            48
+          ],
+          "10": [
+            0,
+            36
+          ],
+          "11": [
+            0,
+            22
+          ],
+          "12": [
+            0,
+            12
+          ]
+        },
+        "distance_7": [
+          14,
+          136
+        ],
+        "distance_at_least_8": [
+          0,
+          156
+        ],
+        "second_reading_gives_the_same": true
+      },
+      "L": {
+        "black_winning_states": 3290,
+        "without_e_and_f": 2750,
+        "survivors": 2012,
+        "survivors_per_mille": 732,
+        "survivors_by_original_distance": {
+          "0": [
+            2,
+            2
+          ],
+          "1": [
+            1050,
+            1050
+          ],
+          "2": [
+            142,
+            142
+          ],
+          "3": [
+            390,
+            540
+          ],
+          "4": [
+            198,
+            254
+          ],
+          "5": [
+            178,
+            364
+          ],
+          "6": [
+            38,
+            106
+          ],
+          "7": [
+            14,
+            136
+          ],
+          "8": [
+            0,
+            38
+          ],
+          "9": [
+            0,
+            48
+          ],
+          "10": [
+            0,
+            36
+          ],
+          "11": [
+            0,
+            22
+          ],
+          "12": [
+            0,
+            12
+          ]
+        },
+        "distance_7": [
+          14,
+          136
+        ],
+        "distance_at_least_8": [
+          0,
+          156
+        ],
+        "second_reading_gives_the_same": true
+      },
+      "D": {
+        "black_winning_states": 3288,
+        "without_e_and_f": 2748,
+        "survivors": 2008,
+        "survivors_per_mille": 731,
+        "survivors_by_original_distance": {
+          "1": [
+            1044,
+            1044
+          ],
+          "2": [
+            142,
+            142
+          ],
+          "3": [
+            394,
+            546
+          ],
+          "4": [
+            198,
+            254
+          ],
+          "5": [
+            178,
+            364
+          ],
+          "6": [
+            38,
+            106
+          ],
+          "7": [
+            14,
+            136
+          ],
+          "8": [
+            0,
+            38
+          ],
+          "9": [
+            0,
+            48
+          ],
+          "10": [
+            0,
+            36
+          ],
+          "11": [
+            0,
+            22
+          ],
+          "12": [
+            0,
+            12
+          ]
+        },
+        "distance_7": [
+          14,
+          136
+        ],
+        "distance_at_least_8": [
+          0,
+          156
+        ],
+        "second_reading_gives_the_same": true
+      }
+    },
+    "5_components": {
+      "P": {
+        "component_sizes": {
+          "8400": 1
+        },
+        "reached_from_start": 8400,
+        "radius_from_start": 14,
+        "states_at_the_radius": [
+          "bfi/cgj;B"
+        ],
+        "distance": {
+          "cfj/aeh;B": 2,
+          "aeh/cfj;B": 12,
+          "afg/bde;G": 5
+        },
+        "distance_to_immobile": {
+          "adh/bei;B": 12,
+          "bei/adh;G": 5,
+          "bfi/cgj;G": 13,
+          "cgj/bfi;B": 4
+        },
+        "nearest_immobile": 4
+      },
+      "L_and_D": {
+        "component_sizes": {
+          "1": 8,
+          "8392": 1
+        },
+        "isolated_without_exit": [
+          "adh/bei;B",
+          "bei/adh;G",
+          "bfi/cgj;G",
+          "cgj/bfi;B"
+        ],
+        "isolated_without_entry": [
+          "adh/bei;G",
+          "bei/adh;B",
+          "bfi/cgj;B",
+          "cgj/bfi;G"
+        ],
+        "reached_from_start": 8396,
+        "radius_from_start": 13
+      },
+      "draw_subgraph": {
+        "P": {
+          "draw_states": 1820,
+          "kinds": {
+            "closed cycle of 28": 2,
+            "closed cycle of 4": 8,
+            "open cycle of 238": 2,
+            "transient": 1256
+          },
+          "closed_cycles": 10,
+          "closed_cycle_classes_size_count": [
+            [
+              4,
+              8
+            ],
+            [
+              28,
+              2
+            ]
+          ],
+          "open_cycle_classes_size_count": [
+            [
+              238,
+              2
+            ]
+          ],
+          "safe_move_counts": {
+            "1": 868,
+            "2": 664,
+            "3": 208,
+            "4": 68,
+            "5": 4,
+            "6": 8
+          },
+          "only_one_safe_move": 868,
+          "only_one_safe_move_per_mille": 477,
+          "no_blunder_possible": 20,
+          "no_blunder_states": [
+            "abc/deg;B",
+            "abc/dfg;B",
+            "aci/bdg;G",
+            "aci/bhj;B",
+            "aci/bhj;G",
+            "agh/cdj;B",
+            "agh/cdj;G",
+            "bdg/aci;B",
+            "bhj/aci;B",
+            "bhj/aci;G",
+            "bhj/dgi;G",
+            "cdj/agh;B",
+            "cdj/agh;G",
+            "deg/abc;G",
+            "deg/hij;G",
+            "dfg/abc;G",
+            "dfg/hij;G",
+            "dgi/bhj;B",
+            "hij/deg;B",
+            "hij/dfg;B"
+          ],
+          "no_blunder_per_mille": 11,
+          "closed_cycle_with_Q0": [
+            "afg/bde;G",
+            "afg/deh;B",
+            "aij/bde;B",
+            "aij/deh;G"
+          ],
+          "closed_cycle_classes_up_to_symmetry": 2
+        },
+        "L": {
+          "draw_states": 1820,
+          "kinds": {
+            "closed cycle of 28": 2,
+            "closed cycle of 4": 8,
+            "open cycle of 238": 2,
+            "transient": 1256
+          },
+          "closed_cycles": 10,
+          "closed_cycle_classes_size_count": [
+            [
+              4,
+              8
+            ],
+            [
+              28,
+              2
+            ]
+          ],
+          "open_cycle_classes_size_count": [
+            [
+              238,
+              2
+            ]
+          ],
+          "safe_move_counts": {
+            "1": 868,
+            "2": 664,
+            "3": 208,
+            "4": 68,
+            "5": 4,
+            "6": 8
+          },
+          "only_one_safe_move": 868,
+          "only_one_safe_move_per_mille": 477,
+          "no_blunder_possible": 20,
+          "no_blunder_states": [
+            "abc/deg;B",
+            "abc/dfg;B",
+            "aci/bdg;G",
+            "aci/bhj;B",
+            "aci/bhj;G",
+            "agh/cdj;B",
+            "agh/cdj;G",
+            "bdg/aci;B",
+            "bhj/aci;B",
+            "bhj/aci;G",
+            "bhj/dgi;G",
+            "cdj/agh;B",
+            "cdj/agh;G",
+            "deg/abc;G",
+            "deg/hij;G",
+            "dfg/abc;G",
+            "dfg/hij;G",
+            "dgi/bhj;B",
+            "hij/deg;B",
+            "hij/dfg;B"
+          ],
+          "no_blunder_per_mille": 11,
+          "closed_cycle_with_Q0": [
+            "afg/bde;G",
+            "afg/deh;B",
+            "aij/bde;B",
+            "aij/deh;G"
+          ],
+          "closed_cycle_classes_up_to_symmetry": 2
+        },
+        "D": {
+          "draw_states": 1824,
+          "kinds": {
+            "closed cycle of 28": 2,
+            "closed cycle of 4": 8,
+            "open cycle of 238": 2,
+            "terminal draw": 4,
+            "transient": 1256
+          },
+          "closed_cycles": 10,
+          "closed_cycle_classes_size_count": [
+            [
+              4,
+              8
+            ],
+            [
+              28,
+              2
+            ]
+          ],
+          "open_cycle_classes_size_count": [
+            [
+              238,
+              2
+            ]
+          ],
+          "safe_move_counts": {
+            "0": 4,
+            "1": 868,
+            "2": 664,
+            "3": 208,
+            "4": 68,
+            "5": 4,
+            "6": 8
+          },
+          "only_one_safe_move": 868,
+          "only_one_safe_move_per_mille": 476,
+          "no_blunder_possible": 20,
+          "no_blunder_states": [
+            "abc/deg;B",
+            "abc/dfg;B",
+            "aci/bdg;G",
+            "aci/bhj;B",
+            "aci/bhj;G",
+            "agh/cdj;B",
+            "agh/cdj;G",
+            "bdg/aci;B",
+            "bhj/aci;B",
+            "bhj/aci;G",
+            "bhj/dgi;G",
+            "cdj/agh;B",
+            "cdj/agh;G",
+            "deg/abc;G",
+            "deg/hij;G",
+            "dfg/abc;G",
+            "dfg/hij;G",
+            "dgi/bhj;B",
+            "hij/deg;B",
+            "hij/dfg;B"
+          ],
+          "no_blunder_per_mille": 11,
+          "closed_cycle_with_Q0": [
+            "afg/bde;G",
+            "afg/deh;B",
+            "aij/bde;B",
+            "aij/deh;G"
+          ],
+          "closed_cycle_classes_up_to_symmetry": 2
+        }
+      }
+    },
+    "6_draw_preserving_play": {
+      "P": {
+        "states": 31,
+        "constellations": 25,
+        "constellation_orbits_board": 13,
+        "constellation_orbits_board_and_colour": 9,
+        "state_orbits_board": 16,
+        "state_orbits_board_and_colour": 9,
+        "states_in_the_closed_cycle_of_28": 28,
+        "states_before_the_cycle": [
+          "cfg/adh;G",
+          "cgj/adh;B",
+          "fgj/adh;G"
+        ],
+        "reached": [
+          "bcg/ade;G",
+          "bcg/dei;B",
+          "bfg/ade;G",
+          "bfg/deh;B",
+          "bfg/dei;B",
+          "bfg/dei;G",
+          "bfg/dhi;G",
+          "cfg/abd;B",
+          "cfg/ade;B",
+          "cfg/ade;G",
+          "cfg/adh;G",
+          "cfg/bde;B",
+          "cfg/deh;B",
+          "cfg/deh;G",
+          "cfg/dei;G",
+          "cgj/adh;B",
+          "fgi/abd;G",
+          "fgi/ade;B",
+          "fgi/bde;B",
+          "fgi/bde;G",
+          "fgi/deh;G",
+          "fgj/ade;B",
+          "fgj/ade;G",
+          "fgj/adh;G",
+          "fgj/bde;G",
+          "fgj/deh;B",
+          "fgj/deh;G",
+          "fgj/dei;B",
+          "fgj/dhi;B",
+          "gij/bde;B",
+          "gij/deh;G"
+        ]
+      },
+      "L": {
+        "states": 31,
+        "constellations": 25,
+        "constellation_orbits_board": 13,
+        "constellation_orbits_board_and_colour": 9,
+        "state_orbits_board": 16,
+        "state_orbits_board_and_colour": 9,
+        "states_in_the_closed_cycle_of_28": 28,
+        "states_before_the_cycle": [
+          "cfg/adh;G",
+          "cgj/adh;B",
+          "fgj/adh;G"
+        ],
+        "reached": [
+          "bcg/ade;G",
+          "bcg/dei;B",
+          "bfg/ade;G",
+          "bfg/deh;B",
+          "bfg/dei;B",
+          "bfg/dei;G",
+          "bfg/dhi;G",
+          "cfg/abd;B",
+          "cfg/ade;B",
+          "cfg/ade;G",
+          "cfg/adh;G",
+          "cfg/bde;B",
+          "cfg/deh;B",
+          "cfg/deh;G",
+          "cfg/dei;G",
+          "cgj/adh;B",
+          "fgi/abd;G",
+          "fgi/ade;B",
+          "fgi/bde;B",
+          "fgi/bde;G",
+          "fgi/deh;G",
+          "fgj/ade;B",
+          "fgj/ade;G",
+          "fgj/adh;G",
+          "fgj/bde;G",
+          "fgj/deh;B",
+          "fgj/deh;G",
+          "fgj/dei;B",
+          "fgj/dhi;B",
+          "gij/bde;B",
+          "gij/deh;G"
+        ]
+      },
+      "D": {
+        "states": 31,
+        "constellations": 25,
+        "constellation_orbits_board": 13,
+        "constellation_orbits_board_and_colour": 9,
+        "state_orbits_board": 16,
+        "state_orbits_board_and_colour": 9,
+        "states_in_the_closed_cycle_of_28": 28,
+        "states_before_the_cycle": [
+          "cfg/adh;G",
+          "cgj/adh;B",
+          "fgj/adh;G"
+        ],
+        "reached": [
+          "bcg/ade;G",
+          "bcg/dei;B",
+          "bfg/ade;G",
+          "bfg/deh;B",
+          "bfg/dei;B",
+          "bfg/dei;G",
+          "bfg/dhi;G",
+          "cfg/abd;B",
+          "cfg/ade;B",
+          "cfg/ade;G",
+          "cfg/adh;G",
+          "cfg/bde;B",
+          "cfg/deh;B",
+          "cfg/deh;G",
+          "cfg/dei;G",
+          "cgj/adh;B",
+          "fgi/abd;G",
+          "fgi/ade;B",
+          "fgi/bde;B",
+          "fgi/bde;G",
+          "fgi/deh;G",
+          "fgj/ade;B",
+          "fgj/ade;G",
+          "fgj/adh;G",
+          "fgj/bde;G",
+          "fgj/deh;B",
+          "fgj/deh;G",
+          "fgj/dei;B",
+          "fgj/dhi;B",
+          "gij/bde;B",
+          "gij/deh;G"
+        ]
+      }
+    },
+    "7_misere": {
+      "P": {
+        "values": {
+          "D": 8400
+        },
+        "decided_by_value_and_distance": []
+      },
+      "L": {
+        "values": {
+          "D": 8368,
+          "L": 4,
+          "W": 28
+        },
+        "decided_by_value_and_distance": [
+          [
+            "L",
+            0,
+            4
+          ],
+          [
+            "W",
+            1,
+            28
+          ]
+        ],
+        "losers_are_the_immobile_states": true,
+        "winners_are_their_predecessors": true
+      },
+      "D": {
+        "values": {
+          "D": 8400
+        },
+        "decided_by_value_and_distance": []
+      }
+    }
+  },
+  "stage0": {
+    "active_states": 8400,
+    "states_after_ejection": 2448,
+    "edges_between_active": 52736,
+    "ejection_edges": 3000,
+    "geometric_edges": 55736,
+    "pass_edges": 4,
+    "immobile": [
+      "adh/bei;B",
+      "bei/adh;G",
+      "bfi/cgj;G",
+      "cgj/bfi;B"
+    ],
+    "values": {
+      "P": {
+        "D": 1820,
+        "L": 1700,
+        "W": 4880
+      },
+      "L": {
+        "D": 1820,
+        "L": 1700,
+        "W": 4880
+      },
+      "D": {
+        "D": 1824,
+        "L": 1696,
+        "W": 4880
+      }
+    },
+    "largest_distance": 12,
+    "certificate_edges_read": {
+      "P": 55740,
+      "L": 55736,
+      "D": 55736
+    },
+    "stored_graph_equal": true,
+    "stored_certificate_equal": true,
+    "board_symmetries": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      [
+        2,
+        1,
+        0,
+        6,
+        5,
+        4,
+        3,
+        9,
+        8,
+        7
+      ],
+      [
+        7,
+        8,
+        9,
+        3,
+        4,
+        5,
+        6,
+        0,
+        1,
+        2
+      ],
+      [
+        9,
+        8,
+        7,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1,
+        0
+      ]
+    ],
+    "state_orbits_board": 2160,
+    "state_orbits_board_and_colour": 1080,
+    "symmetries_are_automorphisms": true,
+    "symmetries_keep_values_and_distances": true
+  },
+  "exit_code": 0,
+  "input_bytes_unchanged": true,
+  "bounds_for_every_k_at_least_2": [
+    51,
+    1041
+  ],
+  "results_sha256": "e7618c4e45f97722511ccb8b3c4b3168209f3f1724a1e88e02b5f6631a984bb0",
+  "total_seconds": 122.355
+}

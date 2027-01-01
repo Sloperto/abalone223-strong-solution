@@ -1,0 +1,603 @@
+{
+  "format": "abalone223-center-upper-v1",
+  "owner": "B",
+  "rows": [
+    {
+      "id": "C01",
+      "state": "aef/bch;B",
+      "bound": 3,
+      "move": "ae→ei",
+      "after_move": "efi/bch;G",
+      "replies": [
+        {
+          "move": "b→a",
+          "state": "efi/ach;B",
+          "kind": "ejection",
+          "witness": "ei→ae",
+          "pushed": "a"
+        },
+        {
+          "move": "c→g",
+          "state": "efi/bgh;B",
+          "kind": "ejection",
+          "witness": "ef→fg",
+          "pushed": "g"
+        },
+        {
+          "move": "bc→ab",
+          "state": "efi/abh;B",
+          "kind": "ejection",
+          "witness": "ei→ae",
+          "pushed": "a"
+        },
+        {
+          "move": "h→d",
+          "state": "efi/bcd;B",
+          "kind": "ejection",
+          "witness": "ef→de",
+          "pushed": "d"
+        }
+      ]
+    },
+    {
+      "id": "C02",
+      "state": "aef/bcj;B",
+      "bound": 3,
+      "move": "ae→ei",
+      "after_move": "efi/bcj;G",
+      "replies": [
+        {
+          "move": "b→a",
+          "state": "efi/acj;B",
+          "kind": "ejection",
+          "witness": "ei→ae",
+          "pushed": "a"
+        },
+        {
+          "move": "c→g",
+          "state": "efi/bgj;B",
+          "kind": "ejection",
+          "witness": "ef→fg",
+          "pushed": "g"
+        },
+        {
+          "move": "bc→ab",
+          "state": "efi/abj;B",
+          "kind": "ejection",
+          "witness": "ei→ae",
+          "pushed": "a"
+        },
+        {
+          "move": "j→g",
+          "state": "efi/bcg;B",
+          "kind": "ejection",
+          "witness": "ef→fg",
+          "pushed": "g"
+        }
+      ]
+    },
+    {
+      "id": "C03",
+      "state": "aef/bhj;B",
+      "bound": 3,
+      "move": "ae→ei",
+      "after_move": "efi/bhj;G",
+      "replies": [
+        {
+          "move": "b→a",
+          "state": "efi/ahj;B",
+          "kind": "ejection",
+          "witness": "ei→ae",
+          "pushed": "a"
+        },
+        {
+          "move": "b→c",
+          "state": "efi/chj;B",
+          "kind": "ejection",
+          "witness": "fi→cf",
+          "pushed": "c"
+        },
+        {
+          "move": "h→d",
+          "state": "efi/bdj;B",
+          "kind": "ejection",
+          "witness": "ef→de",
+          "pushed": "d"
+        },
+        {
+          "move": "j→g",
+          "state": "efi/bgh;B",
+          "kind": "ejection",
+          "witness": "ef→fg",
+          "pushed": "g"
+        }
+      ]
+    },
+    {
+      "id": "C04",
+      "state": "aef/chj;B",
+      "bound": 3,
+      "move": "a→b",
+      "after_move": "bef/chj;G",
+      "replies": [
+        {
+          "move": "c→g",
+          "state": "bef/ghj;B",
+          "kind": "ejection",
+          "witness": "be→eh",
+          "pushed": "h"
+        },
+        {
+          "move": "h→d",
+          "state": "bef/cdj;B",
+          "kind": "ejection",
+          "witness": "bf→fj",
+          "pushed": "j"
+        },
+        {
+          "move": "h→i",
+          "state": "bef/cij;B",
+          "kind": "ejection",
+          "witness": "bf→fj",
+          "pushed": "j"
+        },
+        {
+          "move": "j→g",
+          "state": "bef/cgh;B",
+          "kind": "ejection",
+          "witness": "be→eh",
+          "pushed": "h"
+        },
+        {
+          "move": "j→i",
+          "state": "bef/chi;B",
+          "kind": "ejection",
+          "witness": "be→eh",
+          "pushed": "h"
+        }
+      ]
+    },
+    {
+      "id": "C05",
+      "state": "def/abc;B",
+      "bound": 3,
+      "move": "def→efg",
+      "after_move": "efg/abc;G",
+      "replies": [
+        {
+          "move": "a→d",
+          "state": "efg/bcd;B",
+          "kind": "ejection",
+          "witness": "efg→def",
+          "pushed": "d"
+        }
+      ]
+    },
+    {
+      "id": "C06",
+      "state": "bef/aci;B",
+      "bound": 5,
+      "move": "be→eh",
+      "after_move": "efh/aci;G",
+      "replies": [
+        {
+          "move": "a→b",
+          "state": "efh/bci;B",
+          "kind": "ejection",
+          "witness": "eh→be",
+          "pushed": "b"
+        },
+        {
+          "move": "a→d",
+          "state": "efh/cdi;B",
+          "kind": "ejection",
+          "witness": "ef→de",
+          "pushed": "d"
+        },
+        {
+          "move": "c→b",
+          "state": "efh/abi;B",
+          "kind": "ejection",
+          "witness": "eh→be",
+          "pushed": "b"
+        },
+        {
+          "move": "c→g",
+          "state": "efh/agi;B",
+          "kind": "ejection",
+          "witness": "ef→fg",
+          "pushed": "g"
+        },
+        {
+          "move": "i→j",
+          "state": "efh/acj;B",
+          "kind": "reference",
+          "reference": "C04",
+          "symmetry": "H"
+        }
+      ]
+    },
+    {
+      "id": "C07",
+      "state": "def/abi;B",
+      "bound": 5,
+      "move": "d→h",
+      "after_move": "efh/abi;G",
+      "replies": [
+        {
+          "move": "a→d",
+          "state": "efh/bdi;B",
+          "kind": "ejection",
+          "witness": "ef→de",
+          "pushed": "d"
+        },
+        {
+          "move": "b→c",
+          "state": "efh/aci;B",
+          "kind": "reference",
+          "reference": "C03",
+          "symmetry": "H"
+        },
+        {
+          "move": "ab→bc",
+          "state": "efh/bci;B",
+          "kind": "ejection",
+          "witness": "eh→be",
+          "pushed": "b"
+        },
+        {
+          "move": "i→j",
+          "state": "efh/abj;B",
+          "kind": "ejection",
+          "witness": "eh→be",
+          "pushed": "b"
+        }
+      ]
+    },
+    {
+      "id": "C08",
+      "state": "def/abj;B",
+      "bound": 5,
+      "move": "d→h",
+      "after_move": "efh/abj;G",
+      "replies": [
+        {
+          "move": "a→d",
+          "state": "efh/bdj;B",
+          "kind": "ejection",
+          "witness": "ef→de",
+          "pushed": "d"
+        },
+        {
+          "move": "b→c",
+          "state": "efh/acj;B",
+          "kind": "reference",
+          "reference": "C04",
+          "symmetry": "H"
+        },
+        {
+          "move": "ab→bc",
+          "state": "efh/bcj;B",
+          "kind": "ejection",
+          "witness": "eh→be",
+          "pushed": "b"
+        },
+        {
+          "move": "j→g",
+          "state": "efh/abg;B",
+          "kind": "ejection",
+          "witness": "ef→fg",
+          "pushed": "g"
+        },
+        {
+          "move": "j→i",
+          "state": "efh/abi;B",
+          "kind": "ejection",
+          "witness": "eh→be",
+          "pushed": "b"
+        }
+      ]
+    },
+    {
+      "id": "C09",
+      "state": "def/aci;B",
+      "bound": 5,
+      "move": "d→h",
+      "after_move": "efh/aci;G",
+      "replies": [
+        {
+          "move": "a→b",
+          "state": "efh/bci;B",
+          "kind": "ejection",
+          "witness": "eh→be",
+          "pushed": "b"
+        },
+        {
+          "move": "a→d",
+          "state": "efh/cdi;B",
+          "kind": "ejection",
+          "witness": "ef→de",
+          "pushed": "d"
+        },
+        {
+          "move": "c→b",
+          "state": "efh/abi;B",
+          "kind": "ejection",
+          "witness": "eh→be",
+          "pushed": "b"
+        },
+        {
+          "move": "c→g",
+          "state": "efh/agi;B",
+          "kind": "ejection",
+          "witness": "ef→fg",
+          "pushed": "g"
+        },
+        {
+          "move": "i→j",
+          "state": "efh/acj;B",
+          "kind": "reference",
+          "reference": "C04",
+          "symmetry": "H"
+        }
+      ]
+    },
+    {
+      "id": "C10",
+      "state": "def/acj;B",
+      "bound": 5,
+      "move": "d→h",
+      "after_move": "efh/acj;G",
+      "replies": [
+        {
+          "move": "a→b",
+          "state": "efh/bcj;B",
+          "kind": "ejection",
+          "witness": "eh→be",
+          "pushed": "b"
+        },
+        {
+          "move": "a→d",
+          "state": "efh/cdj;B",
+          "kind": "ejection",
+          "witness": "ef→de",
+          "pushed": "d"
+        },
+        {
+          "move": "c→b",
+          "state": "efh/abj;B",
+          "kind": "ejection",
+          "witness": "eh→be",
+          "pushed": "b"
+        },
+        {
+          "move": "c→g",
+          "state": "efh/agj;B",
+          "kind": "ejection",
+          "witness": "ef→fg",
+          "pushed": "g"
+        },
+        {
+          "move": "j→g",
+          "state": "efh/acg;B",
+          "kind": "ejection",
+          "witness": "ef→fg",
+          "pushed": "g"
+        },
+        {
+          "move": "j→i",
+          "state": "efh/aci;B",
+          "kind": "reference",
+          "reference": "C03",
+          "symmetry": "H"
+        }
+      ]
+    },
+    {
+      "id": "C11",
+      "state": "def/bci;B",
+      "bound": 5,
+      "move": "d→h",
+      "after_move": "efh/bci;G",
+      "replies": [
+        {
+          "move": "b→a",
+          "state": "efh/aci;B",
+          "kind": "reference",
+          "reference": "C03",
+          "symmetry": "H"
+        },
+        {
+          "move": "c→g",
+          "state": "efh/bgi;B",
+          "kind": "ejection",
+          "witness": "ef→fg",
+          "pushed": "g"
+        },
+        {
+          "move": "bc→ab",
+          "state": "efh/abi;B",
+          "kind": "ejection",
+          "witness": "eh→be",
+          "pushed": "b"
+        },
+        {
+          "move": "i→j",
+          "state": "efh/bcj;B",
+          "kind": "ejection",
+          "witness": "eh→be",
+          "pushed": "b"
+        }
+      ]
+    },
+    {
+      "id": "C12",
+      "state": "def/bcj;B",
+      "bound": 5,
+      "move": "d→h",
+      "after_move": "efh/bcj;G",
+      "replies": [
+        {
+          "move": "b→a",
+          "state": "efh/acj;B",
+          "kind": "reference",
+          "reference": "C04",
+          "symmetry": "H"
+        },
+        {
+          "move": "c→g",
+          "state": "efh/bgj;B",
+          "kind": "ejection",
+          "witness": "ef→fg",
+          "pushed": "g"
+        },
+        {
+          "move": "bc→ab",
+          "state": "efh/abj;B",
+          "kind": "ejection",
+          "witness": "eh→be",
+          "pushed": "b"
+        },
+        {
+          "move": "j→g",
+          "state": "efh/bcg;B",
+          "kind": "ejection",
+          "witness": "ef→fg",
+          "pushed": "g"
+        },
+        {
+          "move": "j→i",
+          "state": "efh/bci;B",
+          "kind": "ejection",
+          "witness": "eh→be",
+          "pushed": "b"
+        }
+      ]
+    },
+    {
+      "id": "C13",
+      "state": "def/abh;B",
+      "bound": 7,
+      "move": "def→efg",
+      "after_move": "efg/abh;G",
+      "replies": [
+        {
+          "move": "a→d",
+          "state": "efg/bdh;B",
+          "kind": "ejection",
+          "witness": "efg→def",
+          "pushed": "d"
+        },
+        {
+          "move": "b→c",
+          "state": "efg/ach;B",
+          "kind": "reference",
+          "reference": "C10",
+          "symmetry": "L"
+        },
+        {
+          "move": "ab→bc",
+          "state": "efg/bch;B",
+          "kind": "reference",
+          "reference": "C08",
+          "symmetry": "L"
+        },
+        {
+          "move": "h→d",
+          "state": "efg/abd;B",
+          "kind": "ejection",
+          "witness": "efg→def",
+          "pushed": "d"
+        },
+        {
+          "move": "h→i",
+          "state": "efg/abi;B",
+          "kind": "reference",
+          "reference": "C11",
+          "symmetry": "L"
+        }
+      ]
+    },
+    {
+      "id": "C14",
+      "state": "def/ach;B",
+      "bound": 7,
+      "move": "def→efg",
+      "after_move": "efg/ach;G",
+      "replies": [
+        {
+          "move": "a→b",
+          "state": "efg/bch;B",
+          "kind": "reference",
+          "reference": "C08",
+          "symmetry": "L"
+        },
+        {
+          "move": "a→d",
+          "state": "efg/cdh;B",
+          "kind": "ejection",
+          "witness": "efg→def",
+          "pushed": "d"
+        },
+        {
+          "move": "c→b",
+          "state": "efg/abh;B",
+          "kind": "reference",
+          "reference": "C12",
+          "symmetry": "L"
+        },
+        {
+          "move": "h→d",
+          "state": "efg/acd;B",
+          "kind": "ejection",
+          "witness": "efg→def",
+          "pushed": "d"
+        },
+        {
+          "move": "h→i",
+          "state": "efg/aci;B",
+          "kind": "reference",
+          "reference": "C09",
+          "symmetry": "L"
+        }
+      ]
+    },
+    {
+      "id": "C15",
+      "state": "def/aij;B",
+      "bound": 7,
+      "move": "def→efg",
+      "after_move": "efg/aij;G",
+      "replies": [
+        {
+          "move": "a→b",
+          "state": "efg/bij;B",
+          "kind": "reference",
+          "reference": "C07",
+          "symmetry": "R"
+        },
+        {
+          "move": "a→d",
+          "state": "efg/dij;B",
+          "kind": "ejection",
+          "witness": "efg→def",
+          "pushed": "d"
+        },
+        {
+          "move": "i→h",
+          "state": "efg/ahj;B",
+          "kind": "reference",
+          "reference": "C10",
+          "symmetry": "R"
+        },
+        {
+          "move": "ij→hi",
+          "state": "efg/ahi;B",
+          "kind": "reference",
+          "reference": "C12",
+          "symmetry": "R"
+        }
+      ]
+    }
+  ]
+}

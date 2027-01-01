@@ -1,0 +1,32 @@
+=== run_leanchecker.py | target=core | standalone_threads=1 | batch_threads=2 | batch_size=4 | dry_run=False ===
+Discovered built .oleans: 127 (root import closure=127, extra built=[])
+Target coverage: 53 modules (53 replayed via leanchecker across 25 runs: 15 standalone + 10 batches)
+SHA-256 digests of 53 covered modules: .lean=96d1f8dafb0ca91556bc46afe60b70308d7fe6ea9e9337d3a1c3f63ddcba6bdb .olean=a316f450d0cb6118643e3049f327edf43c68bd0233484a9a68e20897054267f8
+Using leanchecker: d:\TOOLS\elan\toolchains\leanprover--lean4---v4.35.0\bin\leanchecker.EXE
+  [01/25] standalone thr=1 mods= 1 wall= 53.132s peak_ram=0.917 GB (0.854 GiB) peak_commit=1.371 GB (1.277 GiB) exit=0 | Abalone.StrongHuman
+  [02/25] standalone thr=1 mods= 1 wall= 48.557s peak_ram=1.107 GB (1.031 GiB) peak_commit=1.539 GB (1.433 GiB) exit=0 | Abalone.REntryCertificate
+  [03/25] standalone thr=1 mods= 1 wall= 50.407s peak_ram=1.167 GB (1.086 GiB) peak_commit=1.601 GB (1.491 GiB) exit=0 | Abalone.RBaseCertificate
+  [04/25] standalone thr=1 mods= 1 wall= 40.647s peak_ram=2.747 GB (2.559 GiB) peak_commit=3.183 GB (2.964 GiB) exit=0 | Abalone.XBaseGeometry
+  [05/25] standalone thr=1 mods= 1 wall= 51.563s peak_ram=0.751 GB (0.700 GiB) peak_commit=1.201 GB (1.118 GiB) exit=0 | Abalone.EBDefense
+  [06/25] standalone thr=1 mods= 1 wall= 86.056s peak_ram=0.775 GB (0.722 GiB) peak_commit=1.222 GB (1.138 GiB) exit=0 | Abalone.RBaseGates
+  [07/25] standalone thr=1 mods= 1 wall= 97.349s peak_ram=0.816 GB (0.760 GiB) peak_commit=1.276 GB (1.188 GiB) exit=0 | Abalone.UpperHuman
+  [08/25] standalone thr=1 mods= 1 wall=  5.875s peak_ram=0.473 GB (0.441 GiB) peak_commit=0.908 GB (0.845 GiB) exit=0 | Abalone.RGeometry
+  [09/25] standalone thr=1 mods= 1 wall= 32.648s peak_ram=1.838 GB (1.712 GiB) peak_commit=2.295 GB (2.137 GiB) exit=0 | Abalone.LowerHuman
+  [10/25] standalone thr=1 mods= 1 wall= 50.219s peak_ram=0.595 GB (0.554 GiB) peak_commit=1.045 GB (0.974 GiB) exit=0 | Abalone.SDefense
+  [11/25] standalone thr=1 mods= 1 wall=  4.794s peak_ram=0.366 GB (0.341 GiB) peak_commit=0.792 GB (0.738 GiB) exit=0 | Abalone.RMemory
+  [12/25] standalone thr=1 mods= 1 wall=  4.750s peak_ram=0.376 GB (0.350 GiB) peak_commit=0.807 GB (0.752 GiB) exit=0 | Abalone.RawPreservation
+  [13/25] standalone thr=1 mods= 1 wall=  4.726s peak_ram=0.395 GB (0.368 GiB) peak_commit=0.833 GB (0.775 GiB) exit=0 | Abalone.ImmediateCertificate
+  [14/25] standalone thr=1 mods= 1 wall= 45.314s peak_ram=1.250 GB (1.164 GiB) peak_commit=1.695 GB (1.578 GiB) exit=0 | Abalone.CenterCertificate
+  [15/25] standalone thr=1 mods= 1 wall=245.349s peak_ram=1.885 GB (1.756 GiB) peak_commit=2.322 GB (2.163 GiB) exit=0 | Abalone.RGateCertificate
+  [16/25] batch      thr=2 mods= 4 wall= 16.993s peak_ram=0.952 GB (0.887 GiB) peak_commit=1.400 GB (1.303 GiB) exit=0 | light-batch-01 (4 mods: Abalone.CenterWin..Abalone.MoveSpec)
+  [17/25] batch      thr=2 mods= 4 wall= 16.796s peak_ram=0.953 GB (0.887 GiB) peak_commit=1.388 GB (1.292 GiB) exit=0 | light-batch-02 (4 mods: Abalone.MoveSpecAction..Abalone.RBaseAdmission)
+  [18/25] batch      thr=2 mods= 4 wall= 16.618s peak_ram=0.947 GB (0.882 GiB) peak_commit=1.379 GB (1.284 GiB) exit=0 | light-batch-03 (4 mods: Abalone.RBaseGeometry..Abalone.RControllerCover)
+  [19/25] batch      thr=2 mods= 4 wall= 16.725s peak_ram=0.950 GB (0.885 GiB) peak_commit=1.384 GB (1.289 GiB) exit=0 | light-batch-04 (4 mods: Abalone.REntryGeometry..Abalone.RGateGeometry)
+  [20/25] batch      thr=2 mods= 4 wall= 17.165s peak_ram=0.951 GB (0.886 GiB) peak_commit=1.396 GB (1.300 GiB) exit=0 | light-batch-05 (4 mods: Abalone.RGateHandoff..Abalone.RWholeHandoff)
+  [21/25] batch      thr=2 mods= 4 wall= 16.905s peak_ram=0.946 GB (0.881 GiB) peak_commit=1.376 GB (1.281 GiB) exit=0 | light-batch-06 (4 mods: Abalone.RawGeometry..Abalone.Rules)
+  [22/25] batch      thr=2 mods= 4 wall= 16.917s peak_ram=0.944 GB (0.879 GiB) peak_commit=1.367 GB (1.273 GiB) exit=0 | light-batch-07 (4 mods: AbstractGame.ColorRelabel..AbstractGame.DrawClosure)
+  [23/25] batch      thr=2 mods= 4 wall= 15.874s peak_ram=0.940 GB (0.876 GiB) peak_commit=1.366 GB (1.272 GiB) exit=0 | light-batch-08 (4 mods: AbstractGame.HandoffOrder..AbstractGame.MemoryExtension)
+  [24/25] batch      thr=2 mods= 4 wall= 15.797s peak_ram=0.934 GB (0.870 GiB) peak_commit=1.361 GB (1.267 GiB) exit=0 | light-batch-09 (4 mods: AbstractGame.MemoryLift..AbstractGame.Rank)
+  [25/25] batch      thr=2 mods= 2 wall=  8.099s peak_ram=0.951 GB (0.886 GiB) peak_commit=1.377 GB (1.282 GiB) exit=0 | light-batch-10 (2 mods: AbstractGame.StrategyConfrontation..AbstractGame.WinTail)
+PASS [core]: replayed=53/53 (total accounted=53/53, 0 omissions) | total_wall=979.290s | max_peak_ram=2.747 GB (2.559 GiB) (in Abalone.XBaseGeometry) | max_peak_commit=3.183 GB (2.964 GiB) (in Abalone.XBaseGeometry)
+exit=0

@@ -1,0 +1,824 @@
+{
+  "implementation": "independent coordinate-set translation; synchronous least-fixed-point sweeps",
+  "coords": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      -1,
+      1
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      -1,
+      2
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      1,
+      2
+    ]
+  ],
+  "pieces_per_player": 3,
+  "no_move_policy": "pass",
+  "nonterminal_states": 8400,
+  "nonterminal_edges": 52740,
+  "terminal_edges": 3000,
+  "distinct_terminal_states": 2448,
+  "no_legal_move_states": 4,
+  "wdl_total": {
+    "D": 1820,
+    "L": 1700,
+    "W": 4880
+  },
+  "wdl_by_turn": {
+    "0": {
+      "D": 910,
+      "L": 850,
+      "W": 2440
+    },
+    "1": {
+      "D": 910,
+      "L": 850,
+      "W": 2440
+    }
+  },
+  "paired_side_to_move_values": {
+    "DD": 176,
+    "DL": 4,
+    "DW": 730,
+    "LD": 4,
+    "LL": 2,
+    "LW": 844,
+    "WD": 730,
+    "WL": 844,
+    "WW": 866
+  },
+  "geometric_symmetry_count": 4,
+  "colored_constellation_orbits": 1080,
+  "constellation_orbits_allowing_color_swap": 555,
+  "colored_orbit_paired_values": {
+    "DD": 49,
+    "DL": 1,
+    "DW": 185,
+    "LD": 1,
+    "LL": 1,
+    "LW": 218,
+    "WD": 185,
+    "WL": 218,
+    "WW": 222
+  },
+  "maximum_forced_plies": 12,
+  "distance_distribution": {
+    "1": 2532,
+    "2": 568,
+    "3": 1148,
+    "4": 636,
+    "5": 780,
+    "6": 292,
+    "7": 280,
+    "8": 108,
+    "9": 96,
+    "10": 72,
+    "11": 44,
+    "12": 24
+  },
+  "max_distance_examples": [
+    [
+      [
+        0,
+        1,
+        3
+      ],
+      [
+        2,
+        7,
+        9
+      ],
+      1
+    ],
+    [
+      [
+        0,
+        1,
+        7
+      ],
+      [
+        3,
+        4,
+        6
+      ],
+      0
+    ],
+    [
+      [
+        0,
+        2,
+        7
+      ],
+      [
+        3,
+        4,
+        6
+      ],
+      0
+    ],
+    [
+      [
+        0,
+        2,
+        7
+      ],
+      [
+        6,
+        8,
+        9
+      ],
+      0
+    ],
+    [
+      [
+        0,
+        2,
+        9
+      ],
+      [
+        3,
+        5,
+        6
+      ],
+      0
+    ],
+    [
+      [
+        0,
+        2,
+        9
+      ],
+      [
+        3,
+        7,
+        8
+      ],
+      0
+    ],
+    [
+      [
+        0,
+        7,
+        8
+      ],
+      [
+        3,
+        4,
+        6
+      ],
+      0
+    ],
+    [
+      [
+        0,
+        7,
+        9
+      ],
+      [
+        1,
+        2,
+        6
+      ],
+      0
+    ],
+    [
+      [
+        0,
+        7,
+        9
+      ],
+      [
+        3,
+        4,
+        6
+      ],
+      0
+    ],
+    [
+      [
+        1,
+        2,
+        6
+      ],
+      [
+        0,
+        7,
+        9
+      ],
+      1
+    ],
+    [
+      [
+        1,
+        2,
+        9
+      ],
+      [
+        3,
+        5,
+        6
+      ],
+      0
+    ],
+    [
+      [
+        2,
+        7,
+        9
+      ],
+      [
+        0,
+        1,
+        3
+      ],
+      0
+    ],
+    [
+      [
+        2,
+        7,
+        9
+      ],
+      [
+        3,
+        5,
+        6
+      ],
+      0
+    ],
+    [
+      [
+        2,
+        8,
+        9
+      ],
+      [
+        3,
+        5,
+        6
+      ],
+      0
+    ],
+    [
+      [
+        3,
+        4,
+        6
+      ],
+      [
+        0,
+        1,
+        7
+      ],
+      1
+    ],
+    [
+      [
+        3,
+        4,
+        6
+      ],
+      [
+        0,
+        2,
+        7
+      ],
+      1
+    ],
+    [
+      [
+        3,
+        4,
+        6
+      ],
+      [
+        0,
+        7,
+        8
+      ],
+      1
+    ],
+    [
+      [
+        3,
+        4,
+        6
+      ],
+      [
+        0,
+        7,
+        9
+      ],
+      1
+    ],
+    [
+      [
+        3,
+        5,
+        6
+      ],
+      [
+        0,
+        2,
+        9
+      ],
+      1
+    ],
+    [
+      [
+        3,
+        5,
+        6
+      ],
+      [
+        1,
+        2,
+        9
+      ],
+      1
+    ]
+  ],
+  "sweep_rounds": [
+    {
+      "round": 0,
+      "new_wins": 2532,
+      "new_losses": 0
+    },
+    {
+      "round": 1,
+      "new_wins": 0,
+      "new_losses": 568
+    },
+    {
+      "round": 2,
+      "new_wins": 1148,
+      "new_losses": 0
+    },
+    {
+      "round": 3,
+      "new_wins": 0,
+      "new_losses": 636
+    },
+    {
+      "round": 4,
+      "new_wins": 780,
+      "new_losses": 0
+    },
+    {
+      "round": 5,
+      "new_wins": 0,
+      "new_losses": 292
+    },
+    {
+      "round": 6,
+      "new_wins": 280,
+      "new_losses": 0
+    },
+    {
+      "round": 7,
+      "new_wins": 0,
+      "new_losses": 108
+    },
+    {
+      "round": 8,
+      "new_wins": 96,
+      "new_losses": 0
+    },
+    {
+      "round": 9,
+      "new_wins": 0,
+      "new_losses": 72
+    },
+    {
+      "round": 10,
+      "new_wins": 44,
+      "new_losses": 0
+    },
+    {
+      "round": 11,
+      "new_wins": 0,
+      "new_losses": 24
+    }
+  ],
+  "elapsed_seconds": 0.481,
+  "fixed_point_and_distance_equations_verified": true,
+  "fixtures": {
+    "C0": {
+      "black": "cgj",
+      "gray": "adh",
+      "black_turn": "D",
+      "gray_turn": "D"
+    },
+    "C1": {
+      "black": "cfg",
+      "gray": "adh",
+      "black_turn": "W",
+      "gray_turn": "D"
+    },
+    "C2": {
+      "black": "cfg",
+      "gray": "ade",
+      "black_turn": "D",
+      "gray_turn": "D"
+    },
+    "C3": {
+      "black": "cfg",
+      "gray": "deh",
+      "black_turn": "D",
+      "gray_turn": "D"
+    },
+    "C4": {
+      "black": "bfg",
+      "gray": "ade",
+      "black_turn": "W",
+      "gray_turn": "D"
+    },
+    "C5": {
+      "black": "bcg",
+      "gray": "ade",
+      "black_turn": "W",
+      "gray_turn": "D"
+    },
+    "C6": {
+      "black": "bfg",
+      "gray": "dei",
+      "black_turn": "D",
+      "gray_turn": "D"
+    },
+    "C7": {
+      "black": "bcg",
+      "gray": "dei",
+      "black_turn": "D",
+      "gray_turn": "W"
+    },
+    "C8": {
+      "black": "cfg",
+      "gray": "dei",
+      "black_turn": "W",
+      "gray_turn": "D"
+    },
+    "abc_vs_hij": {
+      "black": "abc",
+      "gray": "hij",
+      "black_turn": "W",
+      "gray_turn": "W"
+    }
+  },
+  "validation_222": {
+    "implementation": "independent coordinate-set translation; synchronous least-fixed-point sweeps",
+    "coords": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        -1,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        -1,
+        2
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "pieces_per_player": 2,
+    "no_move_policy": "pass",
+    "nonterminal_states": 420,
+    "nonterminal_edges": 1656,
+    "terminal_edges": 48,
+    "distinct_terminal_states": 48,
+    "no_legal_move_states": 0,
+    "wdl_total": {
+      "D": 252,
+      "L": 24,
+      "W": 144
+    },
+    "wdl_by_turn": {
+      "0": {
+        "D": 126,
+        "L": 12,
+        "W": 72
+      },
+      "1": {
+        "D": 126,
+        "L": 12,
+        "W": 72
+      }
+    },
+    "paired_side_to_move_values": {
+      "DD": 84,
+      "DW": 42,
+      "LW": 12,
+      "WD": 42,
+      "WL": 12,
+      "WW": 18
+    },
+    "geometric_symmetry_count": 12,
+    "colored_constellation_orbits": 23,
+    "constellation_orbits_allowing_color_swap": 14,
+    "colored_orbit_paired_values": {
+      "DD": 11,
+      "DW": 4,
+      "LW": 1,
+      "WD": 4,
+      "WL": 1,
+      "WW": 2
+    },
+    "maximum_forced_plies": 3,
+    "distance_distribution": {
+      "1": 48,
+      "2": 24,
+      "3": 96
+    },
+    "max_distance_examples": [
+      [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        1
+      ],
+      [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          4
+        ],
+        1
+      ],
+      [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          5
+        ],
+        0
+      ],
+      [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          5
+        ],
+        1
+      ],
+      [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          6
+        ],
+        1
+      ],
+      [
+        [
+          0,
+          1
+        ],
+        [
+          3,
+          4
+        ],
+        1
+      ],
+      [
+        [
+          0,
+          1
+        ],
+        [
+          4,
+          5
+        ],
+        1
+      ],
+      [
+        [
+          0,
+          1
+        ],
+        [
+          4,
+          6
+        ],
+        0
+      ],
+      [
+        [
+          0,
+          1
+        ],
+        [
+          4,
+          6
+        ],
+        1
+      ],
+      [
+        [
+          0,
+          1
+        ],
+        [
+          5,
+          6
+        ],
+        0
+      ],
+      [
+        [
+          0,
+          1
+        ],
+        [
+          5,
+          6
+        ],
+        1
+      ],
+      [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        1
+      ],
+      [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          4
+        ],
+        0
+      ],
+      [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          4
+        ],
+        1
+      ],
+      [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          5
+        ],
+        1
+      ],
+      [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          6
+        ],
+        1
+      ],
+      [
+        [
+          0,
+          2
+        ],
+        [
+          3,
+          5
+        ],
+        1
+      ],
+      [
+        [
+          0,
+          2
+        ],
+        [
+          4,
+          5
+        ],
+        1
+      ],
+      [
+        [
+          0,
+          2
+        ],
+        [
+          4,
+          6
+        ],
+        0
+      ],
+      [
+        [
+          0,
+          2
+        ],
+        [
+          4,
+          6
+        ],
+        1
+      ]
+    ],
+    "sweep_rounds": [
+      {
+        "round": 0,
+        "new_wins": 48,
+        "new_losses": 0
+      },
+      {
+        "round": 1,
+        "new_wins": 0,
+        "new_losses": 24
+      },
+      {
+        "round": 2,
+        "new_wins": 96,
+        "new_losses": 0
+      }
+    ],
+    "elapsed_seconds": 0.012,
+    "fixed_point_and_distance_equations_verified": true
+  }
+}
+
+real	0m1.350s
+user	0m1.644s
+sys	0m0.093s

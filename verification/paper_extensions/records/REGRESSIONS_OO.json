@@ -1,0 +1,206 @@
+{
+  "status": "PASS",
+  "command": [
+    "C:\\Users\\<user>\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+    "-OO",
+    "-X",
+    "utf8",
+    "-B",
+    "verification/paper_extensions/regressions.py",
+    "--output",
+    ".review/paper_extensions_final_20261130/regressions_OO"
+  ],
+  "python": "3.11.4 (tags/v3.11.4:d2340ef, Jun  7 2023, 05:45:37) [MSC v.1934 64 bit (AMD64)]",
+  "python_optimize": 2,
+  "platform": "Windows-10-10.0.19045-SP0",
+  "source_sha256": {
+    "verification/paper_extensions/check.py": "30d79e6d233b6470987f13631438cc7c7ac1fdbfc747a73fefa6eb02de9ef4dc",
+    "verification/paper_extensions/witness_mk51.json": "aa6354f22901e191ed45194b2231f713f9e0e06da36617cd2d45e191c5669cc6",
+    "extensions/v3/code/io_utils.py": "b41c5e1ddd1f453fbafde8d7bd6964e5d543763fe876f6b053374d3699d33317",
+    "results/full_graph.json.gz": "fc62596760971b36d49131d516ab3bc53fa43ff43b44cc9d312aefb923dbea5e",
+    "results/certificate.json.gz": "5100b1d7aacd18cadabc88485f4777d539f2cc065a25c39bae2904772bf59c09",
+    "verification/paper_extensions/regressions.py": "5c0c0f92f64380402a47ca7cb5c83175a0caba9bc9630887679c6aa91e2cbdb7"
+  },
+  "scope": "Rejection tests of verification/paper_extensions/check.py: changed witnesses in memory and refused output directories.",
+  "witness_cases": [
+    {
+      "case": "a state of P replaced by a state that is not a legal successor",
+      "expected_part_of_message": "illegal move in P",
+      "message": "The witness has an illegal move in P: chj/bef;G to abc/hij;B",
+      "result": "rejected"
+    },
+    {
+      "case": "the side to move of one state of P changed",
+      "expected_part_of_message": "illegal move in P",
+      "message": "The witness has an illegal move in P: chj/bef;G to chj/abf;G",
+      "result": "rejected"
+    },
+    {
+      "case": "a state of R replaced by a state that is not a legal successor",
+      "expected_part_of_message": "illegal move in R",
+      "message": "The witness has an illegal move in R: chj/efi;B to abc/hij;G",
+      "result": "rejected"
+    },
+    {
+      "case": "a state of P repeated inside P",
+      "expected_part_of_message": "P repeats a state",
+      "message": "P repeats a state",
+      "result": "rejected"
+    },
+    {
+      "case": "an inner state of R replaced by an inner state of P",
+      "expected_part_of_message": "P and R share an inner state",
+      "message": "P and R share an inner state",
+      "result": "rejected"
+    },
+    {
+      "case": "claimed distance 52 instead of 51",
+      "expected_part_of_message": "static distance of the current state",
+      "message": "static distance of the current state under P: computed ['W', 51], expected ['W', 52]",
+      "result": "rejected"
+    },
+    {
+      "case": "claimed distance 50 instead of 51",
+      "expected_part_of_message": "static distance of the current state",
+      "message": "static distance of the current state under P: computed ['W', 51], expected ['W', 50]",
+      "result": "rejected"
+    },
+    {
+      "case": "claimed value L instead of W",
+      "expected_part_of_message": "static distance of the current state",
+      "message": "static distance of the current state under P: computed ['W', 51], expected ['L', 51]",
+      "result": "rejected"
+    },
+    {
+      "case": "original distance 8 instead of 7",
+      "expected_part_of_message": "original value of the current state",
+      "message": "original value of the current state under P: computed ['W', 7], expected ['W', 8]",
+      "result": "rejected"
+    },
+    {
+      "case": "one state of P removed",
+      "expected_part_of_message": "states of P",
+      "message": "states of P: computed 79, expected 80",
+      "result": "rejected"
+    },
+    {
+      "case": "R does not return to the start",
+      "expected_part_of_message": "P does not begin, or R does not end, at the start",
+      "message": "P does not begin, or R does not end, at the start",
+      "result": "rejected"
+    },
+    {
+      "case": "a state name that is not canonical",
+      "expected_part_of_message": "Not a canonical state name",
+      "message": "Not a canonical state name: gfc/adh;G",
+      "result": "rejected"
+    },
+    {
+      "case": "k = 6 added to the checked values",
+      "expected_part_of_message": "witness k",
+      "message": "witness k: computed [2, 3, 4, 5, 6], expected [2, 3, 4, 5]",
+      "result": "rejected"
+    }
+  ],
+  "output_cases": [
+    {
+      "case": "an existing output directory",
+      "arguments": [
+        "--output",
+        "D:\\CODEX\\장난감\\강한해결\\abalone223_strong_solution\\.review\\paper_extensions_final_20261130\\regressions_OO\\existing_directory"
+      ],
+      "exit_code": 1,
+      "expected_part_of_message": "Use a new output directory",
+      "seconds": 0.712,
+      "last_line": "ValueError: Use a new output directory",
+      "result": "refused"
+    },
+    {
+      "case": "the folder of the unit itself",
+      "arguments": [
+        "--output",
+        "D:\\CODEX\\장난감\\강한해결\\abalone223_strong_solution\\verification\\paper_extensions"
+      ],
+      "exit_code": 1,
+      "expected_part_of_message": "output overlaps protected input",
+      "seconds": 0.349,
+      "last_line": "ValueError: output overlaps protected input: D:\\CODEX\\장난감\\강한해결\\abalone223_strong_solution\\verification\\paper_extensions",
+      "result": "refused"
+    },
+    {
+      "case": "a new folder inside the unit",
+      "arguments": [
+        "--output",
+        "D:\\CODEX\\장난감\\강한해결\\abalone223_strong_solution\\verification\\paper_extensions\\records\\overwrite_attempt"
+      ],
+      "exit_code": 1,
+      "expected_part_of_message": "output overlaps protected input",
+      "seconds": 0.344,
+      "last_line": "ValueError: output overlaps protected input: D:\\CODEX\\장난감\\강한해결\\abalone223_strong_solution\\verification\\paper_extensions\\records\\overwrite_attempt",
+      "result": "refused"
+    },
+    {
+      "case": "the stored results",
+      "arguments": [
+        "--output",
+        "D:\\CODEX\\장난감\\강한해결\\abalone223_strong_solution\\results"
+      ],
+      "exit_code": 1,
+      "expected_part_of_message": "output overlaps protected input",
+      "seconds": 0.342,
+      "last_line": "ValueError: output overlaps protected input: D:\\CODEX\\장난감\\강한해결\\abalone223_strong_solution\\results",
+      "result": "refused"
+    },
+    {
+      "case": "a new folder inside the stored results",
+      "arguments": [
+        "--output",
+        "D:\\CODEX\\장난감\\강한해결\\abalone223_strong_solution\\results\\overwrite_attempt"
+      ],
+      "exit_code": 1,
+      "expected_part_of_message": "output overlaps protected input",
+      "seconds": 0.351,
+      "last_line": "ValueError: output overlaps protected input: D:\\CODEX\\장난감\\강한해결\\abalone223_strong_solution\\results\\overwrite_attempt",
+      "result": "refused"
+    },
+    {
+      "case": "a folder outside .review",
+      "arguments": [
+        "--output",
+        "D:\\CODEX\\장난감\\강한해결\\abalone223_strong_solution\\paper_extensions_output_outside_review"
+      ],
+      "exit_code": 1,
+      "expected_part_of_message": "Output must be below .review",
+      "seconds": 0.35,
+      "last_line": "ValueError: Output must be below .review",
+      "result": "refused"
+    },
+    {
+      "case": "an existing file",
+      "arguments": [
+        "--output",
+        "D:\\CODEX\\장난감\\강한해결\\abalone223_strong_solution\\.review\\paper_extensions_final_20261130\\regressions_OO\\existing_file"
+      ],
+      "exit_code": 1,
+      "expected_part_of_message": "output directory is not a directory",
+      "seconds": 0.293,
+      "last_line": "ValueError: output directory is not a directory: D:\\CODEX\\장난감\\강한해결\\abalone223_strong_solution\\.review\\paper_extensions_final_20261130\\regressions_OO\\existing_file",
+      "result": "refused"
+    },
+    {
+      "case": "no output directory",
+      "arguments": [],
+      "exit_code": 2,
+      "expected_part_of_message": "the following arguments are required: --output",
+      "seconds": 0.296,
+      "last_line": "check.py: error: the following arguments are required: --output",
+      "result": "refused"
+    }
+  ],
+  "unchanged_witness": "accepted: distance 51 under P, L and D",
+  "exit_code": 0,
+  "input_bytes_unchanged": true,
+  "witness_mutations_rejected": 13,
+  "outputs_refused": 8,
+  "total_seconds": 4.466
+}
